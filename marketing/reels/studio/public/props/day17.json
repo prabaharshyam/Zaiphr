@@ -1,0 +1,473 @@
+{
+ "day": 17,
+ "date": "2026-12-23",
+ "title": "Decide in writing",
+ "pillar": "Founder OS",
+ "pillarKey": "FOUNDER",
+ "hook": "MEMOS, NOT SLIDES",
+ "duration": 26.91,
+ "audio": "audio/day17.wav",
+ "scenes": [
+  {
+   "kind": "hook",
+   "start": 0.0,
+   "end": 4.383,
+   "text": "MEMOS, NOT SLIDES",
+   "words": [
+    {
+     "w": "Amazon",
+     "s": 0.12,
+     "e": 0.552
+    },
+    {
+     "w": "replaced",
+     "s": 0.552,
+     "e": 1.092
+    },
+    {
+     "w": "slides",
+     "s": 1.092,
+     "e": 1.523
+    },
+    {
+     "w": "with",
+     "s": 1.523,
+     "e": 1.847
+    },
+    {
+     "w": "written",
+     "s": 1.847,
+     "e": 2.333
+    },
+    {
+     "w": "memos.",
+     "s": 2.333,
+     "e": 2.711
+    },
+    {
+     "w": "Steal",
+     "s": 2.711,
+     "e": 3.089
+    },
+    {
+     "w": "the",
+     "s": 3.089,
+     "e": 3.359
+    },
+    {
+     "w": "1-page",
+     "s": 3.359,
+     "e": 3.737
+    },
+    {
+     "w": "version.",
+     "s": 3.737,
+     "e": 4.222
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 4.383,
+   "end": 8.651,
+   "text": "NO SLIDES SINCE 2004",
+   "viz": {
+    "m": "strike",
+    "text": "Slide decks"
+   },
+   "words": [
+    {
+     "w": "Jeff",
+     "s": 4.503,
+     "e": 4.845
+    },
+    {
+     "w": "Bezos",
+     "s": 4.845,
+     "e": 5.244
+    },
+    {
+     "w": "ended",
+     "s": 5.244,
+     "e": 5.644
+    },
+    {
+     "w": "slide",
+     "s": 5.644,
+     "e": 6.043
+    },
+    {
+     "w": "decks",
+     "s": 6.043,
+     "e": 6.442
+    },
+    {
+     "w": "in",
+     "s": 6.442,
+     "e": 6.671
+    },
+    {
+     "w": "senior",
+     "s": 6.671,
+     "e": 7.127
+    },
+    {
+     "w": "meetings",
+     "s": 7.127,
+     "e": 7.698
+    },
+    {
+     "w": "back",
+     "s": 7.698,
+     "e": 8.04
+    },
+    {
+     "w": "in",
+     "s": 8.04,
+     "e": 8.268
+    },
+    {
+     "w": "2004.",
+     "s": 8.268,
+     "e": 8.611
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 8.651,
+   "end": 12.114,
+   "text": "WRITING EXPOSES GAPS",
+   "viz": {
+    "m": "doc",
+    "title": "Memo",
+    "lines": [
+     "We should expand because",
+     "[ gap ]",
+     "and the risk is [ gap ]"
+    ],
+    "gaps": true
+   },
+   "words": [
+    {
+     "w": "Writing",
+     "s": 8.771,
+     "e": 9.235
+    },
+    {
+     "w": "forces",
+     "s": 9.235,
+     "e": 9.648
+    },
+    {
+     "w": "clear",
+     "s": 9.648,
+     "e": 10.009
+    },
+    {
+     "w": "thinking.",
+     "s": 10.009,
+     "e": 10.525
+    },
+    {
+     "w": "Slides",
+     "s": 10.525,
+     "e": 10.938
+    },
+    {
+     "w": "let",
+     "s": 10.938,
+     "e": 11.196
+    },
+    {
+     "w": "you",
+     "s": 11.196,
+     "e": 11.454
+    },
+    {
+     "w": "hide",
+     "s": 11.454,
+     "e": 11.764
+    },
+    {
+     "w": "gaps.",
+     "s": 11.764,
+     "e": 12.074
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 12.114,
+   "end": 13.975,
+   "text": "1 PAGE. 4 PARTS.",
+   "viz": {
+    "m": "memo",
+    "parts": [
+     "Decision",
+     "Options",
+     "Recommendation",
+     "What changes my mind"
+    ],
+    "active": -1
+   },
+   "words": [
+    {
+     "w": "Use",
+     "s": 12.234,
+     "e": 12.527
+    },
+    {
+     "w": "one",
+     "s": 12.527,
+     "e": 12.821
+    },
+    {
+     "w": "page.",
+     "s": 12.821,
+     "e": 13.173
+    },
+    {
+     "w": "Four",
+     "s": 13.173,
+     "e": 13.525
+    },
+    {
+     "w": "parts.",
+     "s": 13.525,
+     "e": 13.935
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 13.975,
+   "end": 17.978,
+   "text": "DECISION. OPTIONS. PICK. RISK.",
+   "viz": {
+    "m": "memo",
+    "parts": [
+     "Decision",
+     "Options",
+     "Recommendation",
+     "What changes my mind"
+    ],
+    "active": 3
+   },
+   "words": [
+    {
+     "w": "The",
+     "s": 14.095,
+     "e": 14.324
+    },
+    {
+     "w": "decision.",
+     "s": 14.324,
+     "e": 14.782
+    },
+    {
+     "w": "The",
+     "s": 14.782,
+     "e": 15.01
+    },
+    {
+     "w": "options.",
+     "s": 15.01,
+     "e": 15.422
+    },
+    {
+     "w": "What",
+     "s": 15.422,
+     "e": 15.697
+    },
+    {
+     "w": "you",
+     "s": 15.697,
+     "e": 15.925
+    },
+    {
+     "w": "recommend.",
+     "s": 15.925,
+     "e": 16.429
+    },
+    {
+     "w": "What",
+     "s": 16.429,
+     "e": 16.703
+    },
+    {
+     "w": "would",
+     "s": 16.703,
+     "e": 17.023
+    },
+    {
+     "w": "change",
+     "s": 17.023,
+     "e": 17.389
+    },
+    {
+     "w": "your",
+     "s": 17.389,
+     "e": 17.664
+    },
+    {
+     "w": "mind.",
+     "s": 17.664,
+     "e": 17.938
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 17.978,
+   "end": 21.518,
+   "text": "READ, THEN TALK",
+   "viz": {
+    "m": "count",
+    "to": 5,
+    "suffix": ":00",
+    "label": "minutes of silent reading"
+   },
+   "words": [
+    {
+     "w": "Everyone",
+     "s": 18.098,
+     "e": 18.595
+    },
+    {
+     "w": "reads",
+     "s": 18.595,
+     "e": 18.943
+    },
+    {
+     "w": "it",
+     "s": 18.943,
+     "e": 19.142
+    },
+    {
+     "w": "silently",
+     "s": 19.142,
+     "e": 19.639
+    },
+    {
+     "w": "for",
+     "s": 19.639,
+     "e": 19.887
+    },
+    {
+     "w": "five",
+     "s": 19.887,
+     "e": 20.186
+    },
+    {
+     "w": "minutes,",
+     "s": 20.186,
+     "e": 20.633
+    },
+    {
+     "w": "then",
+     "s": 20.633,
+     "e": 20.931
+    },
+    {
+     "w": "discusses.",
+     "s": 20.931,
+     "e": 21.478
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 21.518,
+   "end": 24.203,
+   "text": "LET AI ATTACK IT",
+   "viz": {
+    "m": "doc",
+    "title": "Memo · AI review",
+    "lines": [
+     "Assumes demand doubles",
+     "No cost of delay",
+     "Risk owner unclear"
+    ],
+    "redline": true
+   },
+   "words": [
+    {
+     "w": "Ask",
+     "s": 21.638,
+     "e": 21.86
+    },
+    {
+     "w": "AI",
+     "s": 21.86,
+     "e": 22.038
+    },
+    {
+     "w": "to",
+     "s": 22.038,
+     "e": 22.216
+    },
+    {
+     "w": "attack",
+     "s": 22.216,
+     "e": 22.571
+    },
+    {
+     "w": "your",
+     "s": 22.571,
+     "e": 22.838
+    },
+    {
+     "w": "memo",
+     "s": 22.838,
+     "e": 23.105
+    },
+    {
+     "w": "before",
+     "s": 23.105,
+     "e": 23.46
+    },
+    {
+     "w": "the",
+     "s": 23.46,
+     "e": 23.683
+    },
+    {
+     "w": "meeting.",
+     "s": 23.683,
+     "e": 24.083
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 24.203,
+   "end": 26.91,
+   "text": "SAVE IT",
+   "viz": {
+    "m": "end",
+    "cta": "Save the template"
+   },
+   "words": [
+    {
+     "w": "Save",
+     "s": 24.323,
+     "e": 24.605
+    },
+    {
+     "w": "the",
+     "s": 24.605,
+     "e": 24.84
+    },
+    {
+     "w": "template.",
+     "s": 24.84,
+     "e": 25.31
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "Amazon's narrative-memo practice: Jeff Bezos's 2004 email ending PowerPoint in senior meetings, and his 2017 letter to shareholders on six-page memos."
+ ]
+}

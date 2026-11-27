@@ -1,0 +1,478 @@
+{
+ "day": 23,
+ "date": "2026-12-29",
+ "title": "Why your chatbot makes things up",
+ "pillar": "From the labs",
+ "pillarKey": "LABS",
+ "hook": "IT CAN'T SEE YOUR DOCS",
+ "duration": 23.209,
+ "audio": "audio/day23.wav",
+ "scenes": [
+  {
+   "kind": "hook",
+   "start": 0.0,
+   "end": 4.172,
+   "text": "IT CAN'T SEE YOUR DOCS",
+   "words": [
+    {
+     "w": "Your",
+     "s": 0.12,
+     "e": 0.436
+    },
+    {
+     "w": "chatbot",
+     "s": 0.436,
+     "e": 0.909
+    },
+    {
+     "w": "isn't",
+     "s": 0.909,
+     "e": 1.224
+    },
+    {
+     "w": "lying.",
+     "s": 1.224,
+     "e": 1.593
+    },
+    {
+     "w": "It",
+     "s": 1.593,
+     "e": 1.803
+    },
+    {
+     "w": "just",
+     "s": 1.803,
+     "e": 2.119
+    },
+    {
+     "w": "can't",
+     "s": 2.119,
+     "e": 2.434
+    },
+    {
+     "w": "see",
+     "s": 2.434,
+     "e": 2.697
+    },
+    {
+     "w": "your",
+     "s": 2.697,
+     "e": 3.013
+    },
+    {
+     "w": "documents.",
+     "s": 3.013,
+     "e": 3.591
+    },
+    {
+     "w": "1",
+     "s": 3.591,
+     "e": 3.749
+    },
+    {
+     "w": "fix.",
+     "s": 3.749,
+     "e": 4.012
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 4.172,
+   "end": 7.832,
+   "text": "IT DOESN'T KNOW YOU",
+   "viz": {
+    "m": "icon",
+    "glyph": "eyeoff",
+    "label": "Can't see your docs"
+   },
+   "words": [
+    {
+     "w": "A",
+     "s": 4.292,
+     "e": 4.44
+    },
+    {
+     "w": "general",
+     "s": 4.44,
+     "e": 4.884
+    },
+    {
+     "w": "model",
+     "s": 4.884,
+     "e": 5.229
+    },
+    {
+     "w": "doesn't",
+     "s": 5.229,
+     "e": 5.623
+    },
+    {
+     "w": "know",
+     "s": 5.623,
+     "e": 5.919
+    },
+    {
+     "w": "your",
+     "s": 5.919,
+     "e": 6.215
+    },
+    {
+     "w": "prices,",
+     "s": 6.215,
+     "e": 6.609
+    },
+    {
+     "w": "policies",
+     "s": 6.609,
+     "e": 7.102
+    },
+    {
+     "w": "or",
+     "s": 7.102,
+     "e": 7.299
+    },
+    {
+     "w": "products.",
+     "s": 7.299,
+     "e": 7.792
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 7.832,
+   "end": 10.179,
+   "text": "IT FILLS GAPS",
+   "viz": {
+    "m": "doc",
+    "title": "Answer",
+    "lines": [
+     "Our refund window is",
+     "60 days",
+     "(it's actually 14)"
+    ],
+    "redline": true
+   },
+   "words": [
+    {
+     "w": "So",
+     "s": 7.952,
+     "e": 8.089
+    },
+    {
+     "w": "it",
+     "s": 8.089,
+     "e": 8.226
+    },
+    {
+     "w": "fills",
+     "s": 8.226,
+     "e": 8.465
+    },
+    {
+     "w": "the",
+     "s": 8.465,
+     "e": 8.636
+    },
+    {
+     "w": "gaps",
+     "s": 8.636,
+     "e": 8.841
+    },
+    {
+     "w": "with",
+     "s": 8.841,
+     "e": 9.046
+    },
+    {
+     "w": "something",
+     "s": 9.046,
+     "e": 9.421
+    },
+    {
+     "w": "that",
+     "s": 9.421,
+     "e": 9.626
+    },
+    {
+     "w": "sounds",
+     "s": 9.626,
+     "e": 9.9
+    },
+    {
+     "w": "right.",
+     "s": 9.9,
+     "e": 10.139
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 10.179,
+   "end": 12.014,
+   "text": "THE FIX: RETRIEVAL",
+   "viz": {
+    "m": "icon",
+    "glyph": "search",
+    "label": "Retrieval"
+   },
+   "words": [
+    {
+     "w": "The",
+     "s": 10.299,
+     "e": 10.538
+    },
+    {
+     "w": "fix",
+     "s": 10.538,
+     "e": 10.777
+    },
+    {
+     "w": "has",
+     "s": 10.777,
+     "e": 11.017
+    },
+    {
+     "w": "a",
+     "s": 11.017,
+     "e": 11.16
+    },
+    {
+     "w": "name:",
+     "s": 11.16,
+     "e": 11.447
+    },
+    {
+     "w": "retrieval.",
+     "s": 11.447,
+     "e": 11.974
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 12.014,
+   "end": 14.473,
+   "text": "SEARCH YOUR DOCS FIRST",
+   "viz": {
+    "m": "flow",
+    "nodes": [
+     "Question",
+     "Search docs",
+     "Answer"
+    ],
+    "active": 1
+   },
+   "words": [
+    {
+     "w": "Before",
+     "s": 12.134,
+     "e": 12.502
+    },
+    {
+     "w": "answering,",
+     "s": 12.502,
+     "e": 13.007
+    },
+    {
+     "w": "it",
+     "s": 13.007,
+     "e": 13.191
+    },
+    {
+     "w": "searches",
+     "s": 13.191,
+     "e": 13.651
+    },
+    {
+     "w": "your",
+     "s": 13.651,
+     "e": 13.927
+    },
+    {
+     "w": "documents.",
+     "s": 13.927,
+     "e": 14.433
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 14.473,
+   "end": 17.193,
+   "text": "ANSWER + SOURCE",
+   "viz": {
+    "m": "chat",
+    "brand": "Support AI",
+    "msgs": [
+     [
+      "out",
+      "What's the refund window?"
+     ],
+     [
+      "in",
+      "14 days from delivery. Source: Returns policy, §2"
+     ]
+    ]
+   },
+   "words": [
+    {
+     "w": "Then",
+     "s": 14.593,
+     "e": 14.849
+    },
+    {
+     "w": "answers",
+     "s": 14.849,
+     "e": 15.233
+    },
+    {
+     "w": "only",
+     "s": 15.233,
+     "e": 15.489
+    },
+    {
+     "w": "from",
+     "s": 15.489,
+     "e": 15.745
+    },
+    {
+     "w": "what",
+     "s": 15.745,
+     "e": 16.001
+    },
+    {
+     "w": "it",
+     "s": 16.001,
+     "e": 16.172
+    },
+    {
+     "w": "found,",
+     "s": 16.172,
+     "e": 16.47
+    },
+    {
+     "w": "and",
+     "s": 16.47,
+     "e": 16.683
+    },
+    {
+     "w": "cites",
+     "s": 16.683,
+     "e": 16.982
+    },
+    {
+     "w": "it.",
+     "s": 16.982,
+     "e": 17.153
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 17.193,
+   "end": 19.651,
+   "text": "NOTHING FOUND = HANDOFF",
+   "viz": {
+    "m": "flow",
+    "nodes": [
+     "Question",
+     "Nothing found",
+     "Human"
+    ],
+    "active": 2
+   },
+   "words": [
+    {
+     "w": "Nothing",
+     "s": 17.313,
+     "e": 17.729
+    },
+    {
+     "w": "found?",
+     "s": 17.729,
+     "e": 18.052
+    },
+    {
+     "w": "It",
+     "s": 18.052,
+     "e": 18.237
+    },
+    {
+     "w": "says",
+     "s": 18.237,
+     "e": 18.514
+    },
+    {
+     "w": "so",
+     "s": 18.514,
+     "e": 18.699
+    },
+    {
+     "w": "and",
+     "s": 18.699,
+     "e": 18.93
+    },
+    {
+     "w": "hands",
+     "s": 18.93,
+     "e": 19.254
+    },
+    {
+     "w": "over.",
+     "s": 19.254,
+     "e": 19.531
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 19.651,
+   "end": 23.209,
+   "text": "SEND TO SUPPORT",
+   "viz": {
+    "m": "end",
+    "cta": "Send to support"
+   },
+   "words": [
+    {
+     "w": "Send",
+     "s": 19.771,
+     "e": 20.011
+    },
+    {
+     "w": "this",
+     "s": 20.011,
+     "e": 20.251
+    },
+    {
+     "w": "to",
+     "s": 20.251,
+     "e": 20.41
+    },
+    {
+     "w": "whoever",
+     "s": 20.41,
+     "e": 20.77
+    },
+    {
+     "w": "runs",
+     "s": 20.77,
+     "e": 21.01
+    },
+    {
+     "w": "your",
+     "s": 21.01,
+     "e": 21.249
+    },
+    {
+     "w": "support.",
+     "s": 21.249,
+     "e": 21.609
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

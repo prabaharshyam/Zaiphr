@@ -1,0 +1,591 @@
+{
+ "day": 3,
+ "date": "2026-12-09",
+ "title": "Speed to lead",
+ "pillar": "AI leverage",
+ "pillarKey": "AI",
+ "hook": "1 HOUR, NOT 24",
+ "duration": 29.538,
+ "audio": "audio/day03.wav",
+ "scenes": [
+  {
+   "kind": "hook",
+   "start": 0.0,
+   "end": 6.496,
+   "text": "1 HOUR, NOT 24",
+   "words": [
+    {
+     "w": "Reply",
+     "s": 0.12,
+     "e": 0.547
+    },
+    {
+     "w": "in",
+     "s": 0.547,
+     "e": 0.79
+    },
+    {
+     "w": "1",
+     "s": 0.79,
+     "e": 0.973
+    },
+    {
+     "w": "hour,",
+     "s": 0.973,
+     "e": 1.339
+    },
+    {
+     "w": "not",
+     "s": 1.339,
+     "e": 1.644
+    },
+    {
+     "w": "24.",
+     "s": 1.644,
+     "e": 1.887
+    },
+    {
+     "w": "One",
+     "s": 1.887,
+     "e": 2.192
+    },
+    {
+     "w": "study",
+     "s": 2.192,
+     "e": 2.619
+    },
+    {
+     "w": "found",
+     "s": 2.619,
+     "e": 3.045
+    },
+    {
+     "w": "it",
+     "s": 3.045,
+     "e": 3.289
+    },
+    {
+     "w": "makes",
+     "s": 3.289,
+     "e": 3.716
+    },
+    {
+     "w": "you",
+     "s": 3.716,
+     "e": 4.02
+    },
+    {
+     "w": "7x",
+     "s": 4.02,
+     "e": 4.264
+    },
+    {
+     "w": "likelier",
+     "s": 4.264,
+     "e": 4.874
+    },
+    {
+     "w": "to",
+     "s": 4.874,
+     "e": 5.117
+    },
+    {
+     "w": "qualify",
+     "s": 5.117,
+     "e": 5.666
+    },
+    {
+     "w": "the",
+     "s": 5.666,
+     "e": 5.971
+    },
+    {
+     "w": "lead.",
+     "s": 5.971,
+     "e": 6.336
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 6.496,
+   "end": 9.309,
+   "text": "HARVARD BUSINESS REVIEW",
+   "viz": {
+    "m": "doc",
+    "title": "Harvard Business Review",
+    "lines": [
+     "The Short Life of",
+     "Online Sales Leads",
+     "March 2011"
+    ]
+   },
+   "words": [
+    {
+     "w": "It's",
+     "s": 6.616,
+     "e": 6.827
+    },
+    {
+     "w": "from",
+     "s": 6.827,
+     "e": 7.079
+    },
+    {
+     "w": "a",
+     "s": 7.079,
+     "e": 7.206
+    },
+    {
+     "w": "study",
+     "s": 7.206,
+     "e": 7.501
+    },
+    {
+     "w": "published",
+     "s": 7.501,
+     "e": 7.964
+    },
+    {
+     "w": "in",
+     "s": 7.964,
+     "e": 8.132
+    },
+    {
+     "w": "Harvard",
+     "s": 8.132,
+     "e": 8.511
+    },
+    {
+     "w": "Business",
+     "s": 8.511,
+     "e": 8.932
+    },
+    {
+     "w": "Review.",
+     "s": 8.932,
+     "e": 9.269
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 9.309,
+   "end": 14.423,
+   "text": "WITHIN 1 HOUR = ~7x",
+   "viz": {
+    "m": "bars",
+    "bars": [
+     [
+      "Within 1 hr",
+      7
+     ],
+     [
+      "Later",
+      1
+     ]
+    ],
+    "unit": "x",
+    "highlight": 0
+   },
+   "words": [
+    {
+     "w": "Companies",
+     "s": 9.429,
+     "e": 9.943
+    },
+    {
+     "w": "that",
+     "s": 9.943,
+     "e": 10.224
+    },
+    {
+     "w": "replied",
+     "s": 10.224,
+     "e": 10.644
+    },
+    {
+     "w": "within",
+     "s": 10.644,
+     "e": 11.018
+    },
+    {
+     "w": "an",
+     "s": 11.018,
+     "e": 11.205
+    },
+    {
+     "w": "hour",
+     "s": 11.205,
+     "e": 11.486
+    },
+    {
+     "w": "were",
+     "s": 11.486,
+     "e": 11.766
+    },
+    {
+     "w": "nearly",
+     "s": 11.766,
+     "e": 12.14
+    },
+    {
+     "w": "seven",
+     "s": 12.14,
+     "e": 12.467
+    },
+    {
+     "w": "times",
+     "s": 12.467,
+     "e": 12.794
+    },
+    {
+     "w": "likelier",
+     "s": 12.794,
+     "e": 13.261
+    },
+    {
+     "w": "to",
+     "s": 13.261,
+     "e": 13.448
+    },
+    {
+     "w": "qualify",
+     "s": 13.448,
+     "e": 13.869
+    },
+    {
+     "w": "the",
+     "s": 13.869,
+     "e": 14.102
+    },
+    {
+     "w": "lead.",
+     "s": 14.102,
+     "e": 14.383
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 14.423,
+   "end": 16.406,
+   "text": "MOST REPLY NEXT DAY",
+   "viz": {
+    "m": "clock",
+    "label": "Next day",
+    "spin": 1
+   },
+   "words": [
+    {
+     "w": "Most",
+     "s": 14.543,
+     "e": 14.81
+    },
+    {
+     "w": "businesses",
+     "s": 14.81,
+     "e": 15.343
+    },
+    {
+     "w": "reply",
+     "s": 15.343,
+     "e": 15.655
+    },
+    {
+     "w": "the",
+     "s": 15.655,
+     "e": 15.877
+    },
+    {
+     "w": "next",
+     "s": 15.877,
+     "e": 16.144
+    },
+    {
+     "w": "day.",
+     "s": 16.144,
+     "e": 16.366
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 16.406,
+   "end": 18.373,
+   "text": "FORM IN",
+   "viz": {
+    "m": "flow",
+    "nodes": [
+     "Form",
+     "AI",
+     "WhatsApp",
+     "CRM",
+     "Calendar"
+    ],
+    "active": 0
+   },
+   "words": [
+    {
+     "w": "Here's",
+     "s": 16.526,
+     "e": 16.898
+    },
+    {
+     "w": "the",
+     "s": 16.898,
+     "e": 17.164
+    },
+    {
+     "w": "fix.",
+     "s": 17.164,
+     "e": 17.43
+    },
+    {
+     "w": "Form",
+     "s": 17.43,
+     "e": 17.749
+    },
+    {
+     "w": "comes",
+     "s": 17.749,
+     "e": 18.121
+    },
+    {
+     "w": "in.",
+     "s": 18.121,
+     "e": 18.333
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 18.373,
+   "end": 21.963,
+   "text": "AI QUALIFIES ON WHATSAPP",
+   "viz": {
+    "m": "chat",
+    "msgs": [
+     [
+      "in",
+      "Hi! Thanks for reaching out. What are you looking to solve?"
+     ],
+     [
+      "out",
+      "Faster lead response"
+     ],
+     [
+      "in",
+      "Got it. Team size?"
+     ]
+    ]
+   },
+   "words": [
+    {
+     "w": "AI",
+     "s": 18.493,
+     "e": 18.711
+    },
+    {
+     "w": "reads",
+     "s": 18.711,
+     "e": 19.092
+    },
+    {
+     "w": "it,",
+     "s": 19.092,
+     "e": 19.31
+    },
+    {
+     "w": "asks",
+     "s": 19.31,
+     "e": 19.636
+    },
+    {
+     "w": "two",
+     "s": 19.636,
+     "e": 19.909
+    },
+    {
+     "w": "qualifying",
+     "s": 19.909,
+     "e": 20.562
+    },
+    {
+     "w": "questions",
+     "s": 20.562,
+     "e": 21.161
+    },
+    {
+     "w": "on",
+     "s": 21.161,
+     "e": 21.378
+    },
+    {
+     "w": "WhatsApp,",
+     "s": 21.378,
+     "e": 21.923
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 21.963,
+   "end": 24.245,
+   "text": "SCORED. BOOKED.",
+   "viz": {
+    "m": "flow",
+    "nodes": [
+     "Form",
+     "AI",
+     "WhatsApp",
+     "CRM",
+     "Calendar"
+    ],
+    "active": 4
+   },
+   "words": [
+    {
+     "w": "scores",
+     "s": 22.083,
+     "e": 22.403
+    },
+    {
+     "w": "it,",
+     "s": 22.403,
+     "e": 22.563
+    },
+    {
+     "w": "and",
+     "s": 22.563,
+     "e": 22.763
+    },
+    {
+     "w": "books",
+     "s": 22.763,
+     "e": 23.044
+    },
+    {
+     "w": "a",
+     "s": 23.044,
+     "e": 23.164
+    },
+    {
+     "w": "call",
+     "s": 23.164,
+     "e": 23.404
+    },
+    {
+     "w": "on",
+     "s": 23.404,
+     "e": 23.565
+    },
+    {
+     "w": "your",
+     "s": 23.565,
+     "e": 23.805
+    },
+    {
+     "w": "calendar.",
+     "s": 23.805,
+     "e": 24.205
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 24.245,
+   "end": 25.934,
+   "text": "UNDER 1 MINUTE",
+   "viz": {
+    "m": "count",
+    "to": 58,
+    "prefix": "0:",
+    "label": "seconds to booked",
+    "pad": 2
+   },
+   "words": [
+    {
+     "w": "Under",
+     "s": 24.365,
+     "e": 24.664
+    },
+    {
+     "w": "a",
+     "s": 24.664,
+     "e": 24.791
+    },
+    {
+     "w": "minute.",
+     "s": 24.791,
+     "e": 25.132
+    },
+    {
+     "w": "Day",
+     "s": 25.132,
+     "e": 25.345
+    },
+    {
+     "w": "or",
+     "s": 25.345,
+     "e": 25.516
+    },
+    {
+     "w": "night.",
+     "s": 25.516,
+     "e": 25.814
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 25.934,
+   "end": 29.538,
+   "text": "SEND TO YOUR SALES LEAD",
+   "viz": {
+    "m": "end",
+    "cta": "Send to your sales lead"
+   },
+   "words": [
+    {
+     "w": "Send",
+     "s": 26.054,
+     "e": 26.294
+    },
+    {
+     "w": "this",
+     "s": 26.294,
+     "e": 26.535
+    },
+    {
+     "w": "to",
+     "s": 26.535,
+     "e": 26.695
+    },
+    {
+     "w": "whoever",
+     "s": 26.695,
+     "e": 27.056
+    },
+    {
+     "w": "handles",
+     "s": 27.056,
+     "e": 27.417
+    },
+    {
+     "w": "your",
+     "s": 27.417,
+     "e": 27.658
+    },
+    {
+     "w": "leads.",
+     "s": 27.658,
+     "e": 27.938
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "Oldroyd, McElheran & Elkington, \"The Short Life of Online Sales Leads\", Harvard Business Review, March 2011: firms that tried to contact leads within an hour were nearly 7x as likely to qualify them as those that waited longer."
+ ]
+}

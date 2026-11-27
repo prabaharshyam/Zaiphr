@@ -6,7 +6,7 @@
 
 | Day | Date | Format | Pillar | Title | Hook | Score | Length |
 |---|---|---|---|---|---|---|---|
-| 1 | Mon 12-07 | Reel | AI | The AI opportunity filter | #2 Negative Command | 93 | 30.9s |
+| 1 | Mon 12-07 | Reel | AI | The AI opportunity filter | #2 Negative Command | 93 | 31.3s |
 | 2 | Tue 12-08 | Reel | AI | Stop buying AI tools | #2 Negative Command | 86 | 24.4s |
 | 3 | Wed 12-09 | Reel | AI | Speed to lead | #1 Cost Confession | 56 | 30.9s |
 | 4 | Thu 12-10 | Reel | AI | 5 jobs to hand AI this week | #9 The Steal | 88 | 27.6s |
@@ -22,14 +22,14 @@
 | 14 | Sun 12-20 | Stories | - | Behind the scenes + engagement round | - | - | - |
 | 15 | Mon 12-21 | Reel | FOUNDER | Steal this operating rhythm | #2 Negative Command | 86 | 22.2s |
 | 16 | Tue 12-22 | Reel | FOUNDER | Fix the process before you hire | #2 Negative Command | 86 | 25.8s |
-| 17 | Wed 12-23 | Reel | FOUNDER | Decide in writing | #8 Insider Leak | 61 | 23.3s |
+| 17 | Wed 12-23 | Reel | FOUNDER | Decide in writing | #8 Insider Leak | 61 | 24.7s |
 | 18 | Thu 12-24 | Reel | FOUNDER | Three cash numbers to check weekly | #22 Contrarian Flip | 79 | 25.4s |
 | 19 | Fri 12-25 | Reel | FOUNDER | Run a pre-mortem | #22 Contrarian Flip | 86 | 22.9s |
 | 20 | Sat 12-26 | Carousel | - | Steal this operating rhythm | repurposes day 15 | - | 6 slides |
 | 21 | Sun 12-27 | Stories | - | Behind the scenes + engagement round | - | - | - |
 | 22 | Mon 12-28 | Reel | LABS | The AI assistant on our own website | #18 Cold Open Demo | 71 | 31.6s |
 | 23 | Tue 12-29 | Reel | LABS | Why your chatbot makes things up | #7 Wrong Way, Right Way | 80 | 25.1s |
-| 24 | Wed 12-30 | Reel | LABS | Our 3-minute AI news brief | #18 Cold Open Demo | 66 | 25.8s |
+| 24 | Wed 12-30 | Reel | LABS | Our 3-minute AI news brief | #18 Cold Open Demo | 66 | 26.2s |
 | 25 | Thu 12-31 | Reel | LABS | AI agent or automation? | #20 Permission | 79 | 25.8s |
 | 26 | Fri 01-01 | Reel | LABS | The six-week AI pilot | #2 Negative Command | 87 | 28.4s |
 | 27 | Sat 01-02 | Carousel | - | AI agent or automation? Cheat sheet | repurposes day 25 | - | 7 slides |
@@ -43,7 +43,7 @@
 
 **Pillar:** AI leverage: how businesses actually make money and time with AI  
 **Type:** Teach · **Format:** Kinetic type + animated diagram that builds step by step (save-able)  
-**Length:** ~30.9s (85 words at 165 wpm) · **CTA:** Save this
+**Length:** ~31.3s (86 words at 165 wpm) · **CTA:** Save this
 
 **Hook options (scored):**
 
@@ -54,15 +54,15 @@
 | Time | Voiceover | On screen | Visual |
 |---|---|---|---|
 | 0:00 | Stop asking what AI can do. Ask these three questions instead. | **3 QUESTIONS FIRST** | Hook card at frame 1 |
-| 0:04 | They pick a tool, then go looking for a problem. | TOOL FIRST = WASTE | Tool logos pile up, then shatter |
-| 0:07 | Run every idea through three questions first. | THE FILTER | A funnel draws itself |
+| 0:04 | Most teams pick a tool, then go looking for a problem. | TOOL FIRST = WASTE | Tool logos pile up, then shatter |
+| 0:08 | Run every idea through three questions first. | THE FILTER | A funnel draws itself |
 | 0:10 | One: does this task happen fifty times a week or more? | 1. VOLUME | Counter ticks to 50+ |
 | 0:14 | Rare tasks never pay back the build. |  | Small task fades out of funnel |
-| 0:16 | Two: is the data it needs already in one place? | 2. DATA READY | Scattered files snap into one folder |
+| 0:17 | Two: is the data it needs already in one place? | 2. DATA READY | Scattered files snap into one folder |
 | 0:20 | Three: what does a mistake cost? | 3. COST OF ERROR | Scale tips: low vs high |
 | 0:22 | Low cost of error? Automate it fully. | LOW RISK = AUTOMATE | Green path lights up |
 | 0:25 | High? Keep a human approving every step. | HIGH RISK = HUMAN CHECKS | Human icon slots into flow |
-| 0:27 | Save this. Use it before your next AI meeting. | SAVE THE FILTER | Full funnel, Zaiphr mark |
+| 0:28 | Save this. Use it before your next AI meeting. | SAVE THE FILTER | Full funnel, Zaiphr mark |
 
 ### Day 2 · Tue 2026-12-08 · Stop buying AI tools
 
@@ -327,7 +327,7 @@ Sources: Oldroyd, McElheran & Elkington, "The Short Life of Online Sales Leads",
 
 **Pillar:** Founder operating system: decisions, cash, rhythm  
 **Type:** Teach · **Format:** Kinetic type + animated diagram that builds step by step (save-able)  
-**Length:** ~23.3s (64 words at 165 wpm) · **CTA:** Save this
+**Length:** ~24.7s (68 words at 165 wpm) · **CTA:** Save this
 
 **Hook options (scored):**
 
@@ -338,13 +338,13 @@ Sources: Oldroyd, McElheran & Elkington, "The Short Life of Online Sales Leads",
 | Time | Voiceover | On screen | Visual |
 |---|---|---|---|
 | 0:00 | Amazon replaced slides with written memos. Steal the 1-page version. | **MEMOS, NOT SLIDES** | Hook card at frame 1 |
-| 0:03 | Amazon famously replaced slides with written memos. | MEMOS, NOT SLIDES | Slide deck burns to page |
-| 0:06 | Writing forces clear thinking. Slides let you hide gaps. | WRITING EXPOSES GAPS | Gaps highlight in red |
-| 0:09 | Use one page. Four parts. | 1 PAGE. 4 PARTS. | Page with four sections |
-| 0:11 | The decision. The options. What you recommend. What would change your mind. | DECISION. OPTIONS. PICK. RISK. | Each section fills |
-| 0:15 | Everyone reads it silently for five minutes, then discusses. | READ, THEN TALK | Timer 5:00 |
-| 0:18 | Ask AI to attack your memo before the meeting. | LET AI ATTACK IT | Red comments appear |
-| 0:22 | Save the template. | SAVE IT | End card |
+| 0:03 | Jeff Bezos ended slide decks in senior meetings back in 2004. | NO SLIDES SINCE 2004 | Slide deck burns to page |
+| 0:07 | Writing forces clear thinking. Slides let you hide gaps. | WRITING EXPOSES GAPS | Gaps highlight in red |
+| 0:10 | Use one page. Four parts. | 1 PAGE. 4 PARTS. | Page with four sections |
+| 0:12 | The decision. The options. What you recommend. What would change your mind. | DECISION. OPTIONS. PICK. RISK. | Each section fills |
+| 0:17 | Everyone reads it silently for five minutes, then discusses. | READ, THEN TALK | Timer 5:00 |
+| 0:20 | Ask AI to attack your memo before the meeting. | LET AI ATTACK IT | Red comments appear |
+| 0:23 | Save the template. | SAVE IT | End card |
 
 Sources: Amazon's narrative-memo practice: Jeff Bezos's 2004 email ending PowerPoint in senior meetings, and his 2017 letter to shareholders on six-page memos.
 
@@ -448,7 +448,7 @@ Sources: Zaiphr Labs' own assistant on zaiphr.in (real system).
 
 **Pillar:** From the labs: real systems we built and run, shown honestly  
 **Type:** Proof · **Format:** System flow animation: data moving between tools, step by step  
-**Length:** ~25.8s (71 words at 165 wpm) · **CTA:** Link in bio
+**Length:** ~26.2s (72 words at 165 wpm) · **CTA:** Link in bio
 
 **Hook options (scored):**
 
@@ -459,13 +459,13 @@ Sources: Zaiphr Labs' own assistant on zaiphr.in (real system).
 | Time | Voiceover | On screen | Visual |
 |---|---|---|---|
 | 0:00 | Every morning at six, this system reads the AI news so we don't have to. | **IT READS THE NEWS** | Hook card at frame 1 |
-| 0:05 | Every morning, our lab's pipeline wakes up on its own. | 6 AM. AUTOMATIC. | Clock, server wakes |
+| 0:05 | Our lab built it, and it runs without anyone touching it. | 6 AM. AUTOMATIC. | Clock, server wakes |
 | 0:09 | It collects stories from more than a dozen trusted sources. | 12+ SOURCES | Source logos stream in |
-| 0:12 | Removes duplicates. Ranks what matters for business. | DE-DUPE. RANK. | Cards merge and sort |
+| 0:13 | Removes duplicates. Ranks what matters for business. | DE-DUPE. RANK. | Cards merge and sort |
 | 0:15 | Writes a short summary and why it matters. | SUMMARY + WHY | Card text writes itself |
 | 0:18 | Publishes the brief and emails subscribers. | PUBLISHED. EMAILED. | Site page + inbox |
 | 0:20 | You can build the same for your industry's news. | BUILD YOURS | Industry icons |
-| 0:23 | Read ours free. Link in bio. | FREE. LINK IN BIO. | End card |
+| 0:24 | Read ours free. Link in bio. | FREE. LINK IN BIO. | End card |
 
 Sources: Zaiphr Labs' AI News pipeline on zaiphr.in/news (real system; source count from config/news-sources.ts).
 
@@ -496,7 +496,7 @@ Sources: Zaiphr Labs' AI News pipeline on zaiphr.in/news (real system; source co
 
 **Pillar:** From the labs: real systems we built and run, shown honestly  
 **Type:** Offer · **Format:** Kinetic type + animated diagram that builds step by step (save-able)  
-**Length:** ~28.4s (78 words at 165 wpm) · **CTA:** Comment keyword (reply to every comment)
+**Length:** ~28.4s (78 words at 165 wpm) · **CTA:** Save this
 
 **Hook options (scored):**
 
@@ -513,7 +513,7 @@ Sources: Zaiphr Labs' AI News pipeline on zaiphr.in/news (real system; source co
 | 0:16 | Weeks five and six: decide. Go, or no-go. | WEEKS 5-6: DECIDE | Two doors |
 | 0:19 | A no-go in six weeks isn't failure. It's money saved. | NO-GO = MONEY SAVED | Coins stay in wallet |
 | 0:22 | This is how our Labs Prototype works. | OUR LABS PROTOTYPE | Zaiphr Labs card |
-| 0:25 | Comment PILOT and we'll send you the template. | COMMENT "PILOT" | Comment icon |
+| 0:25 | Save this before your next AI pitch lands. | SAVE THE PLAN | End card |
 
 ### Day 29 · Mon 2027-01-04 · 3 AI mistakes to avoid in 2027
 

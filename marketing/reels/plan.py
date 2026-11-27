@@ -35,7 +35,7 @@ REELS = [
              (11, "Three questions that kill bad AI projects. Number three saves the most money.", "3 QUESTIONS. #3 SAVES ₹"),
          ],
          beats=[
-             ("They pick a tool, then go looking for a problem.", "TOOL FIRST = WASTE", "Tool logos pile up, then shatter"),
+             ("Most teams pick a tool, then go looking for a problem.", "TOOL FIRST = WASTE", "Tool logos pile up, then shatter"),
              ("Run every idea through three questions first.", "THE FILTER", "A funnel draws itself"),
              ("One: does this task happen fifty times a week or more?", "1. VOLUME", "Counter ticks to 50+"),
              ("Rare tasks never pay back the build.", "", "Small task fades out of funnel"),
@@ -260,7 +260,7 @@ REELS = [
              (9, "Steal this one-page decision memo.", "STEAL THIS MEMO"),
          ],
          beats=[
-             ("Amazon famously replaced slides with written memos.", "MEMOS, NOT SLIDES", "Slide deck burns to page"),
+             ("Jeff Bezos ended slide decks in senior meetings back in 2004.", "NO SLIDES SINCE 2004", "Slide deck burns to page"),
              ("Writing forces clear thinking. Slides let you hide gaps.", "WRITING EXPOSES GAPS", "Gaps highlight in red"),
              ("Use one page. Four parts.", "1 PAGE. 4 PARTS.", "Page with four sections"),
              ("The decision. The options. What you recommend. What would change your mind.", "DECISION. OPTIONS. PICK. RISK.", "Each section fills"),
@@ -353,7 +353,7 @@ REELS = [
              (9, "Steal the idea behind our daily AI news brief.", "STEAL THIS SYSTEM"),
          ],
          beats=[
-             ("Every morning, our lab's pipeline wakes up on its own.", "6 AM. AUTOMATIC.", "Clock, server wakes"),
+             ("Our lab built it, and it runs without anyone touching it.", "6 AM. AUTOMATIC.", "Clock, server wakes"),
              ("It collects stories from more than a dozen trusted sources.", "12+ SOURCES", "Source logos stream in"),
              ("Removes duplicates. Ranks what matters for business.", "DE-DUPE. RANK.", "Cards merge and sort"),
              ("Writes a short summary and why it matters.", "SUMMARY + WHY", "Card text writes itself"),
@@ -395,9 +395,9 @@ REELS = [
              ("Weeks five and six: decide. Go, or no-go.", "WEEKS 5-6: DECIDE", "Two doors"),
              ("A no-go in six weeks isn't failure. It's money saved.", "NO-GO = MONEY SAVED", "Coins stay in wallet"),
              ("This is how our Labs Prototype works.", "OUR LABS PROTOTYPE", "Zaiphr Labs card"),
-             ("Comment PILOT and we'll send you the template.", "COMMENT \"PILOT\"", "Comment icon"),
+             ("Save this before your next AI pitch lands.", "SAVE THE PLAN", "End card"),
          ],
-         cta="comment", sources=[]),
+         cta="save", sources=[]),
 
     # ── WEEK 5: Into 2027 ────────────────────────────────────────────────────
     dict(day=29, pillar="AI", type="Opinion", format="list",
