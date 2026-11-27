@@ -1,1 +1,706 @@
-[]
+[
+ {
+  "day": 1,
+  "date": "2026-12-07",
+  "weekday": "Mon",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "The AI opportunity filter",
+  "pillar": "AI",
+  "hook": "3 QUESTIONS FIRST",
+  "cta": "save",
+  "seconds": 27.7,
+  "mb": 7.2,
+  "caption": "Save this before your next AI meeting. It will save you a pilot or two.\n\nMost AI projects fail before anyone writes code, because the team picked a tool first and went looking for a problem second.\n\nRun every AI use case through three questions:\n1. Does the task happen 50+ times a week?\n2. Is the data it needs already in one place?\n3. What does a mistake cost?\n\nCheap mistakes: automate fully. Expensive mistakes: keep a human approving each step.\n\nThis is the same filter we use in AI consulting work before we build anything.\n\n#AIConsulting #AIForBusiness #BusinessAutomation #AIStrategy #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-day01-reel.mp4",
+   "cover": "zaiphr-day01-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/4cffeed2319a5f729d0b3968625b2501",
+   "cover": "/_blob/882a963957739209d11cea07e30c6f1a"
+  }
+ },
+ {
+  "day": 2,
+  "date": "2026-12-08",
+  "weekday": "Tue",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "Stop buying AI tools",
+  "pillar": "AI",
+  "hook": "STOP BUYING AI TOOLS",
+  "cta": "follow",
+  "seconds": 25.6,
+  "mb": 6.7,
+  "caption": "Follow for the method we use with clients, one workflow at a time.\n\nFive AI subscriptions and the same backlog is the most common thing we see in business automation work. The tools aren't the problem. The handoffs are.\n\nPick one workflow. Write every step on paper. Circle every step where someone copies, waits or chases.\n\nThat's where AI goes. One workflow done properly beats ten AI tools half used.\n\n#AIConsulting #AIForBusiness #BusinessAutomation #AIStrategy #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-day02-reel.mp4",
+   "cover": "zaiphr-day02-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/8e269406f0d31567aad7582f7af2d4e4",
+   "cover": "/_blob/5d5252244d04f1b5797cfb5a9004ccf5"
+  }
+ },
+ {
+  "day": 3,
+  "date": "2026-12-09",
+  "weekday": "Wed",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "Speed to lead",
+  "pillar": "AI",
+  "hook": "1 HOUR, NOT 24",
+  "cta": "share",
+  "seconds": 29.6,
+  "mb": 7.6,
+  "caption": "Share this with whoever handles your leads.\n\nHarvard Business Review published a study of lead response time in 2011: firms that tried to contact a lead within an hour were nearly 7x as likely to qualify it as firms that waited longer.\n\nMost businesses still reply the next day.\n\nThe fix we build: a form comes in, AI asks two qualifying questions on WhatsApp, scores the lead and books a call on your calendar. Under a minute, day or night.\n\nSource: Oldroyd, McElheran and Elkington, \"The Short Life of Online Sales Leads\", HBR, March 2011.\n\n#LeadGeneration #SalesAutomation #WhatsAppBusiness #AIForBusiness #ZaiphrLabs",
+  "sources": [
+   "Oldroyd, McElheran & Elkington, \"The Short Life of Online Sales Leads\", Harvard Business Review, March 2011: firms that tried to contact leads within an hour were nearly 7x as likely to qualify them as those that waited longer."
+  ],
+  "files": {
+   "video": "zaiphr-day03-reel.mp4",
+   "cover": "zaiphr-day03-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/c469cfd31922fac7e123f944d62efaf9",
+   "cover": "/_blob/9c64890cc9170693738e34a3658c1f02"
+  }
+ },
+ {
+  "day": 4,
+  "date": "2026-12-10",
+  "weekday": "Thu",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "5 jobs to hand AI this week",
+  "pillar": "AI",
+  "hook": "STEAL THIS LIST",
+  "cta": "save",
+  "seconds": 26.8,
+  "mb": 6.6,
+  "caption": "Save this list and hand one job to AI this week.\n\n1. Meeting notes into action items, with owners and dates\n2. First drafts of proposals, built from your past winning ones\n3. Invoice and receipt data straight into your books\n4. Replies to the 20 questions customers always ask\n5. A critic for big decisions: ask it to argue against your plan before you commit\n\nNone of these need a big AI budget. This is AI for small business: cheap AI tools, set up properly by one person.\n\n#AIConsulting #AIForBusiness #BusinessAutomation #AIStrategy #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-day04-reel.mp4",
+   "cover": "zaiphr-day04-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/cf451300a2893e7ce2c2bae9d04f2eb0",
+   "cover": "/_blob/6c4f4db2c59493f3cafe04e5dea10c87"
+  }
+ },
+ {
+  "day": 5,
+  "date": "2026-12-11",
+  "weekday": "Fri",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "An AI scoreboard, not a strategy",
+  "pillar": "AI",
+  "hook": "NOT A DECK. A SCOREBOARD.",
+  "cta": "save",
+  "seconds": 23.9,
+  "mb": 5.8,
+  "caption": "Save this scoreboard and bring it to your next AI review.\n\nAn AI strategy deck doesn't tell you if anything worked. A scoreboard does.\n\nTrack three numbers for every AI system:\nHours returned: time your team got back each week\nCycle time: how long a task takes, start to finish\nError rate: how often a person has to fix the output\n\nMeasure before you build, then every month. Numbers up, scale it. Flat, kill it. That's how you measure AI ROI without a consultant's slide.\n\n#AIConsulting #AIForBusiness #BusinessAutomation #AIStrategy #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-day05-reel.mp4",
+   "cover": "zaiphr-day05-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/f01931f94ac5b18cb4c6afbe82e2a7a9",
+   "cover": "/_blob/965ffaa7550ce887797edb8640739a22"
+  }
+ },
+ {
+  "day": 6,
+  "date": "2026-12-12",
+  "weekday": "Sat",
+  "time": "10:00 AM IST",
+  "kind": "carousel",
+  "title": "The AI opportunity filter",
+  "pillar": "AI",
+  "from_day": 1,
+  "caption": "Most AI projects fail before anyone writes code. Here are the 3 questions that catch it.\n\nThe team picks a tool, then goes looking for a problem. This filter flips that around: test every AI use case on volume, data and cost of error.\n\nIt's the first thing we run in any AI consulting engagement. Save it for your next AI meeting.\n\n#AIConsulting #AIForBusiness #BusinessAutomation #AIStrategy #ZaiphrLabs",
+  "files": {
+   "slides": [
+    "zaiphr-day06-slide-01.png",
+    "zaiphr-day06-slide-02.png",
+    "zaiphr-day06-slide-03.png",
+    "zaiphr-day06-slide-04.png",
+    "zaiphr-day06-slide-05.png",
+    "zaiphr-day06-slide-06.png",
+    "zaiphr-day06-slide-07.png"
+   ]
+  },
+  "urls": {
+   "slides": [
+    "/_blob/a5c55fece035f0c7db0ea69c3787a3e5",
+    "/_blob/6d34451722e300e1db08c21bb4ea6a2a",
+    "/_blob/8f18a7bb065476a2b4ed53b1c00dbe3b",
+    "/_blob/9b4d5ad6f75f24718422ad2b24e891e9",
+    "/_blob/248c835102df21cbe26215913d874bdf",
+    "/_blob/11110773498137697d55f3399eccb929",
+    "/_blob/611ef341065a0db5b64f3d608f5130ba"
+   ]
+  }
+ },
+ {
+  "day": 7,
+  "date": "2026-12-13",
+  "weekday": "Sun",
+  "time": "Any time",
+  "kind": "stories",
+  "title": "Week 1 recap",
+  "frames": [
+   "1. Repost the Day 1 reel (the AI opportunity filter) to Stories",
+   "2. Poll: Which question kills most of your AI ideas? Volume / Data / Cost of error",
+   "3. A real photo or 10-second clip from your week: a whiteboard, a client workshop, the team at work",
+   "4. Question sticker: What's one task your team does 50+ times a week?"
+  ]
+ },
+ {
+  "day": 8,
+  "date": "2026-12-14",
+  "weekday": "Mon",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "Growth is four loops",
+  "pillar": "GROWTH",
+  "hook": "4 LOOPS. 1 LEAKS.",
+  "cta": "save",
+  "seconds": 23.5,
+  "mb": 5.8,
+  "caption": "Save this before your next growth meeting.\n\nEvery business grows through four loops. Acquire: people find you. Activate: they get value fast. Retain: they come back. Refer: they bring others.\n\nMost founders pour money into acquisition while customer retention leaks. More ad spend into a leaky loop just leaks faster.\n\nFind your leakiest loop. Fix only that this quarter. That's a startup growth strategy you can actually run.\n\n#StartupGrowth #GrowthStrategy #FoundersOfIndia #B2BSales #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-day08-reel.mp4",
+   "cover": "zaiphr-day08-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/55ba6929b99a55cf2aa4881d0b63ba43",
+   "cover": "/_blob/6cef15b42a83262042a422a337b40ed5"
+  }
+ },
+ {
+  "day": 9,
+  "date": "2026-12-15",
+  "weekday": "Tue",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "Follow-up is your best salesperson",
+  "pillar": "GROWTH",
+  "hook": "STOP \"JUST CHECKING IN\"",
+  "cta": "share",
+  "seconds": 27.4,
+  "mb": 7.2,
+  "caption": "Share this with your sales team.\n\n\"Just checking in\" gives the buyer nothing new to reply to. Here's the sales follow-up sequence that does:\n\nDay 2: answer a question they didn't ask\nDay 5: send one proof, a case or a number\nDay 10: give them an easy no. \"Should I close this out?\"\n\nAI can draft all three follow-up emails. You add one real detail each time, and that detail is what gets the reply.\n\n#StartupGrowth #GrowthStrategy #FoundersOfIndia #B2BSales #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-day09-reel.mp4",
+   "cover": "zaiphr-day09-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/3e91469b6f329f72cfd40b9774d2f4c8",
+   "cover": "/_blob/dc8c7c632fecadfbf6442c1559430fbe"
+  }
+ },
+ {
+  "day": 10,
+  "date": "2026-12-16",
+  "weekday": "Wed",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "Build distribution before you need it",
+  "pillar": "GROWTH",
+  "hook": "52 POSTS. THEN JUDGE.",
+  "cta": "follow",
+  "seconds": 25.8,
+  "mb": 6.7,
+  "caption": "Follow for the weekly playbook. The first one lands next week.\n\nA great product with no audience launches to silence. Distribution compounds slowly, so start before you need it. That's the whole content strategy.\n\nOne rule for founder-led content: publish one useful insight every week. Something you learned from a customer, a real number, a mistake you made. Post it where your buyers already read.\n\n52 posts later you have an audience that trusts you, and a channel nobody can take away.\n\n#StartupGrowth #GrowthStrategy #FoundersOfIndia #B2BSales #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-day10-reel.mp4",
+   "cover": "zaiphr-day10-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/e236c0e32c5e109e1f22d166cc087dbb",
+   "cover": "/_blob/587c0b750cb37cd65480e10f2af6dd0e"
+  }
+ },
+ {
+  "day": 11,
+  "date": "2026-12-17",
+  "weekday": "Thu",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "Pricing is the lever nobody touches",
+  "pillar": "GROWTH",
+  "hook": "NOT MORE CUSTOMERS",
+  "cta": "save",
+  "seconds": 24.4,
+  "mb": 6.1,
+  "caption": "Save this for your next pricing review.\n\nA new customer takes weeks. A pricing change takes a day. Three pricing strategy moves most founders never touch:\n\n1. Charge for the value, not the hours\n2. Offer three tiers, and design the middle one, because most buyers pick it\n3. Add an anchor: a premium tier that makes the middle look sensible\n\nTest one change on new customers only. Your existing customers never notice, and you learn fast.\n\n#StartupGrowth #GrowthStrategy #FoundersOfIndia #B2BSales #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-day11-reel.mp4",
+   "cover": "zaiphr-day11-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/8595ebec05c7b9940fca255eae1dcffc",
+   "cover": "/_blob/d6d07e44641bfb39ecc3cddb82f90d2a"
+  }
+ },
+ {
+  "day": 12,
+  "date": "2026-12-18",
+  "weekday": "Fri",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "The second-purchase play",
+  "pillar": "GROWTH",
+  "hook": "WIN THE 2ND SALE",
+  "cta": "save",
+  "seconds": 26.1,
+  "mb": 6.5,
+  "caption": "Save this, then set it up this week.\n\nThe first sale proves they're curious. The second proves they're yours. Repeat customers are where the margin is.\n\nThree messages after every first order:\nDay 1: how to get the most out of what they bought\nDay 7: a quick check-in. Any problems?\nDay 21: the natural next product. Not a discount.\n\nSet up this customer retention flow once with simple automation and it runs for every customer, forever.\n\n#CustomerRetention #D2CIndia #EcommerceGrowth #StartupGrowth #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-day12-reel.mp4",
+   "cover": "zaiphr-day12-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/f53f81be46c0e52f619e9357b568a1dd",
+   "cover": "/_blob/170e759bf8691153b07fa3e34c956b76"
+  }
+ },
+ {
+  "day": 13,
+  "date": "2026-12-19",
+  "weekday": "Sat",
+  "time": "10:00 AM IST",
+  "kind": "carousel",
+  "title": "Growth is four loops",
+  "pillar": "GROWTH",
+  "from_day": 8,
+  "caption": "Marketing doesn't grow companies. Loops do. Here are all 4, and the 1 that leaks.\n\nAcquire, activate, retain, refer. Every business runs on these four loops, and most founders only fund the first one.\n\nFind your leakiest loop and fix only that this quarter. Save this for your next growth strategy meeting.\n\n#StartupGrowth #GrowthStrategy #FoundersOfIndia #B2BSales #ZaiphrLabs",
+  "files": {
+   "slides": [
+    "zaiphr-day13-slide-01.png",
+    "zaiphr-day13-slide-02.png",
+    "zaiphr-day13-slide-03.png",
+    "zaiphr-day13-slide-04.png",
+    "zaiphr-day13-slide-05.png",
+    "zaiphr-day13-slide-06.png",
+    "zaiphr-day13-slide-07.png"
+   ]
+  },
+  "urls": {
+   "slides": [
+    "/_blob/03f5674aa03fa187120d53f7efd38f8d",
+    "/_blob/81989e2fc45ec6bf35e74447412b5ee9",
+    "/_blob/91049d7480c509359471f0a4e2f5f909",
+    "/_blob/28f3220c39693cdff22dbc066109a04b",
+    "/_blob/f8847df117ef2ff428fdd6daa8cd0297",
+    "/_blob/e9af8c8c41330e352b102aa59f2890de",
+    "/_blob/799b660c7d0535d6c9920ac739908d1c"
+   ]
+  }
+ },
+ {
+  "day": 14,
+  "date": "2026-12-20",
+  "weekday": "Sun",
+  "time": "Any time",
+  "kind": "stories",
+  "title": "Week 2 recap",
+  "frames": [
+   "1. Repost the Day 9 reel (3 follow-ups that get replies) to Stories",
+   "2. Quiz: Which follow-up gets the most replies? Just checking in / One proof / An easy no (answer: an easy no)",
+   "3. Behind the scenes: a screen recording of something being built in the lab (no client data on screen)",
+   "4. Question sticker: Which growth loop leaks most in your business?"
+  ]
+ },
+ {
+  "day": 15,
+  "date": "2026-12-21",
+  "weekday": "Mon",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "Steal this operating rhythm",
+  "pillar": "FOUNDER",
+  "hook": "STOP STATUS MEETINGS",
+  "cta": "save",
+  "seconds": 23.3,
+  "mb": 6.2,
+  "caption": "Save this rhythm for your next planning day.\n\nStatus meetings are where decisions go to wait. Replace them with an operating rhythm:\n\nWeekly: 30 minutes, 5 numbers, 1 decision. Only talk about what's off track.\nMonthly: one hour on what you learned and what you'll stop.\nQuarterly: 3 priorities. Not 7. Three.\n\nLet AI prepare the weekly numbers before you walk in. Meetings become decisions, not updates.\n\n#FounderLife #StartupIndia #Leadership #OperatingRhythm #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-day15-reel.mp4",
+   "cover": "zaiphr-day15-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/2253808b5830f21efa4c3e328c42ccbf",
+   "cover": "/_blob/32b6273df6e22de0d94ac2f2b587a00d"
+  }
+ },
+ {
+  "day": 16,
+  "date": "2026-12-22",
+  "weekday": "Tue",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "Fix the process before you hire",
+  "pillar": "FOUNDER",
+  "hook": "DON'T HIRE INTO CHAOS",
+  "cta": "follow",
+  "seconds": 23.8,
+  "mb": 6.4,
+  "caption": "Follow for more founder playbooks like this one.\n\nAdd a person to a broken process and you get two people stuck.\n\nBefore every hire, write down the work they'd do. Cross out what software or AI can already do. What's left is the real job. Often it's half the size. Sometimes it turns into a better hire.\n\nEither way you hire for judgement, not for copying data between systems. That's how to scale a startup team without scaling the chaos.\n\n#FounderLife #StartupIndia #Leadership #OperatingRhythm #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-day16-reel.mp4",
+   "cover": "zaiphr-day16-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/946884d6588a9038afaeebbd4fc3188e",
+   "cover": "/_blob/eb100a8bff9b6fd6f3b3fdbc7c88477c"
+  }
+ },
+ {
+  "day": 17,
+  "date": "2026-12-23",
+  "weekday": "Wed",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "Decide in writing",
+  "pillar": "FOUNDER",
+  "hook": "MEMOS, NOT SLIDES",
+  "cta": "save",
+  "seconds": 26.9,
+  "mb": 6.9,
+  "caption": "Save this template for your next big decision.\n\nJeff Bezos ended slide decks in Amazon's senior meetings in 2004 and replaced them with written memos. Writing forces clear thinking. Slides let you hide the gaps.\n\nThe 1-page decision memo:\n1. The decision\n2. The options\n3. What you recommend\n4. What would change your mind\n\nEveryone reads it silently for five minutes, then you discuss. Bonus: ask AI to attack your memo before the meeting.\n\nSource: Bezos's 2004 email on PowerPoint, and his 2017 letter to shareholders on narrative memos.\n\n#FounderLife #StartupIndia #Leadership #OperatingRhythm #ZaiphrLabs",
+  "sources": [
+   "Amazon's narrative-memo practice: Jeff Bezos's 2004 email ending PowerPoint in senior meetings, and his 2017 letter to shareholders on six-page memos."
+  ],
+  "files": {
+   "video": "zaiphr-day17-reel.mp4",
+   "cover": "zaiphr-day17-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/3fbd6c310475d8a72d27bd8d88eb9ff5",
+   "cover": "/_blob/76cb96e1a78546b2d5f598c3ba98540a"
+  }
+ },
+ {
+  "day": 18,
+  "date": "2026-12-24",
+  "weekday": "Thu",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "Three cash numbers to check weekly",
+  "pillar": "FOUNDER",
+  "hook": "3 NUMBERS. EVERY MONDAY.",
+  "cta": "save",
+  "seconds": 24.9,
+  "mb": 6.6,
+  "caption": "Save this and check it every Monday.\n\nProfit is an opinion. Cash is a fact. Three cash flow numbers every founder should see weekly:\n\nRunway: months left at today's spend\nBurn: what actually left the bank last month\nReceivable days: how long customers take to pay you\n\nGrowing sales with slow payments can still sink a profitable business. Automate the payment reminders and shorten the days.\n\nThe numbers in the video are examples, not a real company.\n\n#CashFlow #StartupFinance #FounderLife #StartupIndia #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-day18-reel.mp4",
+   "cover": "zaiphr-day18-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/5452f28c31d1c17b0ec328100e9cf182",
+   "cover": "/_blob/e1c0a95b1177e525d908dd9b54dc5d17"
+  }
+ },
+ {
+  "day": 19,
+  "date": "2026-12-25",
+  "weekday": "Fri",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "Run a pre-mortem",
+  "pillar": "FOUNDER",
+  "hook": "ASSUME IT FAILED",
+  "cta": "save",
+  "seconds": 20.7,
+  "mb": 5.5,
+  "caption": "Save this for your next launch.\n\nDon't ask what could go wrong. Assume it already did. That's a pre-mortem, a technique from psychologist Gary Klein.\n\nImagine it's a year from now and the project failed. Everyone writes down why, alone, in five minutes. You'll surface risks nobody would say out loud in a meeting.\n\nFix the top three before you start. Then ask AI to write ten failure stories too. It's blunt in a way your team won't be.\n\nSource: Gary Klein, \"Performing a Project Premortem\", Harvard Business Review, September 2007.\n\n#FounderLife #StartupIndia #Leadership #OperatingRhythm #ZaiphrLabs",
+  "sources": [
+   "Gary Klein, \"Performing a Project Premortem\", Harvard Business Review, September 2007."
+  ],
+  "files": {
+   "video": "zaiphr-day19-reel.mp4",
+   "cover": "zaiphr-day19-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/1d29869a802549ef4595ce692578433a",
+   "cover": "/_blob/ce1c5828747c951db76f3c0a1f099389"
+  }
+ },
+ {
+  "day": 20,
+  "date": "2026-12-26",
+  "weekday": "Sat",
+  "time": "10:00 AM IST",
+  "kind": "carousel",
+  "title": "Steal this operating rhythm",
+  "pillar": "FOUNDER",
+  "from_day": 15,
+  "caption": "Half your meetings can go. Here's the 3-layer rhythm that replaces them.\n\nWeekly numbers, a monthly lesson, three priorities a quarter. Status meetings disappear: updates move to numbers AI prepares before you walk in, and meetings become decisions.\n\nSave this operating rhythm for your next planning day.\n\n#FounderLife #StartupIndia #Leadership #OperatingRhythm #ZaiphrLabs",
+  "files": {
+   "slides": [
+    "zaiphr-day20-slide-01.png",
+    "zaiphr-day20-slide-02.png",
+    "zaiphr-day20-slide-03.png",
+    "zaiphr-day20-slide-04.png",
+    "zaiphr-day20-slide-05.png",
+    "zaiphr-day20-slide-06.png",
+    "zaiphr-day20-slide-07.png"
+   ]
+  },
+  "urls": {
+   "slides": [
+    "/_blob/14ba912db633af8ce8b19256dce16882",
+    "/_blob/f1cc60aabdcdd52384f0c4f2d95d0248",
+    "/_blob/4f4058682db07107285b7559b6af33f4",
+    "/_blob/3ad11d154b32bbc6420e081c77758f55",
+    "/_blob/9657624aa882a8f6f84be520472b25c9",
+    "/_blob/0b2280a608998243bc1ec388831a3a00",
+    "/_blob/88c21a3c8e4d5ce4bd08a7fd7799ef24"
+   ]
+  }
+ },
+ {
+  "day": 21,
+  "date": "2026-12-27",
+  "weekday": "Sun",
+  "time": "Any time",
+  "kind": "stories",
+  "title": "Week 3 recap",
+  "frames": [
+   "1. Repost the Day 17 reel (the 1-page decision memo) to Stories",
+   "2. Poll: Does your team still run status meetings? Yes, weekly / We moved to a rhythm",
+   "3. A real photo from the week: your own weekly numbers sheet, blurred where needed",
+   "4. Slider: How much of your week is meetings?"
+  ]
+ },
+ {
+  "day": 22,
+  "date": "2026-12-28",
+  "weekday": "Mon",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "The AI assistant on our own website",
+  "pillar": "LABS",
+  "hook": "WATCH IT REFUSE TO GUESS",
+  "cta": "link",
+  "seconds": 28.6,
+  "mb": 7.3,
+  "caption": "Try it yourself: the assistant is on our website, link in bio.\n\nWe built the AI chatbot on our own site with three rules:\n1. It only answers from our own content\n2. It never invents a price, a client or a promise\n3. Serious enquiries go to a human, with the context attached\n\nAsk it something we never published and it tells you so. A chatbot that guesses costs you trust. One that knows its limits earns it.\n\n#AIAgents #GenerativeAI #AIAutomation #BuildWithAI #ZaiphrLabs",
+  "sources": [
+   "Zaiphr Labs' own assistant on zaiphr.in (real system)."
+  ],
+  "files": {
+   "video": "zaiphr-day22-reel.mp4",
+   "cover": "zaiphr-day22-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/42bca9f9b04609b58e92396e44271254",
+   "cover": "/_blob/92e68c29f279a01369926779c8db4ade"
+  }
+ },
+ {
+  "day": 23,
+  "date": "2026-12-29",
+  "weekday": "Tue",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "Why your chatbot makes things up",
+  "pillar": "LABS",
+  "hook": "IT CAN'T SEE YOUR DOCS",
+  "cta": "share",
+  "seconds": 23.3,
+  "mb": 6.4,
+  "caption": "Share this with whoever runs your support.\n\nYour AI chatbot isn't lying. It just can't see your documents, so a general model fills the gaps with something that sounds right.\n\nThe fix is called retrieval (RAG): before answering, the bot searches your documents, then answers only from what it found and cites it. Nothing found? It says so and hands over to a person.\n\nThat one change is the difference between a support bot people trust and one they screenshot.\n\n#AIAgents #GenerativeAI #AIAutomation #BuildWithAI #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-day23-reel.mp4",
+   "cover": "zaiphr-day23-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/3b075d27133d91545c702ddd26d4c728",
+   "cover": "/_blob/be9c863edf9a072df7a0e3be0e81d2b4"
+  }
+ },
+ {
+  "day": 24,
+  "date": "2026-12-30",
+  "weekday": "Wed",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "Our 3-minute AI news brief",
+  "pillar": "LABS",
+  "hook": "IT READS THE NEWS",
+  "cta": "link",
+  "seconds": 24.8,
+  "mb": 6.4,
+  "caption": "Read our daily AI brief free, link in bio.\n\nEvery morning at 6, a system our lab built reads the AI news so we don't have to. Nobody touches it.\n\nIt collects stories from more than a dozen trusted sources, removes duplicates, ranks what matters for business, writes a short summary with why it matters, then publishes the brief and emails subscribers.\n\nYou can build the same AI news automation for your own industry.\n\n#AIAgents #GenerativeAI #AIAutomation #BuildWithAI #ZaiphrLabs",
+  "sources": [
+   "Zaiphr Labs' AI News pipeline on zaiphr.in/news (real system; source count from config/news-sources.ts)."
+  ],
+  "files": {
+   "video": "zaiphr-day24-reel.mp4",
+   "cover": "zaiphr-day24-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/94fc7814d472ef390260ec24d33d8735",
+   "cover": "/_blob/0e023e3dbef6cfb230e79f4d10f98ddb"
+  }
+ },
+ {
+  "day": 25,
+  "date": "2026-12-31",
+  "weekday": "Thu",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "AI agent or automation?",
+  "pillar": "LABS",
+  "hook": "THE 10-SECOND TEST",
+  "cta": "save",
+  "seconds": 27.8,
+  "mb": 7.3,
+  "caption": "Save this cheat sheet for the next time someone pitches you an AI agent.\n\nAutomation follows rules: same input, same steps, every time. An AI agent reads messy input and decides the next step.\n\nInvoices in one fixed format? Automation. Cheaper and safer.\nEmails in any language, asking anything? That's an agent.\n\nThe best systems use both, with rules around the agent. Start with automation and add judgement only where you need it.\n\n#AIAgents #GenerativeAI #AIAutomation #BuildWithAI #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-day25-reel.mp4",
+   "cover": "zaiphr-day25-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/88efc64d511a604ca38089b22fe98068",
+   "cover": "/_blob/897e150c072bb820bbe6ffb2b6318449"
+  }
+ },
+ {
+  "day": 26,
+  "date": "2027-01-01",
+  "weekday": "Fri",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "The six-week AI pilot",
+  "pillar": "LABS",
+  "hook": "6 WEEKS. A VERDICT.",
+  "cta": "save",
+  "seconds": 25.8,
+  "mb": 6.4,
+  "caption": "Save this before your next AI pitch lands.\n\nAn AI pilot without an end date is a cost centre. Ours run six weeks and end in a verdict:\n\nWeek 1: one use case, and an agreed definition of success\nWeeks 2 and 3: build it on your real data\nWeek 4: test it on real cases with your experts\nWeeks 5 and 6: go or no-go\n\nA no-go in six weeks isn't failure. It's money saved. This is how our Labs Prototype engagement works.\n\n#AIAgents #GenerativeAI #AIAutomation #BuildWithAI #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-day26-reel.mp4",
+   "cover": "zaiphr-day26-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/a5ea168e8389f6dab87b24b6304da540",
+   "cover": "/_blob/8503b465fd1e4120323446c87e320676"
+  }
+ },
+ {
+  "day": 27,
+  "date": "2027-01-02",
+  "weekday": "Sat",
+  "time": "10:00 AM IST",
+  "kind": "carousel",
+  "title": "AI agent or automation? Cheat sheet",
+  "pillar": "LABS",
+  "from_day": 25,
+  "caption": "AI agent or plain automation? The 10-second test is in these 7 slides.\n\nFixed format goes to automation. Messy input goes to an agent. The best systems use both, with rules around the agent.\n\nSave this workflow automation cheat sheet for the next time someone pitches you an agent.\n\n#AIAgents #GenerativeAI #AIAutomation #BuildWithAI #ZaiphrLabs",
+  "files": {
+   "slides": [
+    "zaiphr-day27-slide-01.png",
+    "zaiphr-day27-slide-02.png",
+    "zaiphr-day27-slide-03.png",
+    "zaiphr-day27-slide-04.png",
+    "zaiphr-day27-slide-05.png",
+    "zaiphr-day27-slide-06.png",
+    "zaiphr-day27-slide-07.png"
+   ]
+  },
+  "urls": {
+   "slides": [
+    "/_blob/e98cb508ae2948ae183157efc73abf90",
+    "/_blob/b8b90cf1d3673ca3befc9597dba9a36a",
+    "/_blob/584ed38c0fd600c0aa1a7d6e707c5910",
+    "/_blob/c6cd025308eb7479c85935889dbb1464",
+    "/_blob/d895c39915c4d1f2de7622d007ca3b22",
+    "/_blob/5aeea5fc89ce33ed166de12ba82d18ef",
+    "/_blob/83af43282014ca7f6fe32223a157df69"
+   ]
+  }
+ },
+ {
+  "day": 28,
+  "date": "2027-01-03",
+  "weekday": "Sun",
+  "time": "Any time",
+  "kind": "stories",
+  "title": "Week 4 recap",
+  "frames": [
+   "1. Repost the Day 22 reel (our website's AI assistant) to Stories",
+   "2. Poll: Agent or automation for invoices in one fixed format? Agent / Automation (answer: automation)",
+   "3. Behind the scenes: the AI news brief arriving in the inbox at 6 AM",
+   "4. Question sticker: What should we build in the lab next?"
+  ]
+ },
+ {
+  "day": 29,
+  "date": "2027-01-04",
+  "weekday": "Mon",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "3 AI mistakes to avoid in 2027",
+  "pillar": "AI",
+  "hook": "STOP THESE 3",
+  "cta": "follow",
+  "seconds": 23.6,
+  "mb": 6.0,
+  "caption": "Follow for the full 2027 AI playbook. It lands tomorrow.\n\nThree AI mistakes we keep seeing:\n1. Buying tools before fixing the data they need\n2. Nobody owns the AI system after launch, so it quietly gets worse\n3. Never measuring what it saved, so you can't defend the budget\n\nFix these three and your AI adoption is already ahead of most companies.\n\n#AIConsulting #AIForBusiness #BusinessAutomation #AIStrategy #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-day29-reel.mp4",
+   "cover": "zaiphr-day29-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/8c64fb8419cb1dcb441bb716d89169cc",
+   "cover": "/_blob/47bebc6b300d6416a3db863ed75ecd9f"
+  }
+ },
+ {
+  "day": 30,
+  "date": "2027-01-05",
+  "weekday": "Tue",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "The 2027 AI playbook in 30 seconds",
+  "pillar": "AI",
+  "hook": "YOUR 2027 AI PLAN",
+  "cta": "save",
+  "seconds": 23.0,
+  "mb": 5.8,
+  "caption": "Save this for January. It's the whole plan.\n\nThe 2027 AI playbook in five steps:\n1. Filter: volume, data, cost of error\n2. Pick one workflow and map it\n3. Set the scoreboard before you build\n4. Run a six-week pilot that ends in a verdict\n5. Scale what works. Kill what doesn't.\n\nEvery step has its own reel on this page if you want the detail. This is the AI roadmap we'd hand any business starting this year.\n\n#AIConsulting #AIForBusiness #BusinessAutomation #AIStrategy #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-day30-reel.mp4",
+   "cover": "zaiphr-day30-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/416bfbba360bd02c32798edf8ad425a5",
+   "cover": "/_blob/05ef44a32b195f6c9a36a6397d46c93c"
+  }
+ }
+]
