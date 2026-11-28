@@ -105,3 +105,36 @@ export const Slide: React.FC<SlideProps> = ({ slides, index }) => {
     </AbsoluteFill>
   );
 };
+
+export type Cover2Props = { day: number; hook: string; title: string; pillar: string; promise: string; chapters: number };
+
+/** Season 2 cover, 1080x1920. Key content inside the centre 1080x1350 grid crop. */
+export const Cover2: React.FC<Cover2Props> = ({ day, hook, title, pillar, promise, chapters }) => {
+  const words = hook.split(/\s+/);
+  const longest = Math.max(...words.map((w) => w.length));
+  const size = Math.min(words.length <= 3 ? 168 : words.length <= 5 ? 136 : 116, Math.floor(900 / (longest * 0.88)));
+  return (
+    <AbsoluteFill style={{ backgroundColor: C.bg }}>
+      <Grid />
+      <div style={{ position: "absolute", right: -40, top: 520, ...display(720, 100), color: `${C.lime}0F`, lineHeight: 1 }}>{chapters > 1 ? chapters : ""}</div>
+      <div style={{ position: "absolute", top: 320, left: 90, right: 90, display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+        <div style={{ ...label(26), color: C.limeInk, background: C.lime, borderRadius: 999, padding: "10px 20px" }}>Save for later</div>
+        <div style={{ ...label(26), color: C.muted }}>Playbook {String(day).padStart(2, "0")}</div>
+      </div>
+      <div style={{ position: "absolute", top: 500, left: 90, right: 90 }}>
+        <Words text={hook} size={size} />
+        <div style={{ marginTop: 44, ...label(30), color: C.lime }}>→ {promise}</div>
+      </div>
+      <div style={{ position: "absolute", top: 1330, left: 90, right: 90, borderTop: `2px solid ${C.lineStrong}`, paddingTop: 30, display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+        <div>
+          <div style={{ ...label(20), color: C.lime, marginBottom: 10 }}>{pillar}</div>
+          <div style={{ fontFamily: F.body, fontWeight: 600, fontSize: 36, color: C.text, maxWidth: 680 }}>{title}</div>
+        </div>
+        <Mark size={70} />
+      </div>
+      <div style={{ position: "absolute", top: 1520, left: 90 }}>
+        <Wordmark height={24} />
+      </div>
+    </AbsoluteFill>
+  );
+};

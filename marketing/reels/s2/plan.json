@@ -1,0 +1,5445 @@
+{
+ "start": "2027-01-06",
+ "reels": [
+  {
+   "n": 1,
+   "date": "2027-01-06",
+   "weekday": "Wed",
+   "time": "8:30 AM IST",
+   "title": "7 automations every service business needs",
+   "pillar": "AI",
+   "chapters": 7,
+   "hook": {
+    "spoken": "Seven automations every service business should be running. Number seven pays for all the others.",
+    "onscreen": "7 AUTOMATIONS TO STEAL",
+    "promise": "#7 pays for the rest"
+   },
+   "beats": [
+    {
+     "vo": "Save this, because you'll want the list later.",
+     "on": "SAVE THIS LIST",
+     "viz": {
+      "m": "slam",
+      "text": "SAVE THIS",
+      "sub": "7 automations · 60 seconds"
+     }
+    },
+    {
+     "vo": "One. Lead capture. Every form, call and DM lands in one place, tagged by source.",
+     "on": "1. CAPTURE EVERY LEAD",
+     "viz": {
+      "m": "orbit",
+      "core": "CRM",
+      "items": [
+       "Website form",
+       "Calls",
+       "Instagram DM",
+       "WhatsApp",
+       "Email"
+      ]
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Two. Instant reply. A useful first response inside five minutes, day or night.",
+     "on": "2. REPLY IN 5 MINUTES",
+     "viz": {
+      "m": "phone",
+      "app": "WhatsApp",
+      "msgs": [
+       [
+        "in",
+        "Hi, do you do website redesigns?"
+       ],
+       [
+        "out",
+        "Yes! Here's how we work + 3 recent projects. Want a 15-min call this week?"
+       ]
+      ]
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Three. Follow-ups. Three touches over ten days, written once, sent automatically.",
+     "on": "3. AUTO FOLLOW-UPS",
+     "viz": {
+      "m": "timeline",
+      "steps": [
+       [
+        "Day 2",
+        "A useful answer"
+       ],
+       [
+        "Day 5",
+        "One proof"
+       ],
+       [
+        "Day 10",
+        "An easy no"
+       ]
+      ],
+      "active": 2
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Four. Onboarding. Welcome email, intake form and kickoff booking, the moment they pay.",
+     "on": "4. ONBOARD ON PAYMENT",
+     "viz": {
+      "m": "check",
+      "items": [
+       "Payment received",
+       "Welcome email",
+       "Intake form",
+       "Kickoff booked"
+      ],
+      "done": 4
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Five. Invoice reminders. Polite nudges before and after the due date, with a payment link.",
+     "on": "5. CHASE INVOICES",
+     "viz": {
+      "m": "email",
+      "subject": "Invoice #214 due Friday",
+      "lines": [
+       "Hi Arjun, a friendly reminder:",
+       "₹48,000 due this Friday.",
+       "Pay in one tap: [payment link]"
+      ]
+     },
+     "ch": 5
+    },
+    {
+     "vo": "Six. Review requests. Ask happy clients for a review right after a win.",
+     "on": "6. ASK FOR REVIEWS",
+     "viz": {
+      "m": "phone",
+      "app": "Notifications",
+      "notifs": [
+       [
+        "Zaiphr CRM",
+        "Project delivered: Kavya Studio"
+       ],
+       [
+        "Automation",
+        "Review request sent"
+       ],
+       [
+        "Google",
+        "New 5-star review"
+       ]
+      ]
+     },
+     "ch": 6
+    },
+    {
+     "vo": "Seven. A weekly report. Leads, revenue, cash and delays, in your inbox every Monday.",
+     "on": "7. THE MONDAY REPORT",
+     "viz": {
+      "m": "dash",
+      "tiles": [
+       [
+        "Leads",
+        "38"
+       ],
+       [
+        "Revenue",
+        "₹6.2L"
+       ],
+       [
+        "Cash in",
+        "₹4.1L"
+       ],
+       [
+        "Late jobs",
+        "3"
+       ]
+      ],
+      "flag": 3,
+      "eg": true
+     },
+     "ch": 7
+    },
+    {
+     "vo": "That's the one that pays for the rest, because you finally see where money leaks.",
+     "on": "SEE WHERE MONEY LEAKS",
+     "viz": {
+      "m": "slam",
+      "text": "SEE THE LEAKS"
+     }
+    },
+    {
+     "vo": "Start with one. Most of these run on tools you already pay for.",
+     "on": "START WITH ONE",
+     "viz": {
+      "m": "list",
+      "items": [
+       "Capture leads",
+       "Instant reply",
+       "Follow-ups",
+       "Onboarding",
+       "Invoice reminders",
+       "Review requests",
+       "Monday report"
+      ],
+      "active": -1
+     }
+    },
+    {
+     "vo": "Save this and pick your first one today.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the 7",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 2,
+   "date": "2027-01-07",
+   "weekday": "Thu",
+   "time": "8:30 AM IST",
+   "title": "5 prompts every founder should steal",
+   "pillar": "AI",
+   "chapters": 5,
+   "hook": {
+    "spoken": "Five prompts I'd give every founder. Copy them word for word.",
+    "onscreen": "5 PROMPTS. COPY THESE.",
+    "promise": "#5 is the one nobody uses"
+   },
+   "beats": [
+    {
+     "vo": "Prompt one, the critic. Act as a skeptical investor. List the five weakest assumptions in this plan, and what would prove each one wrong.",
+     "on": "1. THE CRITIC",
+     "viz": {
+      "m": "prompt",
+      "label": "Prompt 1 · The critic",
+      "text": "Act as a skeptical investor. List the 5 weakest assumptions in this plan, and what would prove each one wrong."
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Prompt two, the interview synthesiser. Group these customer notes by pain, most common first, and quote their exact words.",
+     "on": "2. THE SYNTHESISER",
+     "viz": {
+      "m": "prompt",
+      "label": "Prompt 2 · Interview synthesiser",
+      "text": "Group these customer notes by pain, most common first. Quote their exact words."
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Prompt three, the plain-English rewrite. Rewrite this for a busy buyer with twenty seconds. One promise, one proof, one next step.",
+     "on": "3. THE REWRITE",
+     "viz": {
+      "m": "prompt",
+      "label": "Prompt 3 · Plain-English rewrite",
+      "text": "Rewrite this for a busy buyer with 20 seconds. One promise, one proof, one next step."
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Prompt four, the SOP writer. Turn this transcript into numbered steps, with the owner, the tool, and how to check each step is done.",
+     "on": "4. THE SOP WRITER",
+     "viz": {
+      "m": "prompt",
+      "label": "Prompt 4 · SOP writer",
+      "text": "Turn this transcript into numbered steps, with the owner, the tool, and how to check each step is done."
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Prompt five, the pre-mortem. Almost nobody runs this one. It's a year later and this launch failed. List the seven most likely reasons, with an early warning sign for each.",
+     "on": "5. THE PRE-MORTEM",
+     "viz": {
+      "m": "prompt",
+      "label": "Prompt 5 · Pre-mortem",
+      "text": "It's a year later and this launch failed. List the 7 most likely reasons, with an early warning sign for each."
+     },
+     "ch": 5
+    },
+    {
+     "vo": "Then fix the top three before you spend a rupee.",
+     "on": "FIX THE TOP 3",
+     "viz": {
+      "m": "slam",
+      "text": "FIX THE TOP 3"
+     }
+    },
+    {
+     "vo": "The pattern behind all five: a role, your real context, and the exact format you want back.",
+     "on": "ROLE + CONTEXT + FORMAT",
+     "viz": {
+      "m": "formula",
+      "parts": [
+       "Role",
+       "+",
+       "Context",
+       "+",
+       "Format",
+       "=",
+       "Useful"
+      ]
+     }
+    },
+    {
+     "vo": "Save this so the prompts are here when you need them.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the prompts",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 3,
+   "date": "2027-01-08",
+   "weekday": "Fri",
+   "time": "8:30 AM IST",
+   "title": "The AI stack for a 10-person company",
+   "pillar": "LABS",
+   "chapters": 5,
+   "hook": {
+    "spoken": "If I ran a ten-person company in 2027, this is the AI stack I'd set up. Five layers, bottom up.",
+    "onscreen": "THE 10-PERSON AI STACK",
+    "promise": "Layer 3 is where the hours come back"
+   },
+   "beats": [
+    {
+     "vo": "Layer one, your data. One shared drive and one CRM. If it lives in someone's inbox, AI can't use it.",
+     "on": "1. ONE HOME FOR DATA",
+     "viz": {
+      "m": "stack3d",
+      "layers": [
+       "Data & docs",
+       "Team assistant",
+       "Automations",
+       "Agents",
+       "Dashboard"
+      ],
+      "active": 0
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Layer two, a team assistant connected to that data, so answers come from your documents, not the internet.",
+     "on": "2. A TEAM ASSISTANT",
+     "viz": {
+      "m": "stack3d",
+      "layers": [
+       "Data & docs",
+       "Team assistant",
+       "Automations",
+       "Agents",
+       "Dashboard"
+      ],
+      "active": 1
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Layer three, automations. The boring handoffs. Forms to CRM, invoices to accounts, tickets to the right person.",
+     "on": "3. AUTOMATE HANDOFFS",
+     "viz": {
+      "m": "stack3d",
+      "layers": [
+       "Data & docs",
+       "Team assistant",
+       "Automations",
+       "Agents",
+       "Dashboard"
+      ],
+      "active": 2
+     },
+     "ch": 3
+    },
+    {
+     "vo": "This is where the hours come back.",
+     "on": "HOURS COME BACK HERE",
+     "viz": {
+      "m": "slam",
+      "text": "HOURS BACK"
+     }
+    },
+    {
+     "vo": "Layer four, a few agents, only for messy work like replying to enquiries or reading contracts, with a human approving.",
+     "on": "4. AGENTS, WITH APPROVAL",
+     "viz": {
+      "m": "stack3d",
+      "layers": [
+       "Data & docs",
+       "Team assistant",
+       "Automations",
+       "Agents",
+       "Dashboard"
+      ],
+      "active": 3
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Layer five, one dashboard. Hours saved, cycle time and errors, reviewed every week.",
+     "on": "5. ONE DASHBOARD",
+     "viz": {
+      "m": "stack3d",
+      "layers": [
+       "Data & docs",
+       "Team assistant",
+       "Automations",
+       "Agents",
+       "Dashboard"
+      ],
+      "active": 4
+     },
+     "ch": 5
+    },
+    {
+     "vo": "Build it bottom up. Most companies start at the top with a shiny agent, and wonder why it breaks.",
+     "on": "BUILD BOTTOM UP",
+     "viz": {
+      "m": "vs",
+      "left": [
+       "Bottom up",
+       "it holds"
+      ],
+      "right": [
+       "Top down",
+       "it breaks"
+      ],
+      "win": "left"
+     }
+    },
+    {
+     "vo": "Get layers one and three right, and everything above them gets easier.",
+     "on": "LAYERS 1 + 3 FIRST",
+     "viz": {
+      "m": "stack3d",
+      "layers": [
+       "Data & docs",
+       "Team assistant",
+       "Automations",
+       "Agents",
+       "Dashboard"
+      ],
+      "active": -1,
+      "glow": [
+       0,
+       2
+      ]
+     }
+    },
+    {
+     "vo": "Save this stack for your next planning meeting.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the stack",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 4,
+   "date": "2027-01-09",
+   "weekday": "Sat",
+   "time": "10:00 AM IST",
+   "title": "Write an SOP in 10 minutes with AI",
+   "pillar": "FOUNDER",
+   "chapters": 5,
+   "hook": {
+    "spoken": "Your team keeps asking you how to do things. Here's how to write an SOP in ten minutes, with AI.",
+    "onscreen": "SOPs IN 10 MINUTES",
+    "promise": "Step 4 makes it stick"
+   },
+   "beats": [
+    {
+     "vo": "Step one. Record your screen while you do the task once, talking out loud as you go.",
+     "on": "1. RECORD IT ONCE",
+     "viz": {
+      "m": "rec",
+      "label": "Recording · Raising an invoice",
+      "steps": [
+       "Open accounts",
+       "New invoice",
+       "Add GST",
+       "Send + log"
+      ]
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Step two. Export the transcript. Most recording tools give you one.",
+     "on": "2. GET THE TRANSCRIPT",
+     "viz": {
+      "m": "doc",
+      "title": "Transcript · 6 min",
+      "lines": [
+       "So first I open the accounts tab,",
+       "then click new invoice, pick the client,",
+       "add the GST line, and..."
+      ]
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Step three. Paste it into an AI assistant with this prompt. Turn this into numbered steps, with the tool, the owner, and how to check each step. Add common mistakes at the end.",
+     "on": "3. USE THIS PROMPT",
+     "viz": {
+      "m": "prompt",
+      "label": "SOP prompt",
+      "text": "Turn this into numbered steps, with the tool, the owner, and how to check each step. Add common mistakes at the end."
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Step four. Hand it to the newest person on the team. Every question they ask is a missing step. Add it.",
+     "on": "4. TEST WITH A NEWBIE",
+     "viz": {
+      "m": "chat",
+      "msgs": [
+       [
+        "in",
+        "Step 3 says 'add GST'. Which rate?"
+       ],
+       [
+        "out",
+        "Good catch. Adding the rate table to step 3."
+       ]
+      ],
+      "brand": "Team chat"
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Step five. Store it where the work happens, linked from the task, not buried in a folder.",
+     "on": "5. LINK IT TO THE TASK",
+     "viz": {
+      "m": "flow",
+      "nodes": [
+       "Task: raise invoice",
+       "SOP link",
+       "Done ✓"
+      ],
+      "active": 2,
+      "tone": "good"
+     },
+     "ch": 5
+    },
+    {
+     "vo": "Keep each SOP to one page. If it needs more, it's two processes.",
+     "on": "ONE PAGE EACH",
+     "viz": {
+      "m": "doc",
+      "title": "SOP · Raise an invoice",
+      "lines": [
+       "7 steps · 1 page",
+       "Owner: Accounts",
+       "Updated: Jan 2027"
+      ]
+     }
+    },
+    {
+     "vo": "Ten SOPs like this and you stop being the bottleneck.",
+     "on": "10 SOPs = FREEDOM",
+     "viz": {
+      "m": "slam",
+      "text": "NOT THE BOTTLENECK"
+     }
+    },
+    {
+     "vo": "Start with the task people ask you about most.",
+     "on": "START WITH THE TOP ASK",
+     "viz": {
+      "m": "bars",
+      "bars": [
+       [
+        "Invoices",
+        9
+       ],
+       [
+        "Client setup",
+        6
+       ],
+       [
+        "Reports",
+        4
+       ]
+      ],
+      "unit": "",
+      "highlight": 0,
+      "eg": true
+     }
+    },
+    {
+     "vo": "Save this and write your first one this week.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the method",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 5,
+   "date": "2027-01-10",
+   "weekday": "Sun",
+   "time": "10:00 AM IST",
+   "title": "Pick your first AI project with a 2x2",
+   "pillar": "AI",
+   "chapters": 4,
+   "hook": {
+    "spoken": "Most companies pick their first AI project by excitement. Use this two-by-two instead.",
+    "onscreen": "THE AI 2x2",
+    "promise": "Top-left wins. Here's why."
+   },
+   "beats": [
+    {
+     "vo": "Draw two lines. Impact up the side. Effort along the bottom.",
+     "on": "IMPACT × EFFORT",
+     "viz": {
+      "m": "matrix",
+      "x": "Effort",
+      "y": "Impact",
+      "dots": []
+     }
+    },
+    {
+     "vo": "Now list every AI idea your team has, and place each one.",
+     "on": "PLACE EVERY IDEA",
+     "viz": {
+      "m": "matrix",
+      "x": "Effort",
+      "y": "Impact",
+      "dots": [
+       [
+        "FAQ bot",
+        0.12,
+        0.68
+       ],
+       [
+        "Invoice reading",
+        0.36,
+        0.58
+       ],
+       [
+        "Sales agent",
+        0.8,
+        0.8
+       ],
+       [
+        "Custom model",
+        0.88,
+        0.35
+       ],
+       [
+        "Slide maker",
+        0.2,
+        0.22
+       ],
+       [
+        "Lead replies",
+        0.26,
+        0.9
+       ]
+      ]
+     }
+    },
+    {
+     "vo": "Score impact by hours saved or revenue touched. Score effort by data, integrations and risk.",
+     "on": "SCORE HONESTLY",
+     "viz": {
+      "m": "formula",
+      "parts": [
+       "Impact",
+       "=",
+       "Hours",
+       "+",
+       "Revenue"
+      ]
+     }
+    },
+    {
+     "vo": "Top left. High impact, low effort. Your first project lives here.",
+     "on": "1. QUICK WINS",
+     "viz": {
+      "m": "matrix",
+      "x": "Effort",
+      "y": "Impact",
+      "dots": [
+       [
+        "FAQ bot",
+        0.12,
+        0.68
+       ],
+       [
+        "Invoice reading",
+        0.36,
+        0.58
+       ],
+       [
+        "Sales agent",
+        0.8,
+        0.8
+       ],
+       [
+        "Custom model",
+        0.88,
+        0.35
+       ],
+       [
+        "Slide maker",
+        0.2,
+        0.22
+       ],
+       [
+        "Lead replies",
+        0.26,
+        0.9
+       ]
+      ],
+      "quad": 0
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Top right. Big bets. Plan them after your first win.",
+     "on": "2. BIG BETS",
+     "viz": {
+      "m": "matrix",
+      "x": "Effort",
+      "y": "Impact",
+      "dots": [
+       [
+        "FAQ bot",
+        0.12,
+        0.68
+       ],
+       [
+        "Invoice reading",
+        0.36,
+        0.58
+       ],
+       [
+        "Sales agent",
+        0.8,
+        0.8
+       ],
+       [
+        "Custom model",
+        0.88,
+        0.35
+       ],
+       [
+        "Slide maker",
+        0.2,
+        0.22
+       ],
+       [
+        "Lead replies",
+        0.26,
+        0.9
+       ]
+      ],
+      "quad": 1
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Bottom left. Nice to haves. Let a curious teammate play with them.",
+     "on": "3. NICE TO HAVES",
+     "viz": {
+      "m": "matrix",
+      "x": "Effort",
+      "y": "Impact",
+      "dots": [
+       [
+        "FAQ bot",
+        0.12,
+        0.68
+       ],
+       [
+        "Invoice reading",
+        0.36,
+        0.58
+       ],
+       [
+        "Sales agent",
+        0.8,
+        0.8
+       ],
+       [
+        "Custom model",
+        0.88,
+        0.35
+       ],
+       [
+        "Slide maker",
+        0.2,
+        0.22
+       ],
+       [
+        "Lead replies",
+        0.26,
+        0.9
+       ]
+      ],
+      "quad": 2
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Bottom right. Expensive distractions. Kill them now, politely.",
+     "on": "4. KILL THESE",
+     "viz": {
+      "m": "matrix",
+      "x": "Effort",
+      "y": "Impact",
+      "dots": [
+       [
+        "FAQ bot",
+        0.12,
+        0.68
+       ],
+       [
+        "Invoice reading",
+        0.36,
+        0.58
+       ],
+       [
+        "Sales agent",
+        0.8,
+        0.8
+       ],
+       [
+        "Custom model",
+        0.88,
+        0.35
+       ],
+       [
+        "Slide maker",
+        0.2,
+        0.22
+       ],
+       [
+        "Lead replies",
+        0.26,
+        0.9
+       ]
+      ],
+      "quad": 3
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Most teams start top right because it's exciting. That's where pilots stall.",
+     "on": "WHERE PILOTS STALL",
+     "viz": {
+      "m": "strike",
+      "text": "Start with the big bet"
+     }
+    },
+    {
+     "vo": "One win from the top left buys you the trust and the budget for everything else.",
+     "on": "ONE WIN BUYS TRUST",
+     "viz": {
+      "m": "slam",
+      "text": "WIN SMALL FIRST"
+     }
+    },
+    {
+     "vo": "Save this before your next AI brainstorm.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the 2x2",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 6,
+   "date": "2027-01-11",
+   "weekday": "Mon",
+   "time": "8:30 AM IST",
+   "title": "The 4-line cold email",
+   "pillar": "GROWTH",
+   "chapters": 4,
+   "hook": {
+    "spoken": "Your cold emails are too long. Here's a four-line structure you can steal.",
+    "onscreen": "THE 4-LINE COLD EMAIL",
+    "promise": "Line 4 gets the reply"
+   },
+   "beats": [
+    {
+     "vo": "Line one. Something specific about them. Not 'I came across your profile'. Something only they would recognise.",
+     "on": "1. ABOUT THEM",
+     "viz": {
+      "m": "email",
+      "subject": "Your Pune clinic launch",
+      "lines": [
+       "Saw you opened a second clinic in Pune last month."
+      ],
+      "active": 0
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Line two. The problem you see in companies like theirs, in their words.",
+     "on": "2. THEIR PROBLEM",
+     "viz": {
+      "m": "email",
+      "subject": "Your Pune clinic launch",
+      "lines": [
+       "Saw you opened a second clinic in Pune last month.",
+       "Most clinics we talk to lose bookings when calls go unanswered."
+      ],
+      "active": 1
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Line three. One proof. A result, a client type, or a number you can back up.",
+     "on": "3. ONE PROOF",
+     "viz": {
+      "m": "email",
+      "subject": "Your Pune clinic launch",
+      "lines": [
+       "Saw you opened a second clinic in Pune last month.",
+       "Most clinics we talk to lose bookings when calls go unanswered.",
+       "We built a WhatsApp booking assistant for a dental chain."
+      ],
+      "active": 2
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Line four. A question that's easy to say yes to. Not a thirty minute call. Just, worth a look?",
+     "on": "4. AN EASY YES",
+     "viz": {
+      "m": "email",
+      "subject": "Your Pune clinic launch",
+      "lines": [
+       "Saw you opened a second clinic in Pune last month.",
+       "Most clinics we talk to lose bookings when calls go unanswered.",
+       "We built a WhatsApp booking assistant for a dental chain.",
+       "Worth a 2-minute look?"
+      ],
+      "active": 3
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Read it back and delete every line that's about you. The email is about them.",
+     "on": "MAKE IT ABOUT THEM",
+     "viz": {
+      "m": "strike",
+      "text": "We are a leading agency"
+     }
+    },
+    {
+     "vo": "Under ninety words. No attachments. No links in the first email.",
+     "on": "UNDER 90 WORDS",
+     "viz": {
+      "m": "check",
+      "items": [
+       "Under 90 words",
+       "No attachments",
+       "No links in email 1",
+       "One question"
+      ],
+      "done": 4
+     }
+    },
+    {
+     "vo": "AI can research line one for every prospect, but a person checks every email before it goes.",
+     "on": "AI RESEARCHES, YOU CHECK",
+     "viz": {
+      "m": "flow",
+      "nodes": [
+       "Prospect list",
+       "AI research",
+       "You check",
+       "Send"
+      ],
+      "active": 2
+     }
+    },
+    {
+     "vo": "Send twenty good ones, not two thousand bad ones.",
+     "on": "20 GOOD > 2,000 BAD",
+     "viz": {
+      "m": "vs",
+      "left": [
+       "20",
+       "researched"
+      ],
+      "right": [
+       "2,000",
+       "blasted"
+      ],
+      "win": "left"
+     }
+    },
+    {
+     "vo": "No reply? Follow up twice, a few days apart, each time with something new. Then stop.",
+     "on": "FOLLOW UP TWICE, THEN STOP",
+     "viz": {
+      "m": "timeline",
+      "steps": [
+       [
+        "Day 0",
+        "Email 1"
+       ],
+       [
+        "Day 4",
+        "A new angle"
+       ],
+       [
+        "Day 9",
+        "An easy no"
+       ]
+      ],
+      "active": 2
+     }
+    },
+    {
+     "vo": "Share this with whoever writes your outreach.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Share with sales",
+      "kind": "share"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "share"
+  },
+  {
+   "n": 7,
+   "date": "2027-01-12",
+   "weekday": "Tue",
+   "time": "8:30 AM IST",
+   "title": "Build an AI support agent in 5 steps",
+   "pillar": "LABS",
+   "chapters": 5,
+   "hook": {
+    "spoken": "Here's how we build an AI support agent that doesn't make things up. Five steps.",
+    "onscreen": "AI SUPPORT IN 5 STEPS",
+    "promise": "Step 4 stops the guessing"
+   },
+   "beats": [
+    {
+     "vo": "Step one. Collect your real answers. FAQs, policies, past tickets. If it isn't written down, the agent can't know it.",
+     "on": "1. COLLECT REAL ANSWERS",
+     "viz": {
+      "m": "stack",
+      "items": [
+       "FAQs",
+       "Refund policy",
+       "Past tickets",
+       "Price list",
+       "Product docs"
+      ],
+      "label": "Your knowledge"
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Step two. Split them into small chunks, each about one question, so the right piece is easy to find.",
+     "on": "2. SPLIT INTO CHUNKS",
+     "viz": {
+      "m": "chunks",
+      "doc": "Refund policy",
+      "n": 6
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Step three. When a question comes in, search those chunks first, and pass only the best matches to the model.",
+     "on": "3. SEARCH FIRST",
+     "viz": {
+      "m": "flow",
+      "nodes": [
+       "Question",
+       "Search chunks",
+       "Top 3 matches",
+       "Model"
+      ],
+      "active": 2
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Step four. Guardrails. Answer only from what was found, show the source, and never guess a price or a policy.",
+     "on": "4. GUARDRAILS",
+     "viz": {
+      "m": "rules",
+      "items": [
+       "Only answer from sources",
+       "Show the source",
+       "Never guess prices"
+      ],
+      "active": 2
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Step five. Hand over to a human with the full conversation when it isn't sure, or when the customer is upset.",
+     "on": "5. HUMAN HANDOFF",
+     "viz": {
+      "m": "phone",
+      "app": "Support",
+      "msgs": [
+       [
+        "in",
+        "This is the third time my order is late."
+       ],
+       [
+        "out",
+        "I'm sorry. I'm connecting you to Priya from our team now, with your order details."
+       ]
+      ]
+     },
+     "ch": 5
+    },
+    {
+     "vo": "Then read fifty real conversations every week and fix the gaps.",
+     "on": "READ 50 CHATS A WEEK",
+     "viz": {
+      "m": "count",
+      "to": 50,
+      "label": "conversations reviewed weekly"
+     }
+    },
+    {
+     "vo": "That's the difference between a demo and a support agent people trust.",
+     "on": "DEMO vs TRUSTED",
+     "viz": {
+      "m": "vs",
+      "left": [
+       "Demo",
+       "guesses"
+      ],
+      "right": [
+       "Trusted",
+       "cites + hands off"
+      ],
+      "win": "right"
+     }
+    },
+    {
+     "vo": "Save this before you build yours.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the 5 steps",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 8,
+   "date": "2027-01-13",
+   "weekday": "Wed",
+   "time": "8:30 AM IST",
+   "title": "6 numbers every startup should track weekly",
+   "pillar": "FOUNDER",
+   "chapters": 6,
+   "hook": {
+    "spoken": "If you only track six numbers every week, track these.",
+    "onscreen": "6 NUMBERS. EVERY WEEK.",
+    "promise": "#6 is the early warning"
+   },
+   "beats": [
+    {
+     "vo": "Not vanity metrics. Not followers. These six tell you whether the business is actually healthy.",
+     "on": "NOT VANITY METRICS",
+     "viz": {
+      "m": "strike",
+      "text": "Followers + page views"
+     }
+    },
+    {
+     "vo": "One. New qualified leads. Not visitors. Leads that could actually buy.",
+     "on": "1. QUALIFIED LEADS",
+     "viz": {
+      "m": "dash",
+      "tiles": [
+       [
+        "Qualified leads",
+        "42"
+       ],
+       [
+        "Lead → customer",
+        "—"
+       ],
+       [
+        "Cash collected",
+        "—"
+       ],
+       [
+        "Runway",
+        "—"
+       ],
+       [
+        "Repeat rate",
+        "—"
+       ],
+       [
+        "Time to deliver",
+        "—"
+       ]
+      ],
+      "active": 0,
+      "eg": true
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Two. Conversion from lead to customer.",
+     "on": "2. CONVERSION",
+     "viz": {
+      "m": "dash",
+      "tiles": [
+       [
+        "Qualified leads",
+        "42"
+       ],
+       [
+        "Lead → customer",
+        "14%"
+       ],
+       [
+        "Cash collected",
+        "—"
+       ],
+       [
+        "Runway",
+        "—"
+       ],
+       [
+        "Repeat rate",
+        "—"
+       ],
+       [
+        "Time to deliver",
+        "—"
+       ]
+      ],
+      "active": 1,
+      "eg": true
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Three. Revenue collected. Not invoiced. Cash that's actually in the bank.",
+     "on": "3. CASH COLLECTED",
+     "viz": {
+      "m": "dash",
+      "tiles": [
+       [
+        "Qualified leads",
+        "42"
+       ],
+       [
+        "Lead → customer",
+        "14%"
+       ],
+       [
+        "Cash collected",
+        "₹9.4L"
+       ],
+       [
+        "Runway",
+        "—"
+       ],
+       [
+        "Repeat rate",
+        "—"
+       ],
+       [
+        "Time to deliver",
+        "—"
+       ]
+      ],
+      "active": 2,
+      "eg": true
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Four. Runway in months, at today's spend.",
+     "on": "4. RUNWAY",
+     "viz": {
+      "m": "dash",
+      "tiles": [
+       [
+        "Qualified leads",
+        "42"
+       ],
+       [
+        "Lead → customer",
+        "14%"
+       ],
+       [
+        "Cash collected",
+        "₹9.4L"
+       ],
+       [
+        "Runway",
+        "11 mo"
+       ],
+       [
+        "Repeat rate",
+        "—"
+       ],
+       [
+        "Time to deliver",
+        "—"
+       ]
+      ],
+      "active": 3,
+      "eg": true
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Five. Repeat or churn rate. Are customers staying?",
+     "on": "5. REPEAT RATE",
+     "viz": {
+      "m": "dash",
+      "tiles": [
+       [
+        "Qualified leads",
+        "42"
+       ],
+       [
+        "Lead → customer",
+        "14%"
+       ],
+       [
+        "Cash collected",
+        "₹9.4L"
+       ],
+       [
+        "Runway",
+        "11 mo"
+       ],
+       [
+        "Repeat rate",
+        "61%"
+       ],
+       [
+        "Time to deliver",
+        "—"
+       ]
+      ],
+      "active": 4,
+      "eg": true
+     },
+     "ch": 5
+    },
+    {
+     "vo": "Six. Time to deliver. How long from yes to done. When this creeps up, quality and margins fall next.",
+     "on": "6. TIME TO DELIVER",
+     "viz": {
+      "m": "dash",
+      "tiles": [
+       [
+        "Qualified leads",
+        "42"
+       ],
+       [
+        "Lead → customer",
+        "14%"
+       ],
+       [
+        "Cash collected",
+        "₹9.4L"
+       ],
+       [
+        "Runway",
+        "11 mo"
+       ],
+       [
+        "Repeat rate",
+        "61%"
+       ],
+       [
+        "Time to deliver",
+        "9 days ↑"
+       ]
+      ],
+      "active": 5,
+      "flag": 5,
+      "eg": true
+     },
+     "ch": 6
+    },
+    {
+     "vo": "That's your early warning. It moves before revenue does.",
+     "on": "THE EARLY WARNING",
+     "viz": {
+      "m": "curve",
+      "label": "Delivery time creeping up",
+      "down": false,
+      "warn": true
+     }
+    },
+    {
+     "vo": "Put all six on one screen, and let AI pull them every Monday morning.",
+     "on": "ONE SCREEN, EVERY MONDAY",
+     "viz": {
+      "m": "flow",
+      "nodes": [
+       "CRM",
+       "Bank",
+       "Projects",
+       "Monday dashboard"
+      ],
+      "active": 3,
+      "tone": "good"
+     }
+    },
+    {
+     "vo": "Show the trend, not just this week. Four weeks side by side tells you more than one big number.",
+     "on": "SHOW THE TREND",
+     "viz": {
+      "m": "bars",
+      "bars": [
+       [
+        "Wk 1",
+        7
+       ],
+       [
+        "Wk 2",
+        8
+       ],
+       [
+        "Wk 3",
+        9
+       ],
+       [
+        "Wk 4",
+        11
+       ]
+      ],
+      "unit": "d",
+      "highlight": 3,
+      "eg": true
+     }
+    },
+    {
+     "vo": "If a number moves, ask why before you ask how.",
+     "on": "ASK WHY FIRST",
+     "viz": {
+      "m": "slam",
+      "text": "WHY BEFORE HOW"
+     }
+    },
+    {
+     "vo": "Save this and build your dashboard this week.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the 6",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 9,
+   "date": "2027-01-14",
+   "weekday": "Thu",
+   "time": "8:30 AM IST",
+   "title": "The 30-day AI rollout plan",
+   "pillar": "AI",
+   "chapters": 4,
+   "hook": {
+    "spoken": "Rolling out AI to your team? Here's a thirty day plan people actually use.",
+    "onscreen": "30-DAY AI ROLLOUT",
+    "promise": "Week 4 is where most stop"
+   },
+   "beats": [
+    {
+     "vo": "Most teams buy licences, send one email, and hope. Here's what to do instead, week by week.",
+     "on": "DON'T JUST BUY LICENCES",
+     "viz": {
+      "m": "strike",
+      "text": "Licences + one email"
+     }
+    },
+    {
+     "vo": "Week one. Pick three workflows people hate. Measure how long they take today.",
+     "on": "WEEK 1: PICK 3",
+     "viz": {
+      "m": "timeline",
+      "steps": [
+       [
+        "Week 1",
+        "Pick 3 workflows"
+       ],
+       [
+        "Week 2",
+        "Set up + prompts"
+       ],
+       [
+        "Week 3",
+        "Train on real work"
+       ],
+       [
+        "Week 4",
+        "Measure + share"
+       ]
+      ],
+      "active": 0
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Week two. Set up the tool, and write prompts for those three workflows only. Not a hundred use cases.",
+     "on": "WEEK 2: ONLY THOSE 3",
+     "viz": {
+      "m": "timeline",
+      "steps": [
+       [
+        "Week 1",
+        "Pick 3 workflows"
+       ],
+       [
+        "Week 2",
+        "Set up + prompts"
+       ],
+       [
+        "Week 3",
+        "Train on real work"
+       ],
+       [
+        "Week 4",
+        "Measure + share"
+       ]
+      ],
+      "active": 1
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Week three. Train in small groups, on their real work, with one champion in every team.",
+     "on": "WEEK 3: TRAIN ON REAL WORK",
+     "viz": {
+      "m": "timeline",
+      "steps": [
+       [
+        "Week 1",
+        "Pick 3 workflows"
+       ],
+       [
+        "Week 2",
+        "Set up + prompts"
+       ],
+       [
+        "Week 3",
+        "Train on real work"
+       ],
+       [
+        "Week 4",
+        "Measure + share"
+       ]
+      ],
+      "active": 2
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Week four. Measure again, and share the hours saved with the whole company.",
+     "on": "WEEK 4: MEASURE + SHARE",
+     "viz": {
+      "m": "timeline",
+      "steps": [
+       [
+        "Week 1",
+        "Pick 3 workflows"
+       ],
+       [
+        "Week 2",
+        "Set up + prompts"
+       ],
+       [
+        "Week 3",
+        "Train on real work"
+       ],
+       [
+        "Week 4",
+        "Measure + share"
+       ]
+      ],
+      "active": 3
+     },
+     "ch": 4
+    },
+    {
+     "vo": "This is the step most teams skip, and it's the one that gets the next budget approved.",
+     "on": "THE STEP MOST SKIP",
+     "viz": {
+      "m": "bars",
+      "bars": [
+       [
+        "Before",
+        6
+       ],
+       [
+        "After",
+        2
+       ]
+      ],
+      "unit": "h",
+      "highlight": 1,
+      "eg": true
+     }
+    },
+    {
+     "vo": "Then write a one page AI policy. What data can go in, what can't, and who to ask.",
+     "on": "A 1-PAGE AI POLICY",
+     "viz": {
+      "m": "doc",
+      "title": "AI policy · v1",
+      "lines": [
+       "Allowed: drafts, summaries, research",
+       "Never: customer data, passwords",
+       "Questions: ask Meera"
+      ]
+     }
+    },
+    {
+     "vo": "Keep a shared prompt library, so the best prompt from one person becomes everyone's prompt.",
+     "on": "A SHARED PROMPT LIBRARY",
+     "viz": {
+      "m": "stack",
+      "items": [
+       "Proposal prompt",
+       "Summary prompt",
+       "Reply prompt",
+       "Report prompt"
+      ],
+      "label": "Team prompt library"
+     }
+    },
+    {
+     "vo": "Rollouts fail when people get a login and no workflow. Give them the workflow.",
+     "on": "GIVE THEM THE WORKFLOW",
+     "viz": {
+      "m": "vs",
+      "left": [
+       "Login",
+       "unused"
+      ],
+      "right": [
+       "Workflow",
+       "used daily"
+      ],
+      "win": "right"
+     }
+    },
+    {
+     "vo": "Save this plan for your rollout.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the plan",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 10,
+   "date": "2027-01-15",
+   "weekday": "Fri",
+   "time": "8:30 AM IST",
+   "title": "The founder time audit",
+   "pillar": "FOUNDER",
+   "chapters": 4,
+   "hook": {
+    "spoken": "You're busy, not productive. Run this time audit this week.",
+    "onscreen": "THE FOUNDER TIME AUDIT",
+    "promise": "Bucket 1 frees the most time"
+   },
+   "beats": [
+    {
+     "vo": "Write down everything you did last week, in thirty minute blocks.",
+     "on": "LIST LAST WEEK",
+     "viz": {
+      "m": "calendar",
+      "weeks": 1,
+      "rows": [
+       "Mon",
+       "Tue",
+       "Wed",
+       "Thu",
+       "Fri"
+      ],
+      "mark": "fill"
+     }
+    },
+    {
+     "vo": "Now sort every block into four buckets.",
+     "on": "4 BUCKETS",
+     "viz": {
+      "m": "buckets",
+      "cols": [
+       "Delete",
+       "Automate",
+       "Delegate",
+       "Keep"
+      ],
+      "items": [],
+      "upto": 0
+     }
+    },
+    {
+     "vo": "Delete. Things nobody would miss. Status meetings. Reports nobody reads.",
+     "on": "1. DELETE",
+     "viz": {
+      "m": "buckets",
+      "cols": [
+       "Delete",
+       "Automate",
+       "Delegate",
+       "Keep"
+      ],
+      "items": [
+       [
+        "Status meeting",
+        0
+       ],
+       [
+        "Unread report",
+        0
+       ]
+      ],
+      "upto": 2
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Automate. Repetitive work with clear rules. Data entry, reminders, scheduling.",
+     "on": "2. AUTOMATE",
+     "viz": {
+      "m": "buckets",
+      "cols": [
+       "Delete",
+       "Automate",
+       "Delegate",
+       "Keep"
+      ],
+      "items": [
+       [
+        "Status meeting",
+        0
+       ],
+       [
+        "Unread report",
+        0
+       ],
+       [
+        "Data entry",
+        1
+       ],
+       [
+        "Reminders",
+        1
+       ]
+      ],
+      "upto": 4
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Delegate. Work someone else can do eighty percent as well as you.",
+     "on": "3. DELEGATE",
+     "viz": {
+      "m": "buckets",
+      "cols": [
+       "Delete",
+       "Automate",
+       "Delegate",
+       "Keep"
+      ],
+      "items": [
+       [
+        "Status meeting",
+        0
+       ],
+       [
+        "Unread report",
+        0
+       ],
+       [
+        "Data entry",
+        1
+       ],
+       [
+        "Reminders",
+        1
+       ],
+       [
+        "Vendor calls",
+        2
+       ],
+       [
+        "First drafts",
+        2
+       ]
+      ],
+      "upto": 6
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Keep. Only what truly needs you. Big client calls, hiring, strategy.",
+     "on": "4. KEEP",
+     "viz": {
+      "m": "buckets",
+      "cols": [
+       "Delete",
+       "Automate",
+       "Delegate",
+       "Keep"
+      ],
+      "items": [
+       [
+        "Status meeting",
+        0
+       ],
+       [
+        "Unread report",
+        0
+       ],
+       [
+        "Data entry",
+        1
+       ],
+       [
+        "Reminders",
+        1
+       ],
+       [
+        "Vendor calls",
+        2
+       ],
+       [
+        "First drafts",
+        2
+       ],
+       [
+        "Key clients",
+        3
+       ],
+       [
+        "Hiring",
+        3
+       ]
+      ],
+      "upto": 8
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Then put a number next to each bucket. Hours per week. That number is your hidden capacity.",
+     "on": "COUNT THE HOURS",
+     "viz": {
+      "m": "bars",
+      "bars": [
+       [
+        "Delete",
+        5
+       ],
+       [
+        "Automate",
+        7
+       ],
+       [
+        "Delegate",
+        9
+       ],
+       [
+        "Keep",
+        19
+       ]
+      ],
+      "unit": "h",
+      "highlight": 3,
+      "eg": true
+     }
+    },
+    {
+     "vo": "Most founders find a big part of their week sits in the first three buckets.",
+     "on": "MOST TIME IS IN 1–3",
+     "viz": {
+      "m": "slam",
+      "text": "FREE YOUR WEEK"
+     }
+    },
+    {
+     "vo": "And delete first. Automating a useless task just makes it fast and useless.",
+     "on": "DELETE BEFORE AUTOMATE",
+     "viz": {
+      "m": "strike",
+      "text": "Automate everything"
+     }
+    },
+    {
+     "vo": "Repeat it every quarter. Work creeps back in, and the audit catches it.",
+     "on": "REPEAT EVERY QUARTER",
+     "viz": {
+      "m": "calendar",
+      "weeks": 4,
+      "mark": "weekly"
+     }
+    },
+    {
+     "vo": "Save this and run the audit on Friday.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the audit",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 11,
+   "date": "2027-01-16",
+   "weekday": "Sat",
+   "time": "10:00 AM IST",
+   "title": "3 ways to price a service",
+   "pillar": "GROWTH",
+   "chapters": 3,
+   "hook": {
+    "spoken": "There are only three ways to price a service. Most agencies pick the worst one.",
+    "onscreen": "3 WAYS TO PRICE",
+    "promise": "#3 grows with you"
+   },
+   "beats": [
+    {
+     "vo": "One. Hourly. Easy to sell, but you're punished for getting faster. The better you get, the less you earn.",
+     "on": "1. HOURLY",
+     "viz": {
+      "m": "curve",
+      "label": "Skill up, earnings down",
+      "down": true
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Two. Fixed project. The client knows the cost up front. You win when you're efficient, and lose when scope creeps.",
+     "on": "2. FIXED PROJECT",
+     "viz": {
+      "m": "scale",
+      "left": "Efficient",
+      "right": "Scope creep",
+      "tip": 0
+     },
+     "ch": 2
+    },
+    {
+     "vo": "So write the scope tightly. What's included, and what isn't.",
+     "on": "WRITE SCOPE TIGHTLY",
+     "viz": {
+      "m": "check",
+      "items": [
+       "5-page website",
+       "2 rounds of changes",
+       "Copywriting",
+       "Ongoing SEO"
+      ],
+      "done": 2,
+      "strike": [
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "vo": "Three. Value based, or a retainer. Priced on the outcome, or on ongoing access. Harder to sell, but it grows as you get better.",
+     "on": "3. VALUE / RETAINER",
+     "viz": {
+      "m": "curve",
+      "label": "Grows as you get better"
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Here's how to move up. Package your hourly work into a fixed offer, with one clear deliverable.",
+     "on": "PACKAGE IT",
+     "viz": {
+      "m": "tiers",
+      "names": [
+       "Hourly",
+       "Package",
+       "Retainer"
+      ],
+      "active": 1
+     }
+    },
+    {
+     "vo": "Then add a monthly retainer for what happens after delivery. Support, improvements, reporting.",
+     "on": "THEN ADD A RETAINER",
+     "viz": {
+      "m": "tiers",
+      "names": [
+       "Hourly",
+       "Package",
+       "Retainer"
+      ],
+      "active": 2
+     }
+    },
+    {
+     "vo": "And move new clients to the new pricing first. Existing clients can move at renewal.",
+     "on": "NEW CLIENTS FIRST",
+     "viz": {
+      "m": "timeline",
+      "steps": [
+       [
+        "Now",
+        "New clients: new price"
+       ],
+       [
+        "Renewal",
+        "Existing clients move"
+       ]
+      ],
+      "active": 1
+     }
+    },
+    {
+     "vo": "Price the outcome. List what's included. Say what isn't.",
+     "on": "PRICE THE OUTCOME",
+     "viz": {
+      "m": "slam",
+      "text": "PRICE THE OUTCOME"
+     }
+    },
+    {
+     "vo": "Save this before your next proposal.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the models",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 12,
+   "date": "2027-01-17",
+   "weekday": "Sun",
+   "time": "10:00 AM IST",
+   "title": "5 signs your business is ready for AI",
+   "pillar": "AI",
+   "chapters": 5,
+   "hook": {
+    "spoken": "Not every business is ready for AI. Here are five signs yours is.",
+    "onscreen": "READY FOR AI? 5 SIGNS",
+    "promise": "No #2? Stop here."
+   },
+   "beats": [
+    {
+     "vo": "Answer honestly. Tick each one only if it's true today, not next quarter.",
+     "on": "TRUE TODAY?",
+     "viz": {
+      "m": "slam",
+      "text": "TRUE TODAY?"
+     }
+    },
+    {
+     "vo": "One. You repeat the same task fifty times a week or more.",
+     "on": "1. HIGH VOLUME",
+     "viz": {
+      "m": "check",
+      "items": [
+       "Task repeats 50+ times a week",
+       "Data is digital, in one place",
+       "Good result fits one sentence",
+       "Someone owns the process",
+       "You know today's cost"
+      ],
+      "done": 1
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Two. The data that task needs is already digital, and in one place. Without this one, stop.",
+     "on": "2. DATA IN ONE PLACE",
+     "viz": {
+      "m": "check",
+      "items": [
+       "Task repeats 50+ times a week",
+       "Data is digital, in one place",
+       "Good result fits one sentence",
+       "Someone owns the process",
+       "You know today's cost"
+      ],
+      "done": 2
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Three. You can describe a good result in one sentence.",
+     "on": "3. CLEAR GOOD RESULT",
+     "viz": {
+      "m": "check",
+      "items": [
+       "Task repeats 50+ times a week",
+       "Data is digital, in one place",
+       "Good result fits one sentence",
+       "Someone owns the process",
+       "You know today's cost"
+      ],
+      "done": 3
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Four. Someone owns the process, and will own the system after launch.",
+     "on": "4. AN OWNER",
+     "viz": {
+      "m": "check",
+      "items": [
+       "Task repeats 50+ times a week",
+       "Data is digital, in one place",
+       "Good result fits one sentence",
+       "Someone owns the process",
+       "You know today's cost"
+      ],
+      "done": 4
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Five. You know what the task costs today, in hours or in money.",
+     "on": "5. KNOWN COST",
+     "viz": {
+      "m": "check",
+      "items": [
+       "Task repeats 50+ times a week",
+       "Data is digital, in one place",
+       "Good result fits one sentence",
+       "Someone owns the process",
+       "You know today's cost"
+      ],
+      "done": 5
+     },
+     "ch": 5
+    },
+    {
+     "vo": "A quick example. A clinic gets two hundred booking calls a week, and the calendar is already digital. That's ready.",
+     "on": "EXAMPLE: CLINIC BOOKINGS",
+     "viz": {
+      "m": "check",
+      "items": [
+       "200 calls a week",
+       "Digital calendar",
+       "Booked = success",
+       "Front desk lead owns it",
+       "Staff hours known"
+      ],
+      "done": 5,
+      "eg": true
+     }
+    },
+    {
+     "vo": "Three or more? Start a pilot.",
+     "on": "3+ = START A PILOT",
+     "viz": {
+      "m": "gauge",
+      "label": "Ready",
+      "value": 0.8,
+      "text": "3 or more signs"
+     }
+    },
+    {
+     "vo": "Fewer than three? Fix the process first.",
+     "on": "<3 = FIX PROCESS",
+     "viz": {
+      "m": "gauge",
+      "label": "Not yet",
+      "value": 0.3,
+      "text": "fewer than 3 signs"
+     }
+    },
+    {
+     "vo": "AI makes a messy process faster. Not better.",
+     "on": "FASTER ≠ BETTER",
+     "viz": {
+      "m": "slam",
+      "text": "FASTER ≠ BETTER"
+     }
+    },
+    {
+     "vo": "Then start with the task that scores five out of five.",
+     "on": "START WITH 5 OUT OF 5",
+     "viz": {
+      "m": "gauge",
+      "label": "5 / 5",
+      "value": 1.0,
+      "text": "start here"
+     }
+    },
+    {
+     "vo": "Save this checklist and score your business today.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the checklist",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 13,
+   "date": "2027-01-18",
+   "weekday": "Mon",
+   "time": "8:30 AM IST",
+   "title": "Meetings to actions, automatically",
+   "pillar": "LABS",
+   "chapters": 5,
+   "hook": {
+    "spoken": "Every meeting ends with, who's doing what? This automation answers it before you leave the call.",
+    "onscreen": "MEETINGS → ACTIONS",
+    "promise": "Step 4 is the magic"
+   },
+   "beats": [
+    {
+     "vo": "Here's the five step flow we set up for clients.",
+     "on": "THE 5-STEP FLOW",
+     "viz": {
+      "m": "flow",
+      "nodes": [
+       "Call",
+       "Transcript",
+       "Summary",
+       "Tasks",
+       "CRM"
+      ],
+      "active": -1
+     }
+    },
+    {
+     "vo": "Step one. The call is recorded and transcribed, with everyone's consent.",
+     "on": "1. RECORD + TRANSCRIBE",
+     "viz": {
+      "m": "flow",
+      "nodes": [
+       "Call",
+       "Transcript",
+       "Summary",
+       "Tasks",
+       "CRM"
+      ],
+      "active": 1
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Step two. AI writes a five line summary. Decisions, open questions, risks.",
+     "on": "2. 5-LINE SUMMARY",
+     "viz": {
+      "m": "doc",
+      "title": "Summary · Client sync",
+      "lines": [
+       "Decided: launch moves to 14 Feb",
+       "Open: pricing for tier 2",
+       "Risk: content still pending"
+      ]
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Step three. It pulls every action item, with an owner and a due date.",
+     "on": "3. OWNERS + DATES",
+     "viz": {
+      "m": "check",
+      "items": [
+       "Send revised quote · Anil · Tue",
+       "Share content list · Client · Wed",
+       "Book design review · Sara · Thu"
+      ],
+      "done": 3
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Step four. The tasks go straight into your project tool, and onto the client record. Nobody copies anything.",
+     "on": "4. STRAIGHT INTO TOOLS",
+     "viz": {
+      "m": "flow",
+      "nodes": [
+       "Call",
+       "Transcript",
+       "Summary",
+       "Tasks",
+       "CRM"
+      ],
+      "active": 4,
+      "tone": "good"
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Step five. The summary goes to everyone who attended within minutes, so they can correct it.",
+     "on": "5. SENT IN MINUTES",
+     "viz": {
+      "m": "email",
+      "subject": "Notes + actions: Client sync",
+      "lines": [
+       "3 decisions, 3 actions, 1 risk.",
+       "Reply to correct anything."
+      ]
+     },
+     "ch": 5
+    },
+    {
+     "vo": "Add one rule. Anything about money or deadlines gets flagged for the account manager to confirm.",
+     "on": "FLAG MONEY + DEADLINES",
+     "viz": {
+      "m": "rules",
+      "items": [
+       "Money → flag",
+       "Deadlines → flag",
+       "Everything else → auto"
+      ],
+      "active": 1
+     }
+    },
+    {
+     "vo": "A person still checks it. But checking takes a minute. Writing it from scratch takes far longer.",
+     "on": "CHECK, DON'T WRITE",
+     "viz": {
+      "m": "vs",
+      "left": [
+       "Check",
+       "1 minute"
+      ],
+      "right": [
+       "Write",
+       "from scratch"
+      ],
+      "win": "left"
+     }
+    },
+    {
+     "vo": "Nothing falls through the cracks, and clients notice.",
+     "on": "CLIENTS NOTICE",
+     "viz": {
+      "m": "slam",
+      "text": "NOTHING DROPPED"
+     }
+    },
+    {
+     "vo": "Save this and set it up for your next client call.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the flow",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 14,
+   "date": "2027-01-19",
+   "weekday": "Tue",
+   "time": "8:30 AM IST",
+   "title": "The 7-section landing page",
+   "pillar": "GROWTH",
+   "chapters": 7,
+   "hook": {
+    "spoken": "Your landing page needs seven sections, in this exact order.",
+    "onscreen": "7-SECTION LANDING PAGE",
+    "promise": "#4 is the one most skip"
+   },
+   "beats": [
+    {
+     "vo": "Most pages fail because sections are missing, or in the wrong order. Here's the order that works.",
+     "on": "ORDER MATTERS",
+     "viz": {
+      "m": "web",
+      "sections": [
+       "Headline",
+       "Problem",
+       "How it works",
+       "Proof",
+       "Offer",
+       "FAQ",
+       "Call to action"
+      ],
+      "active": -1
+     }
+    },
+    {
+     "vo": "One. A headline that says what you do, and for whom, in under ten words.",
+     "on": "1. CLEAR HEADLINE",
+     "viz": {
+      "m": "web",
+      "sections": [
+       "Headline",
+       "Problem",
+       "How it works",
+       "Proof",
+       "Offer",
+       "FAQ",
+       "Call to action"
+      ],
+      "active": 0
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Two. The problem, in the customer's own words.",
+     "on": "2. THEIR PROBLEM",
+     "viz": {
+      "m": "web",
+      "sections": [
+       "Headline",
+       "Problem",
+       "How it works",
+       "Proof",
+       "Offer",
+       "FAQ",
+       "Call to action"
+      ],
+      "active": 1
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Three. How it works, in three simple steps.",
+     "on": "3. HOW IT WORKS",
+     "viz": {
+      "m": "web",
+      "sections": [
+       "Headline",
+       "Problem",
+       "How it works",
+       "Proof",
+       "Offer",
+       "FAQ",
+       "Call to action"
+      ],
+      "active": 2
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Four. Proof. A real result, a client logo, a short case, or a demo. This is the one most pages skip.",
+     "on": "4. PROOF",
+     "viz": {
+      "m": "web",
+      "sections": [
+       "Headline",
+       "Problem",
+       "How it works",
+       "Proof",
+       "Offer",
+       "FAQ",
+       "Call to action"
+      ],
+      "active": 3
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Five. The offer. What they get, and how to start.",
+     "on": "5. THE OFFER",
+     "viz": {
+      "m": "web",
+      "sections": [
+       "Headline",
+       "Problem",
+       "How it works",
+       "Proof",
+       "Offer",
+       "FAQ",
+       "Call to action"
+      ],
+      "active": 4
+     },
+     "ch": 5
+    },
+    {
+     "vo": "Six. Answers to the top five objections, before they ask.",
+     "on": "6. OBJECTIONS",
+     "viz": {
+      "m": "web",
+      "sections": [
+       "Headline",
+       "Problem",
+       "How it works",
+       "Proof",
+       "Offer",
+       "FAQ",
+       "Call to action"
+      ],
+      "active": 5
+     },
+     "ch": 6
+    },
+    {
+     "vo": "Seven. One call to action, repeated. Not five different buttons.",
+     "on": "7. ONE CTA",
+     "viz": {
+      "m": "web",
+      "sections": [
+       "Headline",
+       "Problem",
+       "How it works",
+       "Proof",
+       "Offer",
+       "FAQ",
+       "Call to action"
+      ],
+      "active": 6
+     },
+     "ch": 7
+    },
+    {
+     "vo": "Then check it on a phone. That's where many of your visitors will see it first.",
+     "on": "CHECK IT ON A PHONE",
+     "viz": {
+      "m": "phone",
+      "app": "Your page",
+      "msgs": [
+       [
+        "out",
+        "Headline ✓"
+       ],
+       [
+        "out",
+        "Proof ✓"
+       ],
+       [
+        "out",
+        "One button ✓"
+       ]
+      ]
+     }
+    },
+    {
+     "vo": "Then ask AI to read your page as a skeptical buyer, and list everything that's unclear.",
+     "on": "AI AS THE SKEPTIC",
+     "viz": {
+      "m": "prompt",
+      "label": "Page review prompt",
+      "text": "Read this page as a skeptical buyer. List everything unclear, unproven or missing."
+     }
+    },
+    {
+     "vo": "Fix those first.",
+     "on": "FIX THOSE FIRST",
+     "viz": {
+      "m": "slam",
+      "text": "FIX THE GAPS"
+     }
+    },
+    {
+     "vo": "Save this before you rewrite your page.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the 7 sections",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 15,
+   "date": "2027-01-20",
+   "weekday": "Wed",
+   "time": "8:30 AM IST",
+   "title": "How an AI agent actually works",
+   "pillar": "LABS",
+   "chapters": 4,
+   "hook": {
+    "spoken": "Everyone says AI agents. Here's what one actually does, in four steps.",
+    "onscreen": "HOW AN AI AGENT WORKS",
+    "promise": "Step 4 makes it safe"
+   },
+   "beats": [
+    {
+     "vo": "Step one, read. It takes in the goal and the context. An email, a ticket, a request.",
+     "on": "1. READ",
+     "viz": {
+      "m": "loops",
+      "labels": [
+       "Read",
+       "Plan",
+       "Act",
+       "Check"
+      ],
+      "active": 0
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Step two, plan. It picks the next step, from a list of tools you've allowed.",
+     "on": "2. PLAN",
+     "viz": {
+      "m": "loops",
+      "labels": [
+       "Read",
+       "Plan",
+       "Act",
+       "Check"
+      ],
+      "active": 1
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Step three, act. It uses one tool. Searches the CRM, drafts a reply, books a slot.",
+     "on": "3. ACT",
+     "viz": {
+      "m": "terminal",
+      "lines": [
+       "> search_crm('Rao Traders')",
+       "  found: 2 open quotes",
+       "> draft_reply(quote_114)",
+       "  draft ready for approval"
+      ]
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Step four, check. It looks at the result, and decides whether it's done, or loops back.",
+     "on": "4. CHECK",
+     "viz": {
+      "m": "loops",
+      "labels": [
+       "Read",
+       "Plan",
+       "Act",
+       "Check"
+      ],
+      "active": 3
+     },
+     "ch": 4
+    },
+    {
+     "vo": "A real example. A customer asks to move a delivery. It reads the request, checks the order, updates it, and confirms.",
+     "on": "EXAMPLE: MOVE A DELIVERY",
+     "viz": {
+      "m": "phone",
+      "app": "Support",
+      "msgs": [
+       [
+        "in",
+        "Can you move my delivery to Friday?"
+       ],
+       [
+        "out",
+        "Done ✓ Order #4471 now arrives Friday. Anything else?"
+       ]
+      ]
+     }
+    },
+    {
+     "vo": "It repeats that loop until the goal is met, or it hits a limit you set.",
+     "on": "LOOP UNTIL DONE",
+     "viz": {
+      "m": "loops",
+      "labels": [
+       "Read",
+       "Plan",
+       "Act",
+       "Check"
+      ],
+      "active": -1
+     }
+    },
+    {
+     "vo": "Start with one narrow job and three tools. Widen it only when it's reliable.",
+     "on": "START NARROW",
+     "viz": {
+      "m": "funnel",
+      "items": [
+       "One job",
+       "Three tools",
+       "Then widen"
+      ],
+      "active": 0
+     }
+    },
+    {
+     "vo": "The safety comes from you. Which tools it can use, what needs approval, and when it must stop.",
+     "on": "YOU SET THE LIMITS",
+     "viz": {
+      "m": "rules",
+      "items": [
+       "Allowed tools only",
+       "Approval for money + email",
+       "Stop after 10 steps"
+      ],
+      "active": 2
+     }
+    },
+    {
+     "vo": "No tools, no agent. No limits, no trust.",
+     "on": "NO LIMITS, NO TRUST",
+     "viz": {
+      "m": "slam",
+      "text": "NO LIMITS, NO TRUST"
+     }
+    },
+    {
+     "vo": "Follow for the full build, step by step.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Follow @zaiphr.ai",
+      "kind": "follow"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "follow"
+  },
+  {
+   "n": 16,
+   "date": "2027-01-21",
+   "weekday": "Thu",
+   "time": "8:30 AM IST",
+   "title": "5 questions to ask customers",
+   "pillar": "GROWTH",
+   "chapters": 5,
+   "hook": {
+    "spoken": "Stop asking customers if they'd buy your product. Ask these five questions instead.",
+    "onscreen": "ASK THESE 5 QUESTIONS",
+    "promise": "#3 shows real demand"
+   },
+   "beats": [
+    {
+     "vo": "This comes from Rob Fitzpatrick's book, The Mom Test. Ask about their life, not your idea.",
+     "on": "FROM THE MOM TEST",
+     "viz": {
+      "m": "book",
+      "title": "The Mom Test",
+      "author": "Rob Fitzpatrick"
+     }
+    },
+    {
+     "vo": "One. Tell me about the last time this problem came up.",
+     "on": "1. THE LAST TIME",
+     "viz": {
+      "m": "chat",
+      "msgs": [
+       [
+        "out",
+        "Tell me about the last time this came up."
+       ]
+      ],
+      "brand": "Interview"
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Two. What did you do about it?",
+     "on": "2. WHAT DID YOU DO?",
+     "viz": {
+      "m": "chat",
+      "msgs": [
+       [
+        "out",
+        "What did you do about it?"
+       ]
+      ],
+      "brand": "Interview"
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Three. What have you already tried, and what did it cost? If they've tried nothing, it isn't painful enough.",
+     "on": "3. WHAT HAVE YOU TRIED?",
+     "viz": {
+      "m": "chat",
+      "msgs": [
+       [
+        "out",
+        "What have you tried? What did it cost?"
+       ],
+       [
+        "in",
+        "Honestly... nothing yet."
+       ]
+      ],
+      "brand": "Interview"
+     },
+     "ch": 3
+    },
+    {
+     "vo": "That answer tells you more than any compliment.",
+     "on": "NOTHING TRIED = NO PAIN",
+     "viz": {
+      "m": "slam",
+      "text": "NO PAIN, NO SALE"
+     }
+    },
+    {
+     "vo": "Four. What's the hardest part about it?",
+     "on": "4. THE HARDEST PART",
+     "viz": {
+      "m": "chat",
+      "msgs": [
+       [
+        "out",
+        "What's the hardest part about it?"
+       ]
+      ],
+      "brand": "Interview"
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Five. Who else should I talk to?",
+     "on": "5. WHO ELSE?",
+     "viz": {
+      "m": "chat",
+      "msgs": [
+       [
+        "out",
+        "Who else should I talk to?"
+       ]
+      ],
+      "brand": "Interview"
+     },
+     "ch": 5
+    },
+    {
+     "vo": "Aim for ten interviews before you build anything. The patterns show up fast.",
+     "on": "10 INTERVIEWS FIRST",
+     "viz": {
+      "m": "count",
+      "to": 10,
+      "label": "interviews before you build"
+     }
+    },
+    {
+     "vo": "Record the call, with permission, so you can quote their exact words later.",
+     "on": "RECORD + QUOTE",
+     "viz": {
+      "m": "rec",
+      "label": "Interview · Clinic owner",
+      "steps": [
+       "Last time",
+       "What they did",
+       "What they tried",
+       "Hardest part"
+      ]
+     }
+    },
+    {
+     "vo": "Never pitch during the interview. Listen for money, time and workarounds.",
+     "on": "LISTEN, DON'T PITCH",
+     "viz": {
+      "m": "list",
+      "items": [
+       "Money spent",
+       "Time lost",
+       "Workarounds"
+      ],
+      "active": -1
+     }
+    },
+    {
+     "vo": "Then paste your notes into AI, and ask it to group the pains by how often they come up.",
+     "on": "AI GROUPS THE PAINS",
+     "viz": {
+      "m": "bars",
+      "bars": [
+       [
+        "Missed calls",
+        7
+       ],
+       [
+        "Late invoices",
+        4
+       ],
+       [
+        "No reports",
+        2
+       ]
+      ],
+      "unit": "",
+      "highlight": 0,
+      "eg": true
+     }
+    },
+    {
+     "vo": "Save these questions for your next customer call.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the 5 questions",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [
+    "Rob Fitzpatrick, The Mom Test (2013)."
+   ],
+   "cta": "save"
+  },
+  {
+   "n": 17,
+   "date": "2027-01-22",
+   "weekday": "Fri",
+   "time": "8:30 AM IST",
+   "title": "5 WhatsApp automations for Indian businesses",
+   "pillar": "GROWTH",
+   "chapters": 5,
+   "hook": {
+    "spoken": "If your customers are on WhatsApp, these five automations should already be running.",
+    "onscreen": "5 WHATSAPP AUTOMATIONS",
+    "promise": "#4 gets you paid faster"
+   },
+   "beats": [
+    {
+     "vo": "Each one replaces a message someone on your team types by hand today.",
+     "on": "NO MORE MANUAL MESSAGES",
+     "viz": {
+      "m": "strike",
+      "text": "Typing every reminder"
+     }
+    },
+    {
+     "vo": "One. Order and booking confirmations, the moment they pay.",
+     "on": "1. CONFIRMATIONS",
+     "viz": {
+      "m": "phone",
+      "app": "WhatsApp",
+      "msgs": [
+       [
+        "out",
+        "Booking confirmed ✓ Sat 11:00 AM, Anna Nagar branch."
+       ]
+      ]
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Two. Reminders the day before an appointment or delivery, so fewer people forget.",
+     "on": "2. DAY-BEFORE REMINDERS",
+     "viz": {
+      "m": "phone",
+      "app": "WhatsApp",
+      "msgs": [
+       [
+        "out",
+        "Reminder: your appointment is tomorrow at 11:00. Reply 1 to confirm, 2 to reschedule."
+       ],
+       [
+        "in",
+        "1"
+       ]
+      ]
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Three. A catalogue reply. Send the product list or price sheet the moment someone asks.",
+     "on": "3. INSTANT CATALOGUE",
+     "viz": {
+      "m": "phone",
+      "app": "WhatsApp",
+      "msgs": [
+       [
+        "in",
+        "Price list please"
+       ],
+       [
+        "out",
+        "Here's our 2027 catalogue 📄 Tell me what you need and I'll suggest the best fit."
+       ]
+      ]
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Four. Payment reminders with a UPI link, before and after the due date. This one gets you paid faster.",
+     "on": "4. UPI PAYMENT NUDGES",
+     "viz": {
+      "m": "phone",
+      "app": "WhatsApp",
+      "msgs": [
+       [
+        "out",
+        "Hi! Invoice #312 for ₹18,500 is due Friday. Pay by UPI in one tap: [link]"
+       ],
+       [
+        "in",
+        "Paid ✓"
+       ]
+      ]
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Five. Review requests after a good experience, with a direct link.",
+     "on": "5. REVIEW REQUESTS",
+     "viz": {
+      "m": "phone",
+      "app": "WhatsApp",
+      "msgs": [
+       [
+        "out",
+        "Glad we could help today! Would you leave us a quick review? [link]"
+       ]
+      ]
+     },
+     "ch": 5
+    },
+    {
+     "vo": "Keep every template short, personal, and clear about what to do next. One message, one action.",
+     "on": "ONE MESSAGE, ONE ACTION",
+     "viz": {
+      "m": "list",
+      "items": [
+       "Short",
+       "Personal",
+       "One clear action"
+      ],
+      "active": -1
+     }
+    },
+    {
+     "vo": "Use the official WhatsApp Business Platform, and only message people who opted in.",
+     "on": "OFFICIAL API + OPT-IN",
+     "viz": {
+      "m": "rules",
+      "items": [
+       "Official Business Platform",
+       "Opted-in customers only",
+       "Easy opt-out"
+      ],
+      "active": 2
+     }
+    },
+    {
+     "vo": "Make every message useful. Nobody blocks a helpful reminder.",
+     "on": "USEFUL, NOT SPAMMY",
+     "viz": {
+      "m": "slam",
+      "text": "USEFUL WINS"
+     }
+    },
+    {
+     "vo": "Save this and switch on one this week.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the 5",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 18,
+   "date": "2027-01-23",
+   "weekday": "Sat",
+   "time": "10:00 AM IST",
+   "title": "Hire with a scorecard",
+   "pillar": "FOUNDER",
+   "chapters": 3,
+   "hook": {
+    "spoken": "Bad hires start with a bad job description. Use a scorecard instead.",
+    "onscreen": "THE HIRING SCORECARD",
+    "promise": "Part 3 filters the most"
+   },
+   "beats": [
+    {
+     "vo": "This comes from the book Who, by Geoff Smart and Randy Street.",
+     "on": "FROM THE BOOK 'WHO'",
+     "viz": {
+      "m": "book",
+      "title": "Who",
+      "author": "Geoff Smart & Randy Street"
+     }
+    },
+    {
+     "vo": "Part one, the mission. Why this role exists, in one sentence.",
+     "on": "1. THE MISSION",
+     "viz": {
+      "m": "doc",
+      "title": "Scorecard · Sales lead",
+      "lines": [
+       "Mission: turn inbound interest",
+       "into signed retainers."
+      ],
+      "highlight": 0
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Part two, outcomes. Three to five results they must deliver in the first year, with numbers.",
+     "on": "2. OUTCOMES",
+     "viz": {
+      "m": "check",
+      "items": [
+       "₹60L new retainers in 12 months",
+       "Win rate above 30%",
+       "CRM 100% up to date"
+      ],
+      "done": 3,
+      "eg": true
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Part three, competencies. The behaviours that make those results possible. This filters out most of the wrong people.",
+     "on": "3. COMPETENCIES",
+     "viz": {
+      "m": "list",
+      "items": [
+       "Follows through",
+       "Asks sharp questions",
+       "Writes clearly",
+       "Coachable"
+      ],
+      "active": -1
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Share the scorecard with candidates. The right people get excited. The wrong ones opt out.",
+     "on": "SHARE IT WITH CANDIDATES",
+     "viz": {
+      "m": "email",
+      "subject": "The role, in one page",
+      "lines": [
+       "Mission, outcomes, competencies.",
+       "If this excites you, let's talk."
+      ]
+     }
+    },
+    {
+     "vo": "Interview against the scorecard, not your gut. Ask how they delivered similar outcomes before.",
+     "on": "SCORECARD, NOT GUT",
+     "viz": {
+      "m": "vs",
+      "left": [
+       "Scorecard",
+       "evidence"
+      ],
+      "right": [
+       "Gut",
+       "charm"
+      ],
+      "win": "left"
+     }
+    },
+    {
+     "vo": "Score every candidate on the same outcomes, so you're comparing like with like.",
+     "on": "SAME SCORE FOR ALL",
+     "viz": {
+      "m": "bars",
+      "bars": [
+       [
+        "Ravi",
+        8
+       ],
+       [
+        "Neha",
+        6
+       ],
+       [
+        "Sam",
+        4
+       ]
+      ],
+      "unit": "",
+      "highlight": 0,
+      "eg": true
+     }
+    },
+    {
+     "vo": "Use the same scorecard at the ninety day review. Did they deliver the outcomes?",
+     "on": "REUSE IT AT 90 DAYS",
+     "viz": {
+      "m": "metrics",
+      "items": [
+       [
+        "New retainers",
+        "✓"
+       ],
+       [
+        "Win rate",
+        "✓"
+       ],
+       [
+        "CRM updated",
+        "!"
+       ]
+      ],
+      "active": -1,
+      "flag": [
+       2
+      ]
+     }
+    },
+    {
+     "vo": "AI can draft the scorecard from your goals. You decide what matters.",
+     "on": "AI DRAFTS, YOU DECIDE",
+     "viz": {
+      "m": "prompt",
+      "label": "Scorecard prompt",
+      "text": "Draft a hiring scorecard for this role: one-line mission, 3-5 measurable first-year outcomes, and 5 competencies."
+     }
+    },
+    {
+     "vo": "Save this before your next hire.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the scorecard",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [
+    "Geoff Smart and Randy Street, Who: The A Method for Hiring (2008)."
+   ],
+   "cta": "save"
+  },
+  {
+   "n": 19,
+   "date": "2027-01-24",
+   "weekday": "Sun",
+   "time": "10:00 AM IST",
+   "title": "Unit economics in 60 seconds",
+   "pillar": "FOUNDER",
+   "chapters": 3,
+   "hook": {
+    "spoken": "Three numbers decide whether your startup can grow. Here they are, in sixty seconds.",
+    "onscreen": "UNIT ECONOMICS IN 60s",
+    "promise": "#3 decides your cash"
+   },
+   "beats": [
+    {
+     "vo": "One. Customer acquisition cost. Total sales and marketing spend, divided by new customers.",
+     "on": "1. CAC",
+     "viz": {
+      "m": "formula",
+      "parts": [
+       "Spend",
+       "÷",
+       "New customers",
+       "=",
+       "CAC"
+      ]
+     },
+     "ch": 1
+    },
+    {
+     "vo": "For example, one lakh spent, twenty customers. That's five thousand rupees each.",
+     "on": "EXAMPLE: ₹5,000",
+     "viz": {
+      "m": "formula",
+      "parts": [
+       "₹1,00,000",
+       "÷",
+       "20",
+       "=",
+       "₹5,000"
+      ],
+      "eg": true
+     }
+    },
+    {
+     "vo": "Two. Lifetime value. Monthly gross profit per customer, times how many months they stay.",
+     "on": "2. LTV",
+     "viz": {
+      "m": "formula",
+      "parts": [
+       "Profit / month",
+       "×",
+       "Months",
+       "=",
+       "LTV"
+      ]
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Two thousand a month, for eighteen months, is thirty six thousand.",
+     "on": "EXAMPLE: ₹36,000",
+     "viz": {
+      "m": "formula",
+      "parts": [
+       "₹2,000",
+       "×",
+       "18",
+       "=",
+       "₹36,000"
+      ],
+      "eg": true
+     }
+    },
+    {
+     "vo": "A common rule of thumb: lifetime value should be at least three times acquisition cost.",
+     "on": "LTV ≥ 3 × CAC",
+     "viz": {
+      "m": "bars",
+      "bars": [
+       [
+        "CAC",
+        5
+       ],
+       [
+        "LTV",
+        36
+       ]
+      ],
+      "unit": "k",
+      "highlight": 1,
+      "eg": true
+     }
+    },
+    {
+     "vo": "Three. Payback period. How many months until a customer pays back what you spent to win them.",
+     "on": "3. PAYBACK",
+     "viz": {
+      "m": "formula",
+      "parts": [
+       "CAC",
+       "÷",
+       "Profit / month",
+       "=",
+       "Payback"
+      ]
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Here, two and a half months.",
+     "on": "EXAMPLE: 2.5 MONTHS",
+     "viz": {
+      "m": "count",
+      "to": 2.5,
+      "label": "months to pay back",
+      "decimals": 1,
+      "eg": true
+     }
+    },
+    {
+     "vo": "Three ways to shorten payback. Lower acquisition cost, raise prices, or collect more upfront.",
+     "on": "3 WAYS TO FIX PAYBACK",
+     "viz": {
+      "m": "list",
+      "items": [
+       "Lower CAC",
+       "Raise prices",
+       "Collect upfront"
+      ],
+      "active": -1
+     }
+    },
+    {
+     "vo": "Long payback means you need cash to grow, even when the business is healthy.",
+     "on": "LONG PAYBACK = CASH HUNGRY",
+     "viz": {
+      "m": "slam",
+      "text": "WATCH PAYBACK"
+     }
+    },
+    {
+     "vo": "Save this before your next board or investor meeting.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the 3 numbers",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 20,
+   "date": "2027-01-25",
+   "weekday": "Mon",
+   "time": "8:30 AM IST",
+   "title": "1 video, 10 pieces of content",
+   "pillar": "GROWTH",
+   "chapters": 3,
+   "hook": {
+    "spoken": "Record one video. Turn it into ten pieces of content with AI. Here's the system.",
+    "onscreen": "1 VIDEO → 10 POSTS",
+    "promise": "Most people forget #8"
+   },
+   "beats": [
+    {
+     "vo": "Most businesses don't have a content problem. They have a repurposing problem.",
+     "on": "A REPURPOSING PROBLEM",
+     "viz": {
+      "m": "slam",
+      "text": "REPURPOSE IT"
+     }
+    },
+    {
+     "vo": "Step one. Record a ten minute video, answering one question your customers always ask.",
+     "on": "1. RECORD ONE ANSWER",
+     "viz": {
+      "m": "rec",
+      "label": "Recording · Why do AI pilots stall?",
+      "steps": [
+       "Question",
+       "Story",
+       "3 steps",
+       "Takeaway"
+      ]
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Step two. AI transcribes it and pulls out the strongest moments.",
+     "on": "2. FIND THE MOMENTS",
+     "viz": {
+      "m": "doc",
+      "title": "Transcript · 10 min",
+      "lines": [
+       "...the pilot had no owner after launch,",
+       "so nobody noticed it getting worse...",
+       "...measure before you build..."
+      ],
+      "highlight": 1
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Ask it for moments that teach one thing in under forty seconds, with timestamps.",
+     "on": "TEACH ONE THING",
+     "viz": {
+      "m": "prompt",
+      "label": "Clip finder prompt",
+      "text": "Find 3 moments in this transcript that each teach one thing in under 40 seconds. Give timestamps."
+     }
+    },
+    {
+     "vo": "Step three. Turn those moments into ten pieces.",
+     "on": "3. FAN IT OUT",
+     "viz": {
+      "m": "tree",
+      "root": "1 video",
+      "leaves": [
+       "Clip 1",
+       "Clip 2",
+       "Clip 3",
+       "Carousel",
+       "LinkedIn post",
+       "Newsletter",
+       "Blog post",
+       "Email to leads",
+       "FAQ page",
+       "Quote card"
+      ]
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Three short clips with captions. A carousel of the key steps. A LinkedIn post in your voice.",
+     "on": "CLIPS · CAROUSEL · POST",
+     "viz": {
+      "m": "tree",
+      "root": "1 video",
+      "leaves": [
+       "Clip 1",
+       "Clip 2",
+       "Clip 3",
+       "Carousel",
+       "LinkedIn post",
+       "Newsletter",
+       "Blog post",
+       "Email to leads",
+       "FAQ page",
+       "Quote card"
+      ],
+      "active": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "vo": "A newsletter section. A blog post for search. And number eight, an email to your leads. Most people forget that one.",
+     "on": "#8: EMAIL YOUR LEADS",
+     "viz": {
+      "m": "tree",
+      "root": "1 video",
+      "leaves": [
+       "Clip 1",
+       "Clip 2",
+       "Clip 3",
+       "Carousel",
+       "LinkedIn post",
+       "Newsletter",
+       "Blog post",
+       "Email to leads",
+       "FAQ page",
+       "Quote card"
+      ],
+      "active": [
+       5,
+       6,
+       7
+      ]
+     }
+    },
+    {
+     "vo": "Then an answer for your FAQ page, and a quote card.",
+     "on": "FAQ + QUOTE CARD",
+     "viz": {
+      "m": "tree",
+      "root": "1 video",
+      "leaves": [
+       "Clip 1",
+       "Clip 2",
+       "Clip 3",
+       "Carousel",
+       "LinkedIn post",
+       "Newsletter",
+       "Blog post",
+       "Email to leads",
+       "FAQ page",
+       "Quote card"
+      ],
+      "active": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     }
+    },
+    {
+     "vo": "Post them across two weeks, not one day. One recording keeps your calendar full.",
+     "on": "SPREAD OVER 2 WEEKS",
+     "viz": {
+      "m": "calendar",
+      "weeks": 2,
+      "mark": "weekly"
+     }
+    },
+    {
+     "vo": "You review everything. AI drafts, you decide.",
+     "on": "AI DRAFTS, YOU DECIDE",
+     "viz": {
+      "m": "slam",
+      "text": "1 → 10"
+     }
+    },
+    {
+     "vo": "Save this and record your first video this week.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the system",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 21,
+   "date": "2027-01-26",
+   "weekday": "Tue",
+   "time": "8:30 AM IST",
+   "title": "The 5-part prompt formula",
+   "pillar": "AI",
+   "chapters": 5,
+   "hook": {
+    "spoken": "Your AI answers are generic because your prompts are. Use this five part formula.",
+    "onscreen": "THE 5-PART PROMPT",
+    "promise": "Part 5 changes everything"
+   },
+   "beats": [
+    {
+     "vo": "Part one, role. Who should it be? A CFO, a skeptical buyer, an editor.",
+     "on": "1. ROLE",
+     "viz": {
+      "m": "formula",
+      "parts": [
+       "Role",
+       "Context",
+       "Task",
+       "Format",
+       "Example"
+      ],
+      "active": 0
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Part two, context. Your business, your audience, your constraints. Real detail beats clever wording.",
+     "on": "2. CONTEXT",
+     "viz": {
+      "m": "formula",
+      "parts": [
+       "Role",
+       "Context",
+       "Task",
+       "Format",
+       "Example"
+      ],
+      "active": 1
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Part three, task. One clear job. Not five.",
+     "on": "3. TASK",
+     "viz": {
+      "m": "formula",
+      "parts": [
+       "Role",
+       "Context",
+       "Task",
+       "Format",
+       "Example"
+      ],
+      "active": 2
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Part four, format. A table. Five bullets. Under a hundred words.",
+     "on": "4. FORMAT",
+     "viz": {
+      "m": "formula",
+      "parts": [
+       "Role",
+       "Context",
+       "Task",
+       "Format",
+       "Example"
+      ],
+      "active": 3
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Part five, an example. Show it one good answer. This single step changes quality more than anything else.",
+     "on": "5. AN EXAMPLE",
+     "viz": {
+      "m": "formula",
+      "parts": [
+       "Role",
+       "Context",
+       "Task",
+       "Format",
+       "Example"
+      ],
+      "active": 4
+     },
+     "ch": 5
+    },
+    {
+     "vo": "Before and after. Write a headline gives you generic lines. The five part version gives you something you could actually use.",
+     "on": "GENERIC vs USABLE",
+     "viz": {
+      "m": "vs",
+      "left": [
+       "'Write a headline'",
+       "generic"
+      ],
+      "right": [
+       "5-part prompt",
+       "usable"
+      ],
+      "win": "right"
+     }
+    },
+    {
+     "vo": "Here's all five together.",
+     "on": "ALL FIVE TOGETHER",
+     "viz": {
+      "m": "prompt",
+      "label": "The full prompt",
+      "text": "You are a B2B copy editor. We sell clinic software to Indian dentists. Rewrite this homepage headline. Give 5 options under 10 words. Example of the tone we like: 'Never miss a booking again.'"
+     }
+    },
+    {
+     "vo": "Bonus. Ask it to ask you questions before it starts.",
+     "on": "BONUS: LET IT ASK",
+     "viz": {
+      "m": "chat",
+      "msgs": [
+       [
+        "in",
+        "Before I start: who is the buyer, the owner or the front desk?"
+       ]
+      ],
+      "brand": "Assistant"
+     }
+    },
+    {
+     "vo": "Keep the prompts that work in a shared doc, so the whole team gets better answers.",
+     "on": "BUILD A PROMPT LIBRARY",
+     "viz": {
+      "m": "stack",
+      "items": [
+       "Headline prompt",
+       "Proposal prompt",
+       "Reply prompt"
+      ],
+      "label": "Team library"
+     }
+    },
+    {
+     "vo": "Save this as a template your whole team uses.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the formula",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 22,
+   "date": "2027-01-27",
+   "weekday": "Wed",
+   "time": "8:30 AM IST",
+   "title": "5 mistakes that kill AI chatbots",
+   "pillar": "LABS",
+   "chapters": 5,
+   "hook": {
+    "spoken": "Most AI chatbots on business websites fail for the same five reasons.",
+    "onscreen": "WHY CHATBOTS FAIL",
+    "promise": "#5 quietly loses customers"
+   },
+   "beats": [
+    {
+     "vo": "One. It answers from the internet, not from your documents.",
+     "on": "1. WRONG SOURCE",
+     "viz": {
+      "m": "check",
+      "items": [
+       "Answers from the internet",
+       "Never updated",
+       "Hides the human",
+       "Email before answers",
+       "Nobody reads the chats"
+      ],
+      "flag": [
+       0
+      ]
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Two. Nobody updates it when prices or policies change.",
+     "on": "2. NEVER UPDATED",
+     "viz": {
+      "m": "check",
+      "items": [
+       "Answers from the internet",
+       "Never updated",
+       "Hides the human",
+       "Email before answers",
+       "Nobody reads the chats"
+      ],
+      "flag": [
+       0,
+       1
+      ]
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Three. It hides the human. Customers get stuck in a loop.",
+     "on": "3. HIDES THE HUMAN",
+     "viz": {
+      "m": "check",
+      "items": [
+       "Answers from the internet",
+       "Never updated",
+       "Hides the human",
+       "Email before answers",
+       "Nobody reads the chats"
+      ],
+      "flag": [
+       0,
+       1,
+       2
+      ]
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Four. It asks for an email before it answers anything.",
+     "on": "4. EMAIL FIRST",
+     "viz": {
+      "m": "check",
+      "items": [
+       "Answers from the internet",
+       "Never updated",
+       "Hides the human",
+       "Email before answers",
+       "Nobody reads the chats"
+      ],
+      "flag": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Five. Nobody reads the conversations. The same failure repeats every day, and customers quietly leave.",
+     "on": "5. NOBODY READS IT",
+     "viz": {
+      "m": "check",
+      "items": [
+       "Answers from the internet",
+       "Never updated",
+       "Hides the human",
+       "Email before answers",
+       "Nobody reads the chats"
+      ],
+      "flag": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     },
+     "ch": 5
+    },
+    {
+     "vo": "Here's how it goes wrong. A customer asks about refunds, gets last year's policy, and can't reach a person.",
+     "on": "HOW IT GOES WRONG",
+     "viz": {
+      "m": "phone",
+      "app": "Website chat",
+      "msgs": [
+       [
+        "in",
+        "What's your refund window?"
+       ],
+       [
+        "out",
+        "Our refund window is 60 days."
+       ],
+       [
+        "in",
+        "Can I talk to someone?"
+       ],
+       [
+        "out",
+        "I can help! What's your refund question?"
+       ]
+      ]
+     }
+    },
+    {
+     "vo": "The fix is simple. Your documents only.",
+     "on": "FIX: YOUR DOCS ONLY",
+     "viz": {
+      "m": "rules",
+      "items": [
+       "Your documents only",
+       "Monthly content check",
+       "Visible 'talk to a person'",
+       "Weekly chat review"
+      ],
+      "active": 0
+     }
+    },
+    {
+     "vo": "A monthly content check. A visible talk to a person button. And a weekly review of real chats.",
+     "on": "FIX THE REST",
+     "viz": {
+      "m": "rules",
+      "items": [
+       "Your documents only",
+       "Monthly content check",
+       "Visible 'talk to a person'",
+       "Weekly chat review"
+      ],
+      "active": 3
+     }
+    },
+    {
+     "vo": "Do these four things, and the same bot starts earning trust instead of losing it.",
+     "on": "FROM LOSING TO EARNING TRUST",
+     "viz": {
+      "m": "curve",
+      "label": "Trust after the fixes"
+     }
+    },
+    {
+     "vo": "Share this with whoever runs your website.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Share with your web team",
+      "kind": "share"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "share"
+  },
+  {
+   "n": 23,
+   "date": "2027-01-28",
+   "weekday": "Thu",
+   "time": "8:30 AM IST",
+   "title": "The one-sentence positioning template",
+   "pillar": "GROWTH",
+   "chapters": 6,
+   "hook": {
+    "spoken": "If people can't explain what you do in one sentence, fill in this template.",
+    "onscreen": "THE POSITIONING TEMPLATE",
+    "promise": "Blank 6 is your edge"
+   },
+   "beats": [
+    {
+     "vo": "It's adapted from Geoffrey Moore's book, Crossing the Chasm.",
+     "on": "FROM CROSSING THE CHASM",
+     "viz": {
+      "m": "book",
+      "title": "Crossing the Chasm",
+      "author": "Geoffrey A. Moore"
+     }
+    },
+    {
+     "vo": "For. Who exactly is the customer? Not small businesses. Dental clinics with three to ten chairs.",
+     "on": "1. FOR WHO, EXACTLY",
+     "viz": {
+      "m": "template",
+      "parts": [
+       "For ",
+       "dental clinics with 3–10 chairs",
+       " who ",
+       "lose bookings to missed calls",
+       ", our ",
+       "booking assistant",
+       " is a ",
+       "WhatsApp front desk",
+       " that ",
+       "books patients 24/7",
+       ". Unlike ",
+       "a receptionist's phone",
+       ", we ",
+       "reply in seconds"
+      ],
+      "fill": 1
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Who. What problem do they have, in their words?",
+     "on": "2. THEIR PROBLEM",
+     "viz": {
+      "m": "template",
+      "parts": [
+       "For ",
+       "dental clinics with 3–10 chairs",
+       " who ",
+       "lose bookings to missed calls",
+       ", our ",
+       "booking assistant",
+       " is a ",
+       "WhatsApp front desk",
+       " that ",
+       "books patients 24/7",
+       ". Unlike ",
+       "a receptionist's phone",
+       ", we ",
+       "reply in seconds"
+      ],
+      "fill": 2
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Is a. The category they'd search for.",
+     "on": "3. THE CATEGORY",
+     "viz": {
+      "m": "template",
+      "parts": [
+       "For ",
+       "dental clinics with 3–10 chairs",
+       " who ",
+       "lose bookings to missed calls",
+       ", our ",
+       "booking assistant",
+       " is a ",
+       "WhatsApp front desk",
+       " that ",
+       "books patients 24/7",
+       ". Unlike ",
+       "a receptionist's phone",
+       ", we ",
+       "reply in seconds"
+      ],
+      "fill": 4
+     },
+     "ch": 3
+    },
+    {
+     "vo": "That. The key benefit. The outcome, not the feature.",
+     "on": "4. THE OUTCOME",
+     "viz": {
+      "m": "template",
+      "parts": [
+       "For ",
+       "dental clinics with 3–10 chairs",
+       " who ",
+       "lose bookings to missed calls",
+       ", our ",
+       "booking assistant",
+       " is a ",
+       "WhatsApp front desk",
+       " that ",
+       "books patients 24/7",
+       ". Unlike ",
+       "a receptionist's phone",
+       ", we ",
+       "reply in seconds"
+      ],
+      "fill": 5
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Unlike. What they use today, even if it's a spreadsheet or a phone.",
+     "on": "5. THE ALTERNATIVE",
+     "viz": {
+      "m": "template",
+      "parts": [
+       "For ",
+       "dental clinics with 3–10 chairs",
+       " who ",
+       "lose bookings to missed calls",
+       ", our ",
+       "booking assistant",
+       " is a ",
+       "WhatsApp front desk",
+       " that ",
+       "books patients 24/7",
+       ". Unlike ",
+       "a receptionist's phone",
+       ", we ",
+       "reply in seconds"
+      ],
+      "fill": 6
+     },
+     "ch": 5
+    },
+    {
+     "vo": "We. The one thing you do that the alternative can't. That's your edge.",
+     "on": "6. YOUR EDGE",
+     "viz": {
+      "m": "template",
+      "parts": [
+       "For ",
+       "dental clinics with 3–10 chairs",
+       " who ",
+       "lose bookings to missed calls",
+       ", our ",
+       "booking assistant",
+       " is a ",
+       "WhatsApp front desk",
+       " that ",
+       "books patients 24/7",
+       ". Unlike ",
+       "a receptionist's phone",
+       ", we ",
+       "reply in seconds"
+      ],
+      "fill": 7
+     },
+     "ch": 6
+    },
+    {
+     "vo": "Here's the full sentence. For dental clinics with three to ten chairs, who lose bookings to missed calls, our booking assistant is a WhatsApp front desk that books patients around the clock.",
+     "on": "THE FULL SENTENCE",
+     "viz": {
+      "m": "template",
+      "parts": [
+       "For ",
+       "dental clinics with 3–10 chairs",
+       " who ",
+       "lose bookings to missed calls",
+       ", our ",
+       "booking assistant",
+       " is a ",
+       "WhatsApp front desk",
+       " that ",
+       "books patients 24/7",
+       ". Unlike ",
+       "a receptionist's phone",
+       ", we ",
+       "reply in seconds"
+      ],
+      "fill": 7
+     }
+    },
+    {
+     "vo": "Test it on five customers. Ask them to describe you to a friend, and listen for your words.",
+     "on": "TEST IT ON 5 CUSTOMERS",
+     "viz": {
+      "m": "chat",
+      "msgs": [
+       [
+        "out",
+        "How would you describe us to a friend?"
+       ],
+       [
+        "in",
+        "They answer WhatsApp bookings for clinics."
+       ]
+      ],
+      "brand": "Customer call"
+     }
+    },
+    {
+     "vo": "Read it out loud. If a customer would nod, put it on your homepage.",
+     "on": "IF THEY NOD, SHIP IT",
+     "viz": {
+      "m": "slam",
+      "text": "SAY IT IN ONE LINE"
+     }
+    },
+    {
+     "vo": "Save this template and fill it in today.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the template",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [
+    "Geoffrey A. Moore, Crossing the Chasm (1991): the positioning statement template."
+   ],
+   "cta": "save"
+  },
+  {
+   "n": 24,
+   "date": "2027-01-29",
+   "weekday": "Fri",
+   "time": "8:30 AM IST",
+   "title": "How we'd automate a clinic front desk",
+   "pillar": "LABS",
+   "chapters": 5,
+   "hook": {
+    "spoken": "Here's how we'd automate a clinic's front desk, end to end.",
+    "onscreen": "CLINIC FRONT DESK, AUTOMATED",
+    "promise": "Step 5 brings patients back"
+   },
+   "beats": [
+    {
+     "vo": "Step one. Enquiries from WhatsApp, the website and phone land in one inbox.",
+     "on": "1. ONE INBOX",
+     "viz": {
+      "m": "orbit",
+      "core": "Inbox",
+      "items": [
+       "WhatsApp",
+       "Website",
+       "Phone",
+       "Google"
+      ]
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Step two. AI answers the common questions. Timings, fees, location. And offers open slots.",
+     "on": "2. ANSWER + OFFER SLOTS",
+     "viz": {
+      "m": "phone",
+      "app": "WhatsApp",
+      "msgs": [
+       [
+        "in",
+        "Are you open Sunday? Cleaning cost?"
+       ],
+       [
+        "out",
+        "Sunday 10–2. Cleaning from ₹1,200. Open slots: Sun 10:30 or 12:00?"
+       ]
+      ]
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Step three. The booking is confirmed, with a reminder the day before and a reschedule link.",
+     "on": "3. CONFIRM + REMIND",
+     "viz": {
+      "m": "timeline",
+      "steps": [
+       [
+        "Now",
+        "Booking confirmed"
+       ],
+       [
+        "Day before",
+        "Reminder"
+       ],
+       [
+        "Any time",
+        "Reschedule link"
+       ]
+      ],
+      "active": 1
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Step four. Forms are filled before the visit, so the desk team can focus on patients.",
+     "on": "4. FORMS BEFORE ARRIVAL",
+     "viz": {
+      "m": "check",
+      "items": [
+       "Name + contact",
+       "Medical history",
+       "Consent",
+       "Insurance"
+      ],
+      "done": 4
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Step five. A follow-up with care instructions, and a reminder for the next visit. This is what brings patients back.",
+     "on": "5. FOLLOW UP",
+     "viz": {
+      "m": "phone",
+      "app": "WhatsApp",
+      "msgs": [
+       [
+        "out",
+        "Hope you're feeling good after today. Care tips: [link]. Your 6-month check-up is due in July."
+       ]
+      ]
+     },
+     "ch": 5
+    },
+    {
+     "vo": "The desk team stops typing the same answers, and spends that time with the people in the waiting room.",
+     "on": "MORE TIME FOR PATIENTS",
+     "viz": {
+      "m": "slam",
+      "text": "PEOPLE, NOT PHONES"
+     }
+    },
+    {
+     "vo": "Medical advice always stays with the doctors. The system handles logistics only.",
+     "on": "LOGISTICS ONLY",
+     "viz": {
+      "m": "nest",
+      "outer": "Doctors decide",
+      "inner": "Logistics"
+     }
+    },
+    {
+     "vo": "The same pattern works for salons, gyms, coaching centres and law firms.",
+     "on": "SAME PATTERN, ANY DESK",
+     "viz": {
+      "m": "list",
+      "items": [
+       "Clinics",
+       "Salons",
+       "Gyms",
+       "Coaching centres",
+       "Law firms"
+      ],
+      "active": -1
+     }
+    },
+    {
+     "vo": "Send this to a clinic owner you know.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Send to a clinic owner",
+      "kind": "share"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "share"
+  },
+  {
+   "n": 25,
+   "date": "2027-01-30",
+   "weekday": "Sat",
+   "time": "10:00 AM IST",
+   "title": "One goal, three results",
+   "pillar": "FOUNDER",
+   "chapters": 3,
+   "hook": {
+    "spoken": "Your quarterly plan has too many goals. Try this. One objective, three key results, and a weekly check.",
+    "onscreen": "1 GOAL. 3 RESULTS.",
+    "promise": "The weekly check is the secret"
+   },
+   "beats": [
+    {
+     "vo": "The objective. One sentence that excites the team. For example, become the clinic software dentists in Chennai recommend.",
+     "on": "1. ONE OBJECTIVE",
+     "viz": {
+      "m": "doc",
+      "title": "Q1 objective",
+      "lines": [
+       "Become the clinic software",
+       "dentists in Chennai recommend."
+      ],
+      "highlight": 0
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Key results. Three numbers that prove it happened. Not tasks. Results.",
+     "on": "2. THREE RESULTS",
+     "viz": {
+      "m": "metrics",
+      "items": [
+       [
+        "40 qualified demos",
+        "—"
+       ],
+       [
+        "15 paying clinics",
+        "—"
+       ],
+       [
+        "10 referrals",
+        "—"
+       ]
+      ],
+      "active": -1
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Bad: launch a campaign. Good: forty qualified demos booked.",
+     "on": "TASKS ≠ RESULTS",
+     "viz": {
+      "m": "vs",
+      "left": [
+       "Launch campaign",
+       "a task"
+      ],
+      "right": [
+       "40 demos",
+       "a result"
+      ],
+      "win": "right"
+     }
+    },
+    {
+     "vo": "The weekly check. Every Monday, score each result from zero to ten. Ten minutes, no slides.",
+     "on": "3. THE WEEKLY CHECK",
+     "viz": {
+      "m": "metrics",
+      "items": [
+       [
+        "40 qualified demos",
+        "7"
+       ],
+       [
+        "15 paying clinics",
+        "4"
+       ],
+       [
+        "10 referrals",
+        "2"
+       ]
+      ],
+      "active": 2,
+      "flag": [
+       2
+      ]
+     },
+     "ch": 3
+    },
+    {
+     "vo": "If a score drops two weeks in a row, change the plan. Not the goal.",
+     "on": "CHANGE PLAN, NOT GOAL",
+     "viz": {
+      "m": "slam",
+      "text": "CHANGE THE PLAN"
+     }
+    },
+    {
+     "vo": "AI can collect the numbers and draft the update before the meeting.",
+     "on": "AI PREPS THE UPDATE",
+     "viz": {
+      "m": "flow",
+      "nodes": [
+       "CRM",
+       "Billing",
+       "AI draft",
+       "Monday check"
+      ],
+      "active": 3,
+      "tone": "good"
+     }
+    },
+    {
+     "vo": "Share the scores openly. When everyone sees the same three numbers, they make better small decisions on their own.",
+     "on": "SHARE THE SCORES",
+     "viz": {
+      "m": "dash",
+      "tiles": [
+       [
+        "Demos",
+        "28 / 40"
+       ],
+       [
+        "Paying clinics",
+        "9 / 15"
+       ],
+       [
+        "Referrals",
+        "4 / 10"
+       ]
+      ],
+      "active": -1,
+      "eg": true
+     }
+    },
+    {
+     "vo": "One goal everyone remembers beats ten nobody can name.",
+     "on": "1 REMEMBERED > 10 FORGOTTEN",
+     "viz": {
+      "m": "vs",
+      "left": [
+       "1 goal",
+       "remembered"
+      ],
+      "right": [
+       "10 goals",
+       "forgotten"
+      ],
+      "win": "left"
+     }
+    },
+    {
+     "vo": "Save this for your next quarterly plan.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the method",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 26,
+   "date": "2027-01-31",
+   "weekday": "Sun",
+   "time": "10:00 AM IST",
+   "title": "The 6-point data check",
+   "pillar": "AI",
+   "chapters": 6,
+   "hook": {
+    "spoken": "Before you spend a rupee on any AI project, run this six point data check.",
+    "onscreen": "6-POINT DATA CHECK",
+    "promise": "#4 sinks the most projects"
+   },
+   "beats": [
+    {
+     "vo": "Many AI projects that stall are really data problems wearing an AI costume.",
+     "on": "DATA PROBLEMS IN DISGUISE",
+     "viz": {
+      "m": "slam",
+      "text": "IT'S THE DATA"
+     }
+    },
+    {
+     "vo": "One. Where does the data live? List every system.",
+     "on": "1. WHERE IT LIVES",
+     "viz": {
+      "m": "orbit",
+      "core": "Your data",
+      "items": [
+       "CRM",
+       "Sheets",
+       "Email",
+       "Accounts",
+       "WhatsApp"
+      ]
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Two. Who owns it, and are you allowed to use it for this?",
+     "on": "2. OWNER + PERMISSION",
+     "viz": {
+      "m": "rules",
+      "items": [
+       "Named owner",
+       "Customer consent",
+       "Contract allows it"
+      ],
+      "active": 2
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Three. Is it digital? Or still on paper, and in people's heads?",
+     "on": "3. IS IT DIGITAL?",
+     "viz": {
+      "m": "vs",
+      "left": [
+       "Digital",
+       "usable"
+      ],
+      "right": [
+       "Paper + heads",
+       "invisible"
+      ],
+      "win": "left"
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Four. Is it clean? Duplicates, missing fields and old records break AI quietly. This sinks the most projects.",
+     "on": "4. IS IT CLEAN?",
+     "viz": {
+      "m": "check",
+      "items": [
+       "Rao Traders · Chennai",
+       "Rao Traders Pvt Ltd · Chennai",
+       "R. Traders · (no phone)",
+       "Rao Traders · 2019"
+      ],
+      "flag": [
+       1,
+       2,
+       3
+      ]
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Five. Can the systems connect? Is there an export, or an API?",
+     "on": "5. CAN IT CONNECT?",
+     "viz": {
+      "m": "flow",
+      "nodes": [
+       "CRM",
+       "Export / API",
+       "AI system"
+      ],
+      "active": 1
+     },
+     "ch": 5
+    },
+    {
+     "vo": "Six. Is there enough history? A handful of examples won't teach anything.",
+     "on": "6. ENOUGH HISTORY?",
+     "viz": {
+      "m": "calendar",
+      "weeks": 4,
+      "mark": "weekly"
+     },
+     "ch": 6
+    },
+    {
+     "vo": "Score each point green, amber or red. Green means usable today. Red means fix it before anything else.",
+     "on": "GREEN, AMBER, RED",
+     "viz": {
+      "m": "metrics",
+      "items": [
+       [
+        "Where it lives",
+        "✓"
+       ],
+       [
+        "Permission",
+        "✓"
+       ],
+       [
+        "Digital",
+        "!"
+       ],
+       [
+        "Clean",
+        "✗"
+       ],
+       [
+        "Connects",
+        "✓"
+       ],
+       [
+        "History",
+        "✓"
+       ]
+      ],
+      "active": -1,
+      "flag": [
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "vo": "Fail two or more? Spend the first month on data. It's the cheapest part to fix early.",
+     "on": "FAIL 2+? FIX DATA FIRST",
+     "viz": {
+      "m": "slam",
+      "text": "DATA FIRST"
+     }
+    },
+    {
+     "vo": "Save this and run it before your next AI budget.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the check",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 27,
+   "date": "2027-02-01",
+   "weekday": "Mon",
+   "time": "8:30 AM IST",
+   "title": "The first 7 days of onboarding",
+   "pillar": "GROWTH",
+   "chapters": 5,
+   "hook": {
+    "spoken": "Customers decide whether they'll stay in the first week. Here's the seven day sequence.",
+    "onscreen": "THE FIRST 7 DAYS",
+    "promise": "Day 3 matters most"
+   },
+   "beats": [
+    {
+     "vo": "Most onboarding is one welcome email, then silence. Here's what to send instead, day by day.",
+     "on": "NOT 1 EMAIL + SILENCE",
+     "viz": {
+      "m": "strike",
+      "text": "Welcome email, then silence"
+     }
+    },
+    {
+     "vo": "Day zero. Welcome, and the one thing to do first.",
+     "on": "DAY 0: ONE FIRST STEP",
+     "viz": {
+      "m": "timeline",
+      "steps": [
+       [
+        "Day 0",
+        "Welcome + first step"
+       ],
+       [
+        "Day 1",
+        "A quick win"
+       ],
+       [
+        "Day 3",
+        "A human check-in"
+       ],
+       [
+        "Day 5",
+        "A pro tip"
+       ],
+       [
+        "Day 7",
+        "Progress + next"
+       ]
+      ],
+      "active": 0
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Day one. A quick win. One setup step that shows value in five minutes.",
+     "on": "DAY 1: QUICK WIN",
+     "viz": {
+      "m": "timeline",
+      "steps": [
+       [
+        "Day 0",
+        "Welcome + first step"
+       ],
+       [
+        "Day 1",
+        "A quick win"
+       ],
+       [
+        "Day 3",
+        "A human check-in"
+       ],
+       [
+        "Day 5",
+        "A pro tip"
+       ],
+       [
+        "Day 7",
+        "Progress + next"
+       ]
+      ],
+      "active": 1
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Day three. A check-in from a real person. Stuck anywhere? This is where quiet drop-offs start.",
+     "on": "DAY 3: A REAL PERSON",
+     "viz": {
+      "m": "phone",
+      "app": "WhatsApp",
+      "msgs": [
+       [
+        "out",
+        "Hi Kavya, it's Arun from the team. Stuck anywhere with the setup?"
+       ],
+       [
+        "in",
+        "Actually yes, the calendar sync!"
+       ]
+      ]
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Day five. A tip from how your best customers use it.",
+     "on": "DAY 5: A PRO TIP",
+     "viz": {
+      "m": "timeline",
+      "steps": [
+       [
+        "Day 0",
+        "Welcome + first step"
+       ],
+       [
+        "Day 1",
+        "A quick win"
+       ],
+       [
+        "Day 3",
+        "A human check-in"
+       ],
+       [
+        "Day 5",
+        "A pro tip"
+       ],
+       [
+        "Day 7",
+        "Progress + next"
+       ]
+      ],
+      "active": 3
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Day seven. Their progress so far, and the next milestone.",
+     "on": "DAY 7: PROGRESS",
+     "viz": {
+      "m": "gauge",
+      "label": "Setup",
+      "value": 0.7,
+      "text": "70% done · next: invite team"
+     },
+     "ch": 5
+    },
+    {
+     "vo": "Automate the sends, but write them like a person. Track who opened, who acted, and who went quiet.",
+     "on": "TRACK WHO GOES QUIET",
+     "viz": {
+      "m": "metrics",
+      "items": [
+       [
+        "Opened",
+        "✓"
+       ],
+       [
+        "Acted",
+        "✓"
+       ],
+       [
+        "Went quiet",
+        "!"
+       ]
+      ],
+      "active": 2,
+      "flag": [
+       2
+      ]
+     }
+    },
+    {
+     "vo": "Measure one number for this sequence. How many new customers reach their first real result within seven days.",
+     "on": "1 NUMBER: FIRST RESULT",
+     "viz": {
+      "m": "gauge",
+      "label": "First result",
+      "value": 0.64,
+      "text": "within 7 days",
+      "eg": true
+     }
+    },
+    {
+     "vo": "Then reach out personally to the quiet ones.",
+     "on": "CALL THE QUIET ONES",
+     "viz": {
+      "m": "slam",
+      "text": "CALL THE QUIET ONES"
+     }
+    },
+    {
+     "vo": "Improve that number, and retention usually follows.",
+     "on": "RETENTION FOLLOWS",
+     "viz": {
+      "m": "curve",
+      "label": "Retention follows"
+     }
+    },
+    {
+     "vo": "Save this sequence and set it up this week.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the 7 days",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 28,
+   "date": "2027-02-02",
+   "weekday": "Tue",
+   "time": "8:30 AM IST",
+   "title": "Your team's AI policy in 6 rules",
+   "pillar": "FOUNDER",
+   "chapters": 6,
+   "hook": {
+    "spoken": "Your team is already using AI. Give them these six rules before something leaks.",
+    "onscreen": "AI POLICY IN 6 RULES",
+    "promise": "Rule 1 prevents the worst"
+   },
+   "beats": [
+    {
+     "vo": "A policy doesn't slow people down. It tells them what's safe, so they use AI more, not less.",
+     "on": "SAFE = USED MORE",
+     "viz": {
+      "m": "slam",
+      "text": "SAFE TO USE"
+     }
+    },
+    {
+     "vo": "Rule one. Never paste customer personal data or passwords into public AI tools.",
+     "on": "1. NO PERSONAL DATA",
+     "viz": {
+      "m": "rules",
+      "items": [
+       "No personal data",
+       "Approved accounts",
+       "Human checks output",
+       "Label AI drafts",
+       "No solo AI decisions",
+       "Ask first"
+      ],
+      "active": 0
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Rule two. Use the company accounts we approve, not personal ones.",
+     "on": "2. APPROVED ACCOUNTS",
+     "viz": {
+      "m": "rules",
+      "items": [
+       "No personal data",
+       "Approved accounts",
+       "Human checks output",
+       "Label AI drafts",
+       "No solo AI decisions",
+       "Ask first"
+      ],
+      "active": 1
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Rule three. A person checks every output that goes to a customer.",
+     "on": "3. HUMAN CHECKS",
+     "viz": {
+      "m": "rules",
+      "items": [
+       "No personal data",
+       "Approved accounts",
+       "Human checks output",
+       "Label AI drafts",
+       "No solo AI decisions",
+       "Ask first"
+      ],
+      "active": 2
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Rule four. Label AI drafted work internally, so reviewers know what to look at.",
+     "on": "4. LABEL AI DRAFTS",
+     "viz": {
+      "m": "rules",
+      "items": [
+       "No personal data",
+       "Approved accounts",
+       "Human checks output",
+       "Label AI drafts",
+       "No solo AI decisions",
+       "Ask first"
+      ],
+      "active": 3
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Rule five. No AI decisions on hiring, credit or health without a person reviewing them.",
+     "on": "5. NO SOLO AI DECISIONS",
+     "viz": {
+      "m": "rules",
+      "items": [
+       "No personal data",
+       "Approved accounts",
+       "Human checks output",
+       "Label AI drafts",
+       "No solo AI decisions",
+       "Ask first"
+      ],
+      "active": 4
+     },
+     "ch": 5
+    },
+    {
+     "vo": "Rule six. Unsure? Ask before, not after.",
+     "on": "6. ASK BEFORE",
+     "viz": {
+      "m": "rules",
+      "items": [
+       "No personal data",
+       "Approved accounts",
+       "Human checks output",
+       "Label AI drafts",
+       "No solo AI decisions",
+       "Ask first"
+      ],
+      "active": 5
+     },
+     "ch": 6
+    },
+    {
+     "vo": "Walk the team through it with three real examples. One allowed, one not allowed, and one to ask about.",
+     "on": "TEACH WITH 3 EXAMPLES",
+     "viz": {
+      "m": "metrics",
+      "items": [
+       [
+        "Summarise a public article",
+        "✓"
+       ],
+       [
+        "Paste a customer's PAN",
+        "✗"
+       ],
+       [
+        "Draft a client contract",
+        "?"
+       ]
+      ],
+      "active": -1,
+      "flag": [
+       1
+      ]
+     }
+    },
+    {
+     "vo": "Put it on one page, and review it every quarter as the tools change.",
+     "on": "1 PAGE. REVIEW QUARTERLY.",
+     "viz": {
+      "m": "doc",
+      "title": "AI policy · 1 page",
+      "lines": [
+       "6 rules",
+       "Owner: COO",
+       "Next review: April"
+      ]
+     }
+    },
+    {
+     "vo": "Send this to your team.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Send to your team",
+      "kind": "share"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "share"
+  },
+  {
+   "n": 29,
+   "date": "2027-02-03",
+   "weekday": "Wed",
+   "time": "8:30 AM IST",
+   "title": "Build, buy or partner?",
+   "pillar": "AI",
+   "chapters": 3,
+   "hook": {
+    "spoken": "Build, buy or partner? Here's how to decide for any AI project.",
+    "onscreen": "BUILD, BUY OR PARTNER?",
+    "promise": "Most should start with #1"
+   },
+   "beats": [
+    {
+     "vo": "One. Buy, when the problem is common. Meeting notes, writing help, basic support. Someone already built it well.",
+     "on": "1. BUY THE COMMON",
+     "viz": {
+      "m": "tiers",
+      "names": [
+       "Buy",
+       "Build",
+       "Partner"
+      ],
+      "active": 0
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Two. Build, when it touches your secret sauce. Your data, your process, your customer experience.",
+     "on": "2. BUILD YOUR EDGE",
+     "viz": {
+      "m": "tiers",
+      "names": [
+       "Buy",
+       "Build",
+       "Partner"
+      ],
+      "active": 1
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Three. Partner, when you need it built but don't have the team, or you need it fast and done right.",
+     "on": "3. PARTNER FOR SPEED",
+     "viz": {
+      "m": "tiers",
+      "names": [
+       "Buy",
+       "Build",
+       "Partner"
+      ],
+      "active": 2
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Here's a simple test. If a competitor could buy the same tool tomorrow, it isn't your advantage.",
+     "on": "THE COMPETITOR TEST",
+     "viz": {
+      "m": "vs",
+      "left": [
+       "They can buy it",
+       "not an edge"
+      ],
+      "right": [
+       "Only you have it",
+       "your edge"
+      ],
+      "win": "right"
+     }
+    },
+    {
+     "vo": "Most companies should buy for common work, and build for the one thing that makes them different.",
+     "on": "BUY COMMON, BUILD EDGE",
+     "viz": {
+      "m": "branch",
+      "label": "Common → buy · Unique → build"
+     }
+    },
+    {
+     "vo": "Start with buy. Learn what's missing. Then build the gap.",
+     "on": "BUY, LEARN, BUILD",
+     "viz": {
+      "m": "flow",
+      "nodes": [
+       "Buy",
+       "Learn",
+       "Build the gap"
+      ],
+      "active": 2,
+      "tone": "good"
+     }
+    },
+    {
+     "vo": "Some examples. Meeting notes, buy a tool. Your pricing engine, build it. A WhatsApp booking flow, partner with people who've built one before.",
+     "on": "EXAMPLE DECISIONS",
+     "viz": {
+      "m": "metrics",
+      "items": [
+       [
+        "Meeting notes",
+        "Buy"
+       ],
+       [
+        "Pricing engine",
+        "Build"
+       ],
+       [
+        "WhatsApp booking",
+        "Partner"
+       ]
+      ],
+      "active": -1
+     }
+    },
+    {
+     "vo": "That order saves the most money, and the most time.",
+     "on": "SAVES MONEY + TIME",
+     "viz": {
+      "m": "slam",
+      "text": "BUY · LEARN · BUILD"
+     }
+    },
+    {
+     "vo": "Save this before your next AI decision.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the rule",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  },
+  {
+   "n": 30,
+   "date": "2027-02-04",
+   "weekday": "Thu",
+   "time": "8:30 AM IST",
+   "title": "10 AI use cases in 60 seconds",
+   "pillar": "AI",
+   "chapters": 10,
+   "hook": {
+    "spoken": "Ten ways businesses are using AI right now, in sixty seconds. Count along.",
+    "onscreen": "10 AI USES IN 60s",
+    "promise": "Count along"
+   },
+   "beats": [
+    {
+     "vo": "Save this, because you'll want the list later.",
+     "on": "SAVE THIS LIST",
+     "viz": {
+      "m": "slam",
+      "text": "SAVE THIS",
+      "sub": "10 uses · 60 seconds"
+     }
+    },
+    {
+     "vo": "One. Answering customer questions from your own documents.",
+     "on": "1. ANSWER FROM DOCS",
+     "viz": {
+      "m": "icon",
+      "glyph": "search",
+      "label": "Answers from your docs"
+     },
+     "ch": 1
+    },
+    {
+     "vo": "Two. Qualifying leads on WhatsApp.",
+     "on": "2. QUALIFY LEADS",
+     "viz": {
+      "m": "phone",
+      "app": "WhatsApp",
+      "msgs": [
+       [
+        "in",
+        "Interested in your plans"
+       ],
+       [
+        "out",
+        "Great! Team size and timeline?"
+       ]
+      ]
+     },
+     "ch": 2
+    },
+    {
+     "vo": "Three. Drafting proposals from your past wins.",
+     "on": "3. DRAFT PROPOSALS",
+     "viz": {
+      "m": "doc",
+      "title": "Proposal · draft 1",
+      "lines": [
+       "Built from 3 past wins",
+       "Scope · timeline · price"
+      ]
+     },
+     "ch": 3
+    },
+    {
+     "vo": "Four. Meeting notes into tasks.",
+     "on": "4. NOTES → TASKS",
+     "viz": {
+      "m": "flow",
+      "nodes": [
+       "Meeting",
+       "Summary",
+       "Tasks"
+      ],
+      "active": 2,
+      "tone": "good"
+     },
+     "ch": 4
+    },
+    {
+     "vo": "Five. Reading invoices straight into your accounts.",
+     "on": "5. READ INVOICES",
+     "viz": {
+      "m": "flow",
+      "nodes": [
+       "Invoice PDF",
+       "AI reads",
+       "Accounts"
+      ],
+      "active": 2
+     },
+     "ch": 5
+    },
+    {
+     "vo": "Six. Weekly reports, written for you.",
+     "on": "6. WEEKLY REPORTS",
+     "viz": {
+      "m": "dash",
+      "tiles": [
+       [
+        "Leads",
+        "38"
+       ],
+       [
+        "Cash",
+        "₹4.1L"
+       ],
+       [
+        "Delays",
+        "2"
+       ]
+      ],
+      "active": -1,
+      "eg": true
+     },
+     "ch": 6
+    },
+    {
+     "vo": "Seven. Screening applications against a scorecard, with a person making the decision.",
+     "on": "7. SCREEN APPLICATIONS",
+     "viz": {
+      "m": "check",
+      "items": [
+       "Matches outcomes",
+       "Relevant experience",
+       "Human decides"
+      ],
+      "done": 3
+     },
+     "ch": 7
+    },
+    {
+     "vo": "Eight. Turning one video into ten posts.",
+     "on": "8. 1 VIDEO → 10 POSTS",
+     "viz": {
+      "m": "tree",
+      "root": "1 video",
+      "leaves": [
+       "Clips",
+       "Carousel",
+       "Post",
+       "Newsletter",
+       "Blog"
+      ],
+      "active": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     },
+     "ch": 8
+    },
+    {
+     "vo": "Nine. Checking contracts for missing clauses.",
+     "on": "9. CHECK CONTRACTS",
+     "viz": {
+      "m": "doc",
+      "title": "Contract review",
+      "lines": [
+       "Payment terms ✓",
+       "Termination ✓",
+       "Liability cap: missing"
+      ],
+      "redline": true
+     },
+     "ch": 9
+    },
+    {
+     "vo": "Ten. A critic for your big decisions.",
+     "on": "10. A CRITIC",
+     "viz": {
+      "m": "icon",
+      "glyph": "brain",
+      "label": "Argue against my plan"
+     },
+     "ch": 10
+    },
+    {
+     "vo": "Not sure which? Pick the task your team complains about the most.",
+     "on": "PICK WHAT THEY HATE",
+     "viz": {
+      "m": "bars",
+      "bars": [
+       [
+        "Reports",
+        9
+       ],
+       [
+        "Data entry",
+        7
+       ],
+       [
+        "Follow-ups",
+        5
+       ]
+      ],
+      "unit": "",
+      "highlight": 0,
+      "eg": true
+     }
+    },
+    {
+     "vo": "Most of these run on tools you may already pay for, just connected properly.",
+     "on": "TOOLS YOU ALREADY HAVE",
+     "viz": {
+      "m": "orbit",
+      "core": "Your tools",
+      "items": [
+       "Email",
+       "WhatsApp",
+       "CRM",
+       "Sheets",
+       "Accounts"
+      ]
+     }
+    },
+    {
+     "vo": "Pick the one closest to your biggest bottleneck, and start there.",
+     "on": "START AT THE BOTTLENECK",
+     "viz": {
+      "m": "slam",
+      "text": "PICK ONE. START."
+     }
+    },
+    {
+     "vo": "Save this list for your next planning meeting.",
+     "on": "",
+     "viz": {
+      "m": "end",
+      "cta": "Save the 10",
+      "kind": "save"
+     }
+    }
+   ],
+   "sources": [],
+   "cta": "save"
+  }
+ ]
+}

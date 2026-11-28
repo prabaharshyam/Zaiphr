@@ -1,0 +1,991 @@
+{
+ "season": 2,
+ "day": 30,
+ "date": "2027-02-04",
+ "title": "10 AI use cases in 60 seconds",
+ "pillar": "AI leverage",
+ "pillarKey": "AI",
+ "hook": "10 AI USES IN 60s",
+ "promise": "Count along",
+ "chapters": 10,
+ "duration": 54.021,
+ "audio": "audio/s2-30.wav",
+ "scenes": [
+  {
+   "kind": "hook",
+   "start": 0.0,
+   "end": 5.372,
+   "text": "10 AI USES IN 60s",
+   "words": [
+    {
+     "w": "Ten",
+     "s": 0.15,
+     "e": 0.438
+    },
+    {
+     "w": "ways",
+     "s": 0.438,
+     "e": 0.783
+    },
+    {
+     "w": "businesses",
+     "s": 0.783,
+     "e": 1.474
+    },
+    {
+     "w": "are",
+     "s": 1.474,
+     "e": 1.761
+    },
+    {
+     "w": "using",
+     "s": 1.761,
+     "e": 2.164
+    },
+    {
+     "w": "AI",
+     "s": 2.164,
+     "e": 2.394
+    },
+    {
+     "w": "right",
+     "s": 2.394,
+     "e": 2.797
+    },
+    {
+     "w": "now,",
+     "s": 2.797,
+     "e": 3.085
+    },
+    {
+     "w": "in",
+     "s": 3.085,
+     "e": 3.315
+    },
+    {
+     "w": "sixty",
+     "s": 3.315,
+     "e": 3.718
+    },
+    {
+     "w": "seconds.",
+     "s": 3.718,
+     "e": 4.236
+    },
+    {
+     "w": "Count",
+     "s": 4.236,
+     "e": 4.639
+    },
+    {
+     "w": "along.",
+     "s": 4.639,
+     "e": 5.042
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 5.372,
+   "end": 7.798,
+   "text": "SAVE THIS LIST",
+   "viz": {
+    "m": "slam",
+    "text": "SAVE THIS",
+    "sub": "10 uses · 60 seconds"
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "Save",
+     "s": 5.492,
+     "e": 5.723
+    },
+    {
+     "w": "this,",
+     "s": 5.723,
+     "e": 5.955
+    },
+    {
+     "w": "because",
+     "s": 5.955,
+     "e": 6.302
+    },
+    {
+     "w": "you'll",
+     "s": 6.302,
+     "e": 6.572
+    },
+    {
+     "w": "want",
+     "s": 6.572,
+     "e": 6.803
+    },
+    {
+     "w": "the",
+     "s": 6.803,
+     "e": 6.996
+    },
+    {
+     "w": "list",
+     "s": 6.996,
+     "e": 7.228
+    },
+    {
+     "w": "later.",
+     "s": 7.228,
+     "e": 7.498
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 7.798,
+   "end": 11.661,
+   "text": "1. ANSWER FROM DOCS",
+   "viz": {
+    "m": "icon",
+    "glyph": "search",
+    "label": "Answers from your docs"
+   },
+   "ch": 1,
+   "words": [
+    {
+     "w": "One.",
+     "s": 7.918,
+     "e": 8.183
+    },
+    {
+     "w": "Answering",
+     "s": 8.183,
+     "e": 8.765
+    },
+    {
+     "w": "customer",
+     "s": 8.765,
+     "e": 9.295
+    },
+    {
+     "w": "questions",
+     "s": 9.295,
+     "e": 9.878
+    },
+    {
+     "w": "from",
+     "s": 9.878,
+     "e": 10.195
+    },
+    {
+     "w": "your",
+     "s": 10.195,
+     "e": 10.513
+    },
+    {
+     "w": "own",
+     "s": 10.513,
+     "e": 10.778
+    },
+    {
+     "w": "documents.",
+     "s": 10.778,
+     "e": 11.361
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 11.661,
+   "end": 14.081,
+   "text": "2. QUALIFY LEADS",
+   "viz": {
+    "m": "phone",
+    "app": "WhatsApp",
+    "msgs": [
+     [
+      "in",
+      "Interested in your plans"
+     ],
+     [
+      "out",
+      "Great! Team size and timeline?"
+     ]
+    ]
+   },
+   "ch": 2,
+   "words": [
+    {
+     "w": "Two.",
+     "s": 11.781,
+     "e": 12.044
+    },
+    {
+     "w": "Qualifying",
+     "s": 12.044,
+     "e": 12.675
+    },
+    {
+     "w": "leads",
+     "s": 12.675,
+     "e": 13.044
+    },
+    {
+     "w": "on",
+     "s": 13.044,
+     "e": 13.254
+    },
+    {
+     "w": "WhatsApp.",
+     "s": 13.254,
+     "e": 13.781
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 14.081,
+   "end": 17.059,
+   "text": "3. DRAFT PROPOSALS",
+   "viz": {
+    "m": "doc",
+    "title": "Proposal · draft 1",
+    "lines": [
+     "Built from 3 past wins",
+     "Scope · timeline · price"
+    ]
+   },
+   "ch": 3,
+   "words": [
+    {
+     "w": "Three.",
+     "s": 14.201,
+     "e": 14.545
+    },
+    {
+     "w": "Drafting",
+     "s": 14.545,
+     "e": 15.037
+    },
+    {
+     "w": "proposals",
+     "s": 15.037,
+     "e": 15.578
+    },
+    {
+     "w": "from",
+     "s": 15.578,
+     "e": 15.873
+    },
+    {
+     "w": "your",
+     "s": 15.873,
+     "e": 16.169
+    },
+    {
+     "w": "past",
+     "s": 16.169,
+     "e": 16.464
+    },
+    {
+     "w": "wins.",
+     "s": 16.464,
+     "e": 16.759
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 17.059,
+   "end": 19.362,
+   "text": "4. NOTES → TASKS",
+   "viz": {
+    "m": "flow",
+    "nodes": [
+     "Meeting",
+     "Summary",
+     "Tasks"
+    ],
+    "active": 2,
+    "tone": "good"
+   },
+   "ch": 4,
+   "words": [
+    {
+     "w": "Four.",
+     "s": 17.179,
+     "e": 17.502
+    },
+    {
+     "w": "Meeting",
+     "s": 17.502,
+     "e": 17.986
+    },
+    {
+     "w": "notes",
+     "s": 17.986,
+     "e": 18.363
+    },
+    {
+     "w": "into",
+     "s": 18.363,
+     "e": 18.685
+    },
+    {
+     "w": "tasks.",
+     "s": 18.685,
+     "e": 19.062
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 19.362,
+   "end": 22.35,
+   "text": "5. READ INVOICES",
+   "viz": {
+    "m": "flow",
+    "nodes": [
+     "Invoice PDF",
+     "AI reads",
+     "Accounts"
+    ],
+    "active": 2
+   },
+   "ch": 5,
+   "words": [
+    {
+     "w": "Five.",
+     "s": 19.482,
+     "e": 19.752
+    },
+    {
+     "w": "Reading",
+     "s": 19.752,
+     "e": 20.158
+    },
+    {
+     "w": "invoices",
+     "s": 20.158,
+     "e": 20.608
+    },
+    {
+     "w": "straight",
+     "s": 20.608,
+     "e": 21.059
+    },
+    {
+     "w": "into",
+     "s": 21.059,
+     "e": 21.329
+    },
+    {
+     "w": "your",
+     "s": 21.329,
+     "e": 21.599
+    },
+    {
+     "w": "accounts.",
+     "s": 21.599,
+     "e": 22.05
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 22.35,
+   "end": 24.825,
+   "text": "6. WEEKLY REPORTS",
+   "viz": {
+    "m": "dash",
+    "tiles": [
+     [
+      "Leads",
+      "38"
+     ],
+     [
+      "Cash",
+      "₹4.1L"
+     ],
+     [
+      "Delays",
+      "2"
+     ]
+    ],
+    "active": -1,
+    "eg": true
+   },
+   "ch": 6,
+   "words": [
+    {
+     "w": "Six.",
+     "s": 22.47,
+     "e": 22.72
+    },
+    {
+     "w": "Weekly",
+     "s": 22.72,
+     "e": 23.121
+    },
+    {
+     "w": "reports,",
+     "s": 23.121,
+     "e": 23.572
+    },
+    {
+     "w": "written",
+     "s": 23.572,
+     "e": 24.023
+    },
+    {
+     "w": "for",
+     "s": 24.023,
+     "e": 24.274
+    },
+    {
+     "w": "you.",
+     "s": 24.274,
+     "e": 24.525
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 24.825,
+   "end": 30.121,
+   "text": "7. SCREEN APPLICATIONS",
+   "viz": {
+    "m": "check",
+    "items": [
+     "Matches outcomes",
+     "Relevant experience",
+     "Human decides"
+    ],
+    "done": 3
+   },
+   "ch": 7,
+   "words": [
+    {
+     "w": "Seven.",
+     "s": 24.945,
+     "e": 25.304
+    },
+    {
+     "w": "Screening",
+     "s": 25.304,
+     "e": 25.869
+    },
+    {
+     "w": "applications",
+     "s": 25.869,
+     "e": 26.587
+    },
+    {
+     "w": "against",
+     "s": 26.587,
+     "e": 27.049
+    },
+    {
+     "w": "a",
+     "s": 27.049,
+     "e": 27.203
+    },
+    {
+     "w": "scorecard,",
+     "s": 27.203,
+     "e": 27.768
+    },
+    {
+     "w": "with",
+     "s": 27.768,
+     "e": 28.076
+    },
+    {
+     "w": "a",
+     "s": 28.076,
+     "e": 28.23
+    },
+    {
+     "w": "person",
+     "s": 28.23,
+     "e": 28.641
+    },
+    {
+     "w": "making",
+     "s": 28.641,
+     "e": 29.051
+    },
+    {
+     "w": "the",
+     "s": 29.051,
+     "e": 29.308
+    },
+    {
+     "w": "decision.",
+     "s": 29.308,
+     "e": 29.821
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 30.121,
+   "end": 32.778,
+   "text": "8. 1 VIDEO → 10 POSTS",
+   "viz": {
+    "m": "tree",
+    "root": "1 video",
+    "leaves": [
+     "Clips",
+     "Carousel",
+     "Post",
+     "Newsletter",
+     "Blog"
+    ],
+    "active": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "ch": 8,
+   "words": [
+    {
+     "w": "Eight.",
+     "s": 30.241,
+     "e": 30.582
+    },
+    {
+     "w": "Turning",
+     "s": 30.582,
+     "e": 31.019
+    },
+    {
+     "w": "one",
+     "s": 31.019,
+     "e": 31.262
+    },
+    {
+     "w": "video",
+     "s": 31.262,
+     "e": 31.603
+    },
+    {
+     "w": "into",
+     "s": 31.603,
+     "e": 31.895
+    },
+    {
+     "w": "ten",
+     "s": 31.895,
+     "e": 32.138
+    },
+    {
+     "w": "posts.",
+     "s": 32.138,
+     "e": 32.478
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 32.778,
+   "end": 35.646,
+   "text": "9. CHECK CONTRACTS",
+   "viz": {
+    "m": "doc",
+    "title": "Contract review",
+    "lines": [
+     "Payment terms ✓",
+     "Termination ✓",
+     "Liability cap: missing"
+    ],
+    "redline": true
+   },
+   "ch": 9,
+   "words": [
+    {
+     "w": "Nine.",
+     "s": 32.898,
+     "e": 33.192
+    },
+    {
+     "w": "Checking",
+     "s": 33.192,
+     "e": 33.681
+    },
+    {
+     "w": "contracts",
+     "s": 33.681,
+     "e": 34.22
+    },
+    {
+     "w": "for",
+     "s": 34.22,
+     "e": 34.465
+    },
+    {
+     "w": "missing",
+     "s": 34.465,
+     "e": 34.906
+    },
+    {
+     "w": "clauses.",
+     "s": 34.906,
+     "e": 35.346
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 35.646,
+   "end": 38.03,
+   "text": "10. A CRITIC",
+   "viz": {
+    "m": "icon",
+    "glyph": "brain",
+    "label": "Argue against my plan"
+   },
+   "ch": 10,
+   "words": [
+    {
+     "w": "Ten.",
+     "s": 35.766,
+     "e": 36.009
+    },
+    {
+     "w": "A",
+     "s": 36.009,
+     "e": 36.154
+    },
+    {
+     "w": "critic",
+     "s": 36.154,
+     "e": 36.542
+    },
+    {
+     "w": "for",
+     "s": 36.542,
+     "e": 36.784
+    },
+    {
+     "w": "your",
+     "s": 36.784,
+     "e": 37.075
+    },
+    {
+     "w": "big",
+     "s": 37.075,
+     "e": 37.317
+    },
+    {
+     "w": "decisions.",
+     "s": 37.317,
+     "e": 37.85
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 38.03,
+   "end": 41.732,
+   "text": "PICK WHAT THEY HATE",
+   "viz": {
+    "m": "bars",
+    "bars": [
+     [
+      "Reports",
+      9
+     ],
+     [
+      "Data entry",
+      7
+     ],
+     [
+      "Follow-ups",
+      5
+     ]
+    ],
+    "unit": "",
+    "highlight": 0,
+    "eg": true
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "Not",
+     "s": 38.15,
+     "e": 38.374
+    },
+    {
+     "w": "sure",
+     "s": 38.374,
+     "e": 38.643
+    },
+    {
+     "w": "which?",
+     "s": 38.643,
+     "e": 38.956
+    },
+    {
+     "w": "Pick",
+     "s": 38.956,
+     "e": 39.224
+    },
+    {
+     "w": "the",
+     "s": 39.224,
+     "e": 39.448
+    },
+    {
+     "w": "task",
+     "s": 39.448,
+     "e": 39.717
+    },
+    {
+     "w": "your",
+     "s": 39.717,
+     "e": 39.985
+    },
+    {
+     "w": "team",
+     "s": 39.985,
+     "e": 40.254
+    },
+    {
+     "w": "complains",
+     "s": 40.254,
+     "e": 40.746
+    },
+    {
+     "w": "about",
+     "s": 40.746,
+     "e": 41.059
+    },
+    {
+     "w": "the",
+     "s": 41.059,
+     "e": 41.283
+    },
+    {
+     "w": "most.",
+     "s": 41.283,
+     "e": 41.552
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 41.732,
+   "end": 46.202,
+   "text": "TOOLS YOU ALREADY HAVE",
+   "viz": {
+    "m": "orbit",
+    "core": "Your tools",
+    "items": [
+     "Email",
+     "WhatsApp",
+     "CRM",
+     "Sheets",
+     "Accounts"
+    ]
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "Most",
+     "s": 41.852,
+     "e": 42.133
+    },
+    {
+     "w": "of",
+     "s": 42.133,
+     "e": 42.32
+    },
+    {
+     "w": "these",
+     "s": 42.32,
+     "e": 42.648
+    },
+    {
+     "w": "run",
+     "s": 42.648,
+     "e": 42.882
+    },
+    {
+     "w": "on",
+     "s": 42.882,
+     "e": 43.07
+    },
+    {
+     "w": "tools",
+     "s": 43.07,
+     "e": 43.398
+    },
+    {
+     "w": "you",
+     "s": 43.398,
+     "e": 43.632
+    },
+    {
+     "w": "may",
+     "s": 43.632,
+     "e": 43.867
+    },
+    {
+     "w": "already",
+     "s": 43.867,
+     "e": 44.288
+    },
+    {
+     "w": "pay",
+     "s": 44.288,
+     "e": 44.523
+    },
+    {
+     "w": "for,",
+     "s": 44.523,
+     "e": 44.757
+    },
+    {
+     "w": "just",
+     "s": 44.757,
+     "e": 45.038
+    },
+    {
+     "w": "connected",
+     "s": 45.038,
+     "e": 45.554
+    },
+    {
+     "w": "properly.",
+     "s": 45.554,
+     "e": 46.022
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 46.202,
+   "end": 49.822,
+   "text": "START AT THE BOTTLENECK",
+   "viz": {
+    "m": "slam",
+    "text": "PICK ONE. START."
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "Pick",
+     "s": 46.322,
+     "e": 46.576
+    },
+    {
+     "w": "the",
+     "s": 46.576,
+     "e": 46.787
+    },
+    {
+     "w": "one",
+     "s": 46.787,
+     "e": 46.998
+    },
+    {
+     "w": "closest",
+     "s": 46.998,
+     "e": 47.379
+    },
+    {
+     "w": "to",
+     "s": 47.379,
+     "e": 47.548
+    },
+    {
+     "w": "your",
+     "s": 47.548,
+     "e": 47.801
+    },
+    {
+     "w": "biggest",
+     "s": 47.801,
+     "e": 48.182
+    },
+    {
+     "w": "bottleneck,",
+     "s": 48.182,
+     "e": 48.689
+    },
+    {
+     "w": "and",
+     "s": 48.689,
+     "e": 48.9
+    },
+    {
+     "w": "start",
+     "s": 48.9,
+     "e": 49.196
+    },
+    {
+     "w": "there.",
+     "s": 49.196,
+     "e": 49.492
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 49.822,
+   "end": 54.021,
+   "text": "",
+   "viz": {
+    "m": "end",
+    "cta": "Save the 10",
+    "kind": "save"
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "Save",
+     "s": 49.942,
+     "e": 50.173
+    },
+    {
+     "w": "this",
+     "s": 50.173,
+     "e": 50.404
+    },
+    {
+     "w": "list",
+     "s": 50.404,
+     "e": 50.635
+    },
+    {
+     "w": "for",
+     "s": 50.635,
+     "e": 50.828
+    },
+    {
+     "w": "your",
+     "s": 50.828,
+     "e": 51.059
+    },
+    {
+     "w": "next",
+     "s": 51.059,
+     "e": 51.29
+    },
+    {
+     "w": "planning",
+     "s": 51.29,
+     "e": 51.675
+    },
+    {
+     "w": "meeting.",
+     "s": 51.675,
+     "e": 52.021
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

@@ -5,7 +5,7 @@ import { Mark, clamp01 } from "./ui";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 export type Viz = { m: string; eg?: boolean; [k: string]: any };
-type P = { v: Viz; cont: boolean; dur: number };
+export type P = { v: Viz; cont: boolean; dur: number };
 
 /** The stage: the area between the headline and the captions, clear of Instagram's right rail. */
 export const STAGE = { top: 700, left: 80, width: 840, height: 500 };
@@ -122,8 +122,9 @@ const Count: React.FC<P> = ({ v, cont, dur }) => {
   const p = enter(sp, cont, 0);
   const prog = interpolate(f, [4, Math.min(dur - 6, 40)], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: (x) => 1 - Math.pow(1 - x, 3) });
   const from = v.down ? Math.round(v.to * 2.6) : 0;
-  const n = Math.round(from + (v.to - from) * prog);
-  const s = v.pad ? String(n).padStart(v.pad, "0") : String(n);
+  const raw = from + (v.to - from) * prog;
+  const n = v.decimals ? raw.toFixed(v.decimals) : String(Math.round(raw));
+  const s = v.pad ? n.padStart(v.pad, "0") : n;
   const done = prog >= 1;
   return (
     <Center gap={10}>
@@ -470,7 +471,7 @@ const Metrics: React.FC<P> = ({ v, cont }) => {
   const { sp } = useT();
   const items: [string, string][] = v.items;
   const flag: number[] = v.flag ?? [];
-  const tone = (s: string) => (s === "!" ? C.amber : s === "—" ? C.muted : C.lime);
+  const tone = (s: string) => (s === "✗" ? C.red : s === "!" || s === "?" ? C.amber : s === "—" ? C.muted : C.lime);
   return (
     <Center gap={12}>
       <div style={{ ...label(22), color: C.muted, width: 760, display: "flex", justifyContent: "space-between", marginBottom: 4 }}>
@@ -724,7 +725,7 @@ const Calendar: React.FC<P> = ({ v, cont }) => {
       <div style={{ display: "grid", gridTemplateColumns: `repeat(7, ${cell}px)`, gap: 12, opacity: p, transform: `scale(${jump ? 1 - 0.25 * sp(20) : 1})` }}>
         {Array.from({ length: weeks * 7 }).map((_, i) => {
           const wk = Math.floor(i / 7);
-          const lit = !jump && i % 7 === 0 && f > 8 + wk * 10;
+          const lit = v.mark === "fill" ? f > 4 + i * 2 : !jump && i % 7 === 0 && f > 8 + wk * 10;
           return (
             <div key={i} style={{ width: cell, height: cell * 0.8, borderRadius: 12, background: lit ? C.lime : C.panel, border: `2px solid ${lit ? C.lime : C.lineStrong}`, boxShadow: lit ? `0 0 26px ${C.lime}66` : "none", display: "flex", alignItems: "center", justifyContent: "center", ...label(18), color: lit ? C.limeInk : C.muted, opacity: jump ? 1 - 0.6 * sp(20) : 1 }}>
               {lit ? "✓" : i + 1}
@@ -945,7 +946,7 @@ const End: React.FC<P> = ({ v }) => {
   );
 };
 
-const REG: Record<string, React.FC<P>> = {
+export const REG: Record<string, React.FC<P>> = {
   stack: Stack,
   funnel: Funnel,
   count: Count,
