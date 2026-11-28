@@ -1,1 +1,668 @@
-[]
+[
+ {
+  "day": 1,
+  "date": "2027-01-06",
+  "weekday": "Wed",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "7 automations every service business needs",
+  "pillar": "AI",
+  "hook": "7 AUTOMATIONS TO STEAL",
+  "cta": "save",
+  "seconds": 59.2,
+  "caption": "Save this list and pick your first automation today.\n\nThe 7 automations every service business should be running:\n1. Lead capture: every form, call and DM in one CRM\n2. Instant reply within 5 minutes\n3. Three follow-ups over 10 days\n4. Onboarding the moment they pay\n5. Invoice reminders with a payment link\n6. Review requests after a win\n7. A Monday report: leads, revenue, cash, delays\n\nNumber 7 pays for the rest, because it shows you where money leaks. Most of this business automation runs on tools you already pay for.\n\n#AIForBusiness #BusinessAutomation #AIConsulting #AIStrategy #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-01-reel.mp4",
+   "cover": "zaiphr-s2-01-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/2c68d15453debe645078c7a6c0d741b5",
+   "cover": "/_blob/209888c84d9d9d9391006a2052c642d5"
+  }
+ },
+ {
+  "day": 2,
+  "date": "2027-01-07",
+  "weekday": "Thu",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "5 prompts every founder should steal",
+  "pillar": "AI",
+  "hook": "5 PROMPTS. COPY THESE.",
+  "cta": "save",
+  "seconds": 60.9,
+  "caption": "Save this so the prompts are here when you need them.\n\n5 ChatGPT prompts for founders, word for word:\n1. The critic: \"Act as a skeptical investor. List the 5 weakest assumptions in this plan, and what would prove each one wrong.\"\n2. The synthesiser: \"Group these customer notes by pain, most common first. Quote their exact words.\"\n3. The rewrite: \"Rewrite this for a busy buyer with 20 seconds. One promise, one proof, one next step.\"\n4. The SOP writer: \"Turn this transcript into numbered steps, with the owner, the tool, and how to check each step is done.\"\n5. The pre-mortem: \"It's a year later and this launch failed. List the 7 most likely reasons, with an early warning sign for each.\"\n\nThe pattern: a role, your real context, and the exact format you want back.\n\n#ChatGPTPrompts #AIForBusiness #FoundersOfIndia #StartupTips #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-02-reel.mp4",
+   "cover": "zaiphr-s2-02-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/d4ea911cef36cfef326823aa5225cc68",
+   "cover": "/_blob/008087f782dfa6e00294dcc80ccc174f"
+  }
+ },
+ {
+  "day": 3,
+  "date": "2027-01-08",
+  "weekday": "Fri",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "The AI stack for a 10-person company",
+  "pillar": "LABS",
+  "hook": "THE 10-PERSON AI STACK",
+  "cta": "save",
+  "seconds": 59.4,
+  "caption": "Save this stack for your next planning meeting.\n\nThe AI stack we'd set up for a 10-person company, bottom up:\n1. Data: one shared drive, one CRM\n2. A team assistant connected to your documents\n3. Automations for the boring handoffs (this is where the hours come back)\n4. A few agents for messy work, with a human approving\n5. One dashboard: hours saved, cycle time, errors\n\nBuild it bottom up. Companies that start with a shiny agent on top usually find it breaks, because layers 1 and 3 aren't there. This is the AI stack for small business we'd defend in any boardroom.\n\n#AIAgents #AIAutomation #GenerativeAI #BuildWithAI #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-03-reel.mp4",
+   "cover": "zaiphr-s2-03-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/5765f91308ba1fb0a6b824a0058e3b2f",
+   "cover": "/_blob/1a3087907415538140cabb840832b055"
+  }
+ },
+ {
+  "day": 4,
+  "date": "2027-01-09",
+  "weekday": "Sat",
+  "time": "10:00 AM IST",
+  "kind": "reel",
+  "title": "Write an SOP in 10 minutes with AI",
+  "pillar": "FOUNDER",
+  "hook": "SOPs IN 10 MINUTES",
+  "cta": "save",
+  "seconds": 54.0,
+  "caption": "Save this and write your first SOP this week.\n\nHow to write an SOP in 10 minutes with AI:\n1. Record your screen doing the task once, talking out loud\n2. Export the transcript\n3. Prompt: \"Turn this into numbered steps, with the tool, the owner, and how to check each step. Add common mistakes at the end.\"\n4. Test it with the newest person on the team. Every question is a missing step.\n5. Link it from the task, not a folder\n\nKeep each SOP to one page. Ten of these and you stop being the bottleneck in your own business.\n\n#FounderLife #StartupIndia #Leadership #StartupTips #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-04-reel.mp4",
+   "cover": "zaiphr-s2-04-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/a764fae6e70a52631fffc5d745c2da8d",
+   "cover": "/_blob/9f0cb7e9b12b5c58b3f7cdb1cb68b600"
+  }
+ },
+ {
+  "day": 5,
+  "date": "2027-01-10",
+  "weekday": "Sun",
+  "time": "10:00 AM IST",
+  "kind": "reel",
+  "title": "Pick your first AI project with a 2x2",
+  "pillar": "AI",
+  "hook": "THE AI 2x2",
+  "cta": "save",
+  "seconds": 50.3,
+  "caption": "Save this 2x2 before your next AI brainstorm.\n\nHow to pick your first AI project: plot every idea on impact (hours saved or revenue touched) and effort (data, integrations, risk).\nTop left, quick wins: start here\nTop right, big bets: plan after your first win\nBottom left, nice to haves: let a curious teammate explore\nBottom right, distractions: kill them, politely\n\nMost teams start top right because it's exciting, and that's where AI pilots stall. One quick win buys the trust and budget for everything else.\n\n#AIForBusiness #BusinessAutomation #AIConsulting #AIStrategy #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-05-reel.mp4",
+   "cover": "zaiphr-s2-05-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/242069ff59dd62c0a165152650115f4c",
+   "cover": "/_blob/ae70ec41b97d495ac36844e35ff8b649"
+  }
+ },
+ {
+  "day": 6,
+  "date": "2027-01-11",
+  "weekday": "Mon",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "The 4-line cold email",
+  "pillar": "GROWTH",
+  "hook": "THE 4-LINE COLD EMAIL",
+  "cta": "share",
+  "seconds": 54.0,
+  "caption": "Share this with whoever writes your outreach.\n\nThe 4-line cold email:\n1. Something specific about them\n2. The problem you see in companies like theirs\n3. One proof you can back up\n4. An easy yes: \"Worth a 2-minute look?\"\n\nUnder 90 words, no attachments, no links in the first email. Delete every line that's about you. Follow up twice with something new, then stop. AI can research line one for each prospect, but a person checks every email. Twenty good cold emails beat two thousand bad ones.\n\n#ColdEmail #B2BSales #SalesTips #StartupGrowth #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-06-reel.mp4",
+   "cover": "zaiphr-s2-06-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/220216d56adbd9670cbb8741d775ecc4",
+   "cover": "/_blob/4b49ed287fd4124a1374e9b19b77d6f5"
+  }
+ },
+ {
+  "day": 7,
+  "date": "2027-01-12",
+  "weekday": "Tue",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "Build an AI support agent in 5 steps",
+  "pillar": "LABS",
+  "hook": "AI SUPPORT IN 5 STEPS",
+  "cta": "save",
+  "seconds": 51.9,
+  "caption": "Save this before you build your own AI support agent.\n\nHow we build an AI customer support agent that doesn't make things up:\n1. Collect real answers: FAQs, policies, past tickets\n2. Split them into small chunks, one question each\n3. Search the chunks first, pass only the best matches to the model\n4. Guardrails: answer only from sources, show the source, never guess prices\n5. Hand over to a human with the full conversation\n\nThen read 50 real conversations a week and fix the gaps. That's the difference between a demo and a support bot people trust.\n\n#AIAgents #AIAutomation #GenerativeAI #BuildWithAI #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-07-reel.mp4",
+   "cover": "zaiphr-s2-07-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/976e9a7e58fdb45f0c31d34c0901c08e",
+   "cover": "/_blob/e207bbc115e6a429606337f19cfddc0e"
+  }
+ },
+ {
+  "day": 8,
+  "date": "2027-01-13",
+  "weekday": "Wed",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "6 numbers every startup should track weekly",
+  "pillar": "FOUNDER",
+  "hook": "6 NUMBERS. EVERY WEEK.",
+  "cta": "save",
+  "seconds": 54.0,
+  "caption": "Save this and build your 6-number dashboard this week.\n\nThe 6 startup metrics to track every week (not vanity metrics):\n1. New qualified leads\n2. Lead to customer conversion\n3. Cash collected, not invoiced\n4. Runway in months\n5. Repeat or churn rate\n6. Time to deliver, the early warning that moves before revenue does\n\nPut all six on one screen, show four weeks side by side, and let AI pull the numbers every Monday. When a number moves, ask why before you ask how. The figures in the video are examples.\n\n#FounderLife #StartupIndia #Leadership #StartupTips #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-08-reel.mp4",
+   "cover": "zaiphr-s2-08-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/9efe41b48a789857ad876c167cbbdce8",
+   "cover": "/_blob/52bd9ac0aa7cea5c46359ef0a8240746"
+  }
+ },
+ {
+  "day": 9,
+  "date": "2027-01-14",
+  "weekday": "Thu",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "The 30-day AI rollout plan",
+  "pillar": "AI",
+  "hook": "30-DAY AI ROLLOUT",
+  "cta": "save",
+  "seconds": 55.9,
+  "caption": "Save this plan for your AI rollout.\n\nThe 30-day AI rollout for teams:\nWeek 1: pick 3 workflows people hate, and time them\nWeek 2: set up the tool and write prompts for those 3 only\nWeek 3: train small groups on their real work, one champion per team\nWeek 4: measure again and share the hours saved company-wide\n\nAdd a shared prompt library and a one-page AI policy. AI adoption fails when people get a login and no workflow, so give them the workflow. The before and after hours shown are an example.\n\n#AIForBusiness #BusinessAutomation #AIConsulting #AIStrategy #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-09-reel.mp4",
+   "cover": "zaiphr-s2-09-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/2cc1fd55e3a5e55a49d34dae786c7ac1",
+   "cover": "/_blob/63b9c9a2f44462c5b7c92c87c46ee109"
+  }
+ },
+ {
+  "day": 10,
+  "date": "2027-01-15",
+  "weekday": "Fri",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "The founder time audit",
+  "pillar": "FOUNDER",
+  "hook": "THE FOUNDER TIME AUDIT",
+  "cta": "save",
+  "seconds": 51.5,
+  "caption": "Save this audit and run it on Friday.\n\nThe founder time audit:\nList last week in 30-minute blocks, then sort each block into four buckets.\nDelete: meetings and reports nobody would miss\nAutomate: data entry, reminders, scheduling\nDelegate: work someone else can do 80% as well\nKeep: big client calls, hiring, strategy\n\nPut hours next to each bucket. That's your hidden capacity. Delete before you automate, because automating a useless task just makes it fast and useless. Repeat every quarter. Founder productivity is mostly subtraction.\n\n#FounderLife #StartupIndia #Leadership #StartupTips #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-10-reel.mp4",
+   "cover": "zaiphr-s2-10-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/0f106df0d95187d51d3a6e15ac432e65",
+   "cover": "/_blob/2e190acaad0aa2f7bf3f8f6c49d48f26"
+  }
+ },
+ {
+  "day": 11,
+  "date": "2027-01-16",
+  "weekday": "Sat",
+  "time": "10:00 AM IST",
+  "kind": "reel",
+  "title": "3 ways to price a service",
+  "pillar": "GROWTH",
+  "hook": "3 WAYS TO PRICE",
+  "cta": "save",
+  "seconds": 53.2,
+  "caption": "Save this before your next proposal.\n\nHow to price your services:\n1. Hourly: easy to sell, but you're punished for getting faster\n2. Fixed project: the client knows the cost; write the scope tightly\n3. Value-based or retainer: priced on outcomes or ongoing access, and it grows with you\n\nTo move up, package hourly work into a fixed offer with one clear deliverable, then add a monthly retainer for support, improvements and reporting. Move new clients first. Price the outcome, list what's included, say what isn't. That's agency pricing that scales.\n\n#StartupGrowth #GrowthStrategy #B2BMarketing #FoundersOfIndia #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-11-reel.mp4",
+   "cover": "zaiphr-s2-11-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/df9c42d7d7079168a281c7609c512fb8",
+   "cover": "/_blob/25d0f8b5d19675bb742c28d7d17e6a9f"
+  }
+ },
+ {
+  "day": 12,
+  "date": "2027-01-17",
+  "weekday": "Sun",
+  "time": "10:00 AM IST",
+  "kind": "reel",
+  "title": "5 signs your business is ready for AI",
+  "pillar": "AI",
+  "hook": "READY FOR AI? 5 SIGNS",
+  "cta": "save",
+  "seconds": 52.7,
+  "caption": "Save this checklist and score your business today.\n\nIs your business ready for AI? Tick each only if it's true today:\n1. The task repeats 50+ times a week\n2. The data it needs is digital and in one place (no? stop here)\n3. You can describe a good result in one sentence\n4. Someone owns the process and the system after launch\n5. You know what the task costs today\n\n3 or more: start an AI pilot. Fewer than 3: fix the process first. AI makes a messy process faster, not better.\n\n#AIForBusiness #BusinessAutomation #AIConsulting #AIStrategy #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-12-reel.mp4",
+   "cover": "zaiphr-s2-12-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/5b1c786bc0f845734c880bf1e9dff2e0",
+   "cover": "/_blob/466b7052fc2e929854eed62d97f3e47b"
+  }
+ },
+ {
+  "day": 13,
+  "date": "2027-01-18",
+  "weekday": "Mon",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "Meetings to actions, automatically",
+  "pillar": "LABS",
+  "hook": "MEETINGS → ACTIONS",
+  "cta": "save",
+  "seconds": 55.1,
+  "caption": "Save this flow and set it up for your next client call.\n\nMeeting notes to action items, automatically:\n1. Record and transcribe the call, with consent\n2. AI writes a 5-line summary: decisions, open questions, risks\n3. It pulls every action item with an owner and a date\n4. Tasks go straight into your project tool and CRM\n5. Attendees get the summary within minutes to correct it\n\nFlag anything about money or deadlines for a person to confirm. Checking takes a minute; writing from scratch takes far longer. This is the meeting automation clients notice.\n\n#AIAgents #AIAutomation #GenerativeAI #BuildWithAI #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-13-reel.mp4",
+   "cover": "zaiphr-s2-13-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/fc2daa6ce0292f18dd199af3e4d0f42b",
+   "cover": "/_blob/8962884d34a1997f9fad1d64984ccc11"
+  }
+ },
+ {
+  "day": 14,
+  "date": "2027-01-19",
+  "weekday": "Tue",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "The 7-section landing page",
+  "pillar": "GROWTH",
+  "hook": "7-SECTION LANDING PAGE",
+  "cta": "save",
+  "seconds": 53.7,
+  "caption": "Save this before you rewrite your landing page.\n\nThe landing page structure that converts, in order:\n1. A headline: what you do and for whom\n2. The problem, in their words\n3. How it works, in 3 steps\n4. Proof (the section most pages skip)\n5. The offer\n6. Answers to the top 5 objections\n7. One call to action, repeated\n\nCheck it on a phone, then ask AI to read it as a skeptical buyer and list what's unclear. Fix those first. Good landing page design is mostly order and proof.\n\n#StartupGrowth #GrowthStrategy #B2BMarketing #FoundersOfIndia #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-14-reel.mp4",
+   "cover": "zaiphr-s2-14-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/f2ea65059d2fce136343b7470bdef88a",
+   "cover": "/_blob/66e402a7ab01ce6c23af0ae2140d624b"
+  }
+ },
+ {
+  "day": 15,
+  "date": "2027-01-20",
+  "weekday": "Wed",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "How an AI agent actually works",
+  "pillar": "LABS",
+  "hook": "HOW AN AI AGENT WORKS",
+  "cta": "follow",
+  "seconds": 55.9,
+  "caption": "Follow for the full build, step by step.\n\nHow an AI agent actually works, in a loop:\n1. Read: the goal and context (an email, a ticket, a request)\n2. Plan: pick the next step from tools you've allowed\n3. Act: use one tool, like searching the CRM or drafting a reply\n4. Check: done, or loop again\n\nExample: a customer asks to move a delivery; the agent reads it, checks the order, updates it and confirms. The safety is yours to set: allowed tools, approvals for money and email, and a step limit. Start with one narrow job and three tools. No limits, no trust.\n\n#AIAgents #AIAutomation #GenerativeAI #BuildWithAI #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-15-reel.mp4",
+   "cover": "zaiphr-s2-15-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/013e120a65db696a4b0f255cc73e67fa",
+   "cover": "/_blob/8a1be4e697ab4b209021a38f9a4c7302"
+  }
+ },
+ {
+  "day": 16,
+  "date": "2027-01-21",
+  "weekday": "Thu",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "5 questions to ask customers",
+  "pillar": "GROWTH",
+  "hook": "ASK THESE 5 QUESTIONS",
+  "cta": "save",
+  "seconds": 52.1,
+  "caption": "Save these questions for your next customer call.\n\n5 customer interview questions, from Rob Fitzpatrick's The Mom Test:\n1. Tell me about the last time this came up.\n2. What did you do about it?\n3. What have you tried, and what did it cost?\n4. What's the hardest part about it?\n5. Who else should I talk to?\n\nIf they've tried nothing, it isn't painful enough. Never pitch in the interview; listen for money, time and workarounds. Aim for 10 interviews before you build, record with permission, then ask AI to group the pains by frequency. This is customer discovery that survives contact with reality.\n\n#StartupGrowth #GrowthStrategy #B2BMarketing #FoundersOfIndia #ZaiphrLabs",
+  "sources": [
+   "Rob Fitzpatrick, The Mom Test (2013)."
+  ],
+  "files": {
+   "video": "zaiphr-s2-16-reel.mp4",
+   "cover": "zaiphr-s2-16-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/128acbf3df4a093d72d13caa70f75e1b",
+   "cover": "/_blob/a405b801b04c7880ecc9eb607356851f"
+  }
+ },
+ {
+  "day": 17,
+  "date": "2027-01-22",
+  "weekday": "Fri",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "5 WhatsApp automations for Indian businesses",
+  "pillar": "GROWTH",
+  "hook": "5 WHATSAPP AUTOMATIONS",
+  "cta": "save",
+  "seconds": 53.7,
+  "caption": "Save this and switch on one automation this week.\n\nWhatsApp automation for Indian businesses:\n1. Order and booking confirmations\n2. Reminders the day before\n3. An instant catalogue or price list\n4. Payment reminders with a UPI link (gets you paid faster)\n5. Review requests after a good experience\n\nUse the official WhatsApp Business Platform and only message customers who opted in. Keep every template short, personal, and clear about one next step. Nobody blocks a helpful reminder.\n\n#WhatsAppBusiness #SmallBusinessIndia #BusinessAutomation #StartupGrowth #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-17-reel.mp4",
+   "cover": "zaiphr-s2-17-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/2e13f50941e41b5e275e203879ef4d98",
+   "cover": "/_blob/cb926070f1eb488806b4168ed449b1be"
+  }
+ },
+ {
+  "day": 18,
+  "date": "2027-01-23",
+  "weekday": "Sat",
+  "time": "10:00 AM IST",
+  "kind": "reel",
+  "title": "Hire with a scorecard",
+  "pillar": "FOUNDER",
+  "hook": "THE HIRING SCORECARD",
+  "cta": "save",
+  "seconds": 53.4,
+  "caption": "Save the scorecard before your next hire.\n\nThe hiring scorecard, from Who by Geoff Smart and Randy Street:\n1. Mission: why the role exists, in one sentence\n2. Outcomes: 3 to 5 measurable results for the first year\n3. Competencies: the behaviours that make those results possible\n\nShare it with candidates, interview against it instead of your gut, score everyone on the same outcomes, and reuse it at the 90-day review. AI can draft the scorecard from your goals; you decide what matters. Hiring for startups gets much easier when \"good\" is written down. Outcomes and scores in the video are examples.\n\n#FounderLife #StartupIndia #Leadership #StartupTips #ZaiphrLabs",
+  "sources": [
+   "Geoff Smart and Randy Street, Who: The A Method for Hiring (2008)."
+  ],
+  "files": {
+   "video": "zaiphr-s2-18-reel.mp4",
+   "cover": "zaiphr-s2-18-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/72c5c282b217f0273cb326338e05766f",
+   "cover": "/_blob/c0e16a44818727a08d75cc2436d3b4ef"
+  }
+ },
+ {
+  "day": 19,
+  "date": "2027-01-24",
+  "weekday": "Sun",
+  "time": "10:00 AM IST",
+  "kind": "reel",
+  "title": "Unit economics in 60 seconds",
+  "pillar": "FOUNDER",
+  "hook": "UNIT ECONOMICS IN 60s",
+  "cta": "save",
+  "seconds": 54.4,
+  "caption": "Save this before your next investor meeting.\n\nUnit economics in 60 seconds:\nCAC = sales and marketing spend / new customers (₹1,00,000 / 20 = ₹5,000)\nLTV = monthly gross profit per customer x months they stay (₹2,000 x 18 = ₹36,000)\nPayback = CAC / monthly profit (2.5 months here)\n\nA common rule of thumb is LTV at least 3x CAC. Long payback means you need cash to grow even when the business is healthy. Shorten it by lowering acquisition cost, raising prices, or collecting more upfront. All figures are examples.\n\n#FounderLife #StartupIndia #Leadership #StartupTips #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-19-reel.mp4",
+   "cover": "zaiphr-s2-19-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/b1a8e6d51b7227547063bccb59f7f27d",
+   "cover": "/_blob/4d66c3519dbe4cbafa97ae56054437a0"
+  }
+ },
+ {
+  "day": 20,
+  "date": "2027-01-25",
+  "weekday": "Mon",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "1 video, 10 pieces of content",
+  "pillar": "GROWTH",
+  "hook": "1 VIDEO → 10 POSTS",
+  "cta": "save",
+  "seconds": 56.4,
+  "caption": "Save this system and record your first video this week.\n\nContent repurposing with AI, 1 video into 10 pieces:\n3 short clips, a carousel, a LinkedIn post, a newsletter section, a blog post, an email to your leads (the one most people forget), an FAQ page answer, and a quote card.\n\nHow: record a 10-minute answer to one customer question, let AI transcribe it and find moments that teach one thing in under 40 seconds, then draft each format. You review everything. Spread them over two weeks and one recording keeps your content calendar full.\n\n#StartupGrowth #GrowthStrategy #B2BMarketing #FoundersOfIndia #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-20-reel.mp4",
+   "cover": "zaiphr-s2-20-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/9aa8c7fb2ad4f475516e43032ffde67d",
+   "cover": "/_blob/152d88a8093d5b4fded20a27e2f824df"
+  }
+ },
+ {
+  "day": 21,
+  "date": "2027-01-26",
+  "weekday": "Tue",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "The 5-part prompt formula",
+  "pillar": "AI",
+  "hook": "THE 5-PART PROMPT",
+  "cta": "save",
+  "seconds": 51.9,
+  "caption": "Save this formula as a template your team uses.\n\nThe 5-part prompt formula for better AI answers:\n1. Role: a CFO, a skeptical buyer, an editor\n2. Context: your business, audience, constraints\n3. Task: one clear job\n4. Format: a table, five bullets, under 100 words\n5. Example: one good answer (this changes quality the most)\n\nBonus: ask it to ask you questions first. \"Write a headline\" gets generic lines; the 5-part version gets something usable. Keep the prompts that work in a shared prompt library.\n\n#PromptEngineering #ChatGPTPrompts #AIForBusiness #AITips #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-21-reel.mp4",
+   "cover": "zaiphr-s2-21-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/7626646d76b557edcdc4c307696c0068",
+   "cover": "/_blob/22f70db64bece1fca3951585a5f8dbc1"
+  }
+ },
+ {
+  "day": 22,
+  "date": "2027-01-27",
+  "weekday": "Wed",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "5 mistakes that kill AI chatbots",
+  "pillar": "LABS",
+  "hook": "WHY CHATBOTS FAIL",
+  "cta": "share",
+  "seconds": 50.3,
+  "caption": "Share this with whoever runs your website.\n\nWhy AI chatbots on business websites fail:\n1. They answer from the internet, not your documents\n2. Nobody updates them when prices or policies change\n3. They hide the human\n4. They ask for an email before answering\n5. Nobody reads the conversations\n\nThe fix: your documents only, a monthly content check, a visible \"talk to a person\" button, and a weekly review of real chats. Do these four things and the same website chatbot starts earning trust instead of losing it.\n\n#AIAgents #AIAutomation #GenerativeAI #BuildWithAI #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-22-reel.mp4",
+   "cover": "zaiphr-s2-22-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/9c6c9db99db6257d22761d962c2d15b0",
+   "cover": "/_blob/01e80ad006226e9fd494014bef1d4126"
+  }
+ },
+ {
+  "day": 23,
+  "date": "2027-01-28",
+  "weekday": "Thu",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "The one-sentence positioning template",
+  "pillar": "GROWTH",
+  "hook": "THE POSITIONING TEMPLATE",
+  "cta": "save",
+  "seconds": 55.6,
+  "caption": "Save this template and fill it in today.\n\nThe positioning statement template, adapted from Geoffrey Moore's Crossing the Chasm:\nFor [exact customer] who [problem in their words], our [product] is a [category they search for] that [key outcome]. Unlike [what they use today], we [your edge].\n\nExample: For dental clinics with 3 to 10 chairs who lose bookings to missed calls, our booking assistant is a WhatsApp front desk that books patients around the clock. Unlike a receptionist's phone, we reply in seconds.\n\nRead it aloud and test it on five customers. If they nod, it's your homepage headline.\n\n#StartupGrowth #GrowthStrategy #B2BMarketing #FoundersOfIndia #ZaiphrLabs",
+  "sources": [
+   "Geoffrey A. Moore, Crossing the Chasm (1991): the positioning statement template."
+  ],
+  "files": {
+   "video": "zaiphr-s2-23-reel.mp4",
+   "cover": "zaiphr-s2-23-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/c7a433feda64f236609e3e5843fad091",
+   "cover": "/_blob/44577b09b6c288abfae2d4e0280d54df"
+  }
+ },
+ {
+  "day": 24,
+  "date": "2027-01-29",
+  "weekday": "Fri",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "How we'd automate a clinic front desk",
+  "pillar": "LABS",
+  "hook": "CLINIC FRONT DESK, AUTOMATED",
+  "cta": "share",
+  "seconds": 53.5,
+  "caption": "Share this with a clinic owner you know.\n\nHow we'd automate a clinic front desk:\n1. WhatsApp, website and phone enquiries in one inbox\n2. AI answers timings, fees and location, and offers open slots\n3. Booking confirmed, reminder the day before, reschedule link\n4. Forms filled before the visit\n5. Follow-up with care instructions and the next check-up reminder\n\nMedical advice stays with the doctors; the system handles logistics only. The same front desk automation works for salons, gyms, coaching centres and law firms.\n\n#HealthcareIndia #ClinicManagement #AIAutomation #WhatsAppBusiness #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-24-reel.mp4",
+   "cover": "zaiphr-s2-24-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/41bd896a5277b9f3aaedc04a653e31df",
+   "cover": "/_blob/52be0e6e086b091e0e4b898d1432752f"
+  }
+ },
+ {
+  "day": 25,
+  "date": "2027-01-30",
+  "weekday": "Sat",
+  "time": "10:00 AM IST",
+  "kind": "reel",
+  "title": "One goal, three results",
+  "pillar": "FOUNDER",
+  "hook": "1 GOAL. 3 RESULTS.",
+  "cta": "save",
+  "seconds": 51.3,
+  "caption": "Save this for your next quarterly plan.\n\nOKRs, simplified:\n1. One objective that excites the team\n2. Three key results that prove it: results, not tasks (\"40 qualified demos\", not \"launch a campaign\")\n3. A 10-minute check every Monday: score each result 0 to 10\n\nIf a score drops two weeks running, change the plan, not the goal. Share the scores openly, and let AI collect the numbers and draft the update. One goal everyone remembers beats ten nobody can name. Scores shown are examples.\n\n#FounderLife #StartupIndia #Leadership #StartupTips #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-25-reel.mp4",
+   "cover": "zaiphr-s2-25-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/b5c6c3331ac116a29981dc0470be9df7",
+   "cover": "/_blob/533a5d6311512d9c400885aef7b1dd4f"
+  }
+ },
+ {
+  "day": 26,
+  "date": "2027-01-31",
+  "weekday": "Sun",
+  "time": "10:00 AM IST",
+  "kind": "reel",
+  "title": "The 6-point data check",
+  "pillar": "AI",
+  "hook": "6-POINT DATA CHECK",
+  "cta": "save",
+  "seconds": 54.4,
+  "caption": "Save this check and run it before your next AI budget.\n\nThe data readiness checklist for any AI project:\n1. Where does the data live?\n2. Who owns it, and are you allowed to use it?\n3. Is it digital, or on paper and in people's heads?\n4. Is it clean? (This sinks the most projects.)\n5. Can systems connect, through an export or API?\n6. Is there enough history?\n\nScore each green, amber or red. Fail two or more and spend the first month on data quality. It's the cheapest part to fix early.\n\n#AIForBusiness #BusinessAutomation #AIConsulting #AIStrategy #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-26-reel.mp4",
+   "cover": "zaiphr-s2-26-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/55adcebf9410b26c30c480776d98e719",
+   "cover": "/_blob/ebec2df67c4d04a00d7a3dce5760e03d"
+  }
+ },
+ {
+  "day": 27,
+  "date": "2027-02-01",
+  "weekday": "Mon",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "The first 7 days of onboarding",
+  "pillar": "GROWTH",
+  "hook": "THE FIRST 7 DAYS",
+  "cta": "save",
+  "seconds": 54.6,
+  "caption": "Save this sequence and set it up this week.\n\nThe customer onboarding sequence for the first week:\nDay 0: welcome and the one first step\nDay 1: a quick win in five minutes\nDay 3: a check-in from a real person (where quiet drop-offs start)\nDay 5: a tip from your best customers\nDay 7: progress so far and the next milestone\n\nAutomate the sends but write them like a person. Track who went quiet and call them. Measure how many reach a first real result in 7 days; improve that and customer retention usually follows.\n\n#StartupGrowth #GrowthStrategy #B2BMarketing #FoundersOfIndia #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-27-reel.mp4",
+   "cover": "zaiphr-s2-27-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/2c5489fb1fe22c7d97d20da6bfe9bfa8",
+   "cover": "/_blob/14c0166bf10254d3291a7ae80575ad22"
+  }
+ },
+ {
+  "day": 28,
+  "date": "2027-02-02",
+  "weekday": "Tue",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "Your team's AI policy in 6 rules",
+  "pillar": "FOUNDER",
+  "hook": "AI POLICY IN 6 RULES",
+  "cta": "share",
+  "seconds": 54.0,
+  "caption": "Share this with your team.\n\nAn AI policy for your company in 6 rules:\n1. No customer personal data or passwords in public AI tools\n2. Use approved company accounts only\n3. A person checks every output that goes to a customer\n4. Label AI-drafted work internally\n5. No AI decisions on hiring, credit or health without human review\n6. Unsure? Ask before, not after\n\nTeach it with three examples: one allowed, one not, one to ask about. Keep it on one page and review it quarterly. A clear AI usage policy makes people use AI more, not less.\n\n#FounderLife #StartupIndia #Leadership #StartupTips #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-28-reel.mp4",
+   "cover": "zaiphr-s2-28-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/e293f0602ffc4ab4fbed81e9129ef326",
+   "cover": "/_blob/53ddb9d2e40747f144c95ecb4ffb5b7f"
+  }
+ },
+ {
+  "day": 29,
+  "date": "2027-02-03",
+  "weekday": "Wed",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "Build, buy or partner?",
+  "pillar": "AI",
+  "hook": "BUILD, BUY OR PARTNER?",
+  "cta": "save",
+  "seconds": 53.4,
+  "caption": "Save this rule before your next AI decision.\n\nBuild vs buy vs partner for AI:\nBuy when the problem is common: meeting notes, writing help, basic support\nBuild when it touches your secret sauce: your data, process or customer experience\nPartner when you need it built fast and done right without the in-house team\n\nThe test: if a competitor could buy the same tool tomorrow, it isn't your advantage. Start with buy, learn what's missing, then build the gap. That order saves the most money and time on AI implementation.\n\n#AIForBusiness #BusinessAutomation #AIConsulting #AIStrategy #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-29-reel.mp4",
+   "cover": "zaiphr-s2-29-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/80e1751e3eaa8a9705c7e138a5842c96",
+   "cover": "/_blob/171baf1242bc2f712152b1cc86015911"
+  }
+ },
+ {
+  "day": 30,
+  "date": "2027-02-04",
+  "weekday": "Thu",
+  "time": "8:30 AM IST",
+  "kind": "reel",
+  "title": "10 AI use cases in 60 seconds",
+  "pillar": "AI",
+  "hook": "10 AI USES IN 60s",
+  "cta": "save",
+  "seconds": 54.0,
+  "caption": "Save this list for your next planning meeting.\n\n10 AI use cases businesses are running right now:\n1. Answering questions from your own documents\n2. Qualifying leads on WhatsApp\n3. Drafting proposals from past wins\n4. Meeting notes into tasks\n5. Reading invoices into accounts\n6. Weekly reports written for you\n7. Screening applications, with a person deciding\n8. One video into ten posts\n9. Checking contracts for missing clauses\n10. A critic for big decisions\n\nMost run on tools you may already pay for. Not sure where to start? Pick the task your team complains about most.\n\n#AIForBusiness #BusinessAutomation #AIConsulting #AIStrategy #ZaiphrLabs",
+  "sources": [],
+  "files": {
+   "video": "zaiphr-s2-30-reel.mp4",
+   "cover": "zaiphr-s2-30-cover.png"
+  },
+  "urls": {
+   "video": "/_blob/361d1d3aff0d5951eab91012b629f5c3",
+   "cover": "/_blob/a3cae06824dd6a3c66c8b494d7261bc8"
+  }
+ }
+]
