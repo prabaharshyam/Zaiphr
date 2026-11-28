@@ -52,7 +52,7 @@ def main():
             "title": r["title"], "pillar": r["pillar"], "hook": r["hook"]["onscreen"], "cta": r["cta"],
             "seconds": probe(src / "reel.mp4"), "caption": post.full(n), "sources": r["sources"],
             "files": {"video": vid, "cover": cov},
-            "urls": {"video": hosted.get(str(src / "reel.mp4")), "cover": hosted.get(str(src / "cover.png"))},
+            "urls": {"video": hosted.get(vid), "cover": hosted.get(cov)},
         })
     (PKG / "posts.json").write_text(json.dumps(posts, ensure_ascii=False, indent=1))
     print(len(posts), "reels packaged in", PKG)
