@@ -6,6 +6,7 @@ lines out with tight reel pacing, estimates word timings for captions, then mixe
 the pillar's music bed with ducking and loudness normalisation.
 
     python3 marketing/reels/audio/voice.py [day ...]
+    python3 marketing/reels/audio/voice.py --remix [day ...]   # re-mix only, keep the voices
 
 Needs: kokoro-onnx + model files in $TTS_DIR (default /home/user/tts), ffmpeg.
 Writes: $BUILD/dayNN/{voice.wav,mix.wav,timing.json} and studio/public/audio/dayNN.wav
@@ -69,6 +70,47 @@ def word_times(text, start, dur):
     return out
 
 
+def ff(*args):
+    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *args], check=True)
+
+
+def mix_reel(r, out, total):
+    """Voice over the pillar's bed, ducked, at -14 LUFS (Instagram's playback target), true peak -1.
+
+    Three separate passes on purpose: loudnorm inside a graph that also feeds a sidechain drops
+    its last ~3 s of buffered audio, which cut the closing line off the first render.
+    """
+    bed = MUSIC / f"bed-{BED_BY_PILLAR[r['pillar']]}.wav"
+    vo = out / "voice-norm.wav"
+    pre = out / "premix.wav"
+    ff("-i", str(out / "voice.wav"), "-af", "aresample=48000,highpass=f=70,equalizer=f=3500:t=q:w=1:g=2,loudnorm=I=-16:TP=-2:LRA=7",
+       "-ar", "48000", str(vo))
+    fc = (
+        f"[0:a]asplit=2[v][sc];"
+        f"[1:a]atrim=0:{total:.3f},asetpts=PTS-STARTPTS,volume=-17dB,afade=t=in:d=0.4,afade=t=out:st={total - 1.4:.3f}:d=1.4[mu];"
+        f"[mu][sc]sidechaincompress=threshold=0.04:ratio=5:attack=15:release=350[duck];"
+        f"[v][duck]amix=inputs=2:duration=longest:normalize=0[out]"
+    )
+    ff("-i", str(vo), "-i", str(bed), "-filter_complex", fc, "-map", "[out]", "-ar", "48000", "-ac", "2", str(pre))
+    ff("-i", str(pre), "-af", "loudnorm=I=-14:TP=-1:LRA=9", "-ar", "48000", "-ac", "2", str(out / "mix-norm.wav"))
+    ff("-i", str(out / "mix-norm.wav"), "-af", f"apad=whole_dur={total:.3f},atrim=end={total:.3f}", "-ar", "48000", "-ac", "2", str(out / "mix.wav"))
+    info = sf.info(str(out / "mix.wav"))
+    assert abs(info.duration - total) < 0.05, f"mix is {info.duration:.2f}s, expected {total:.2f}s"
+
+
+def remix(days):
+    """Re-mix existing voice.wav files without re-voicing."""
+    plan = json.loads((REELS / "plan.json").read_text())
+    for r in plan["reels"]:
+        if days and r["day"] not in days:
+            continue
+        out = BUILD / f"day{r['day']:02d}"
+        total = json.loads((out / "timing.json").read_text())["duration"]
+        mix_reel(r, out, total)
+        subprocess.run(["cp", str(out / "mix.wav"), str(PUBLIC / f"day{r['day']:02d}.wav")], check=True)
+        print(f"day {r['day']:>2}: remixed {total:5.1f}s")
+
+
 def main(days):
     from kokoro_onnx import Kokoro
 
@@ -99,22 +141,15 @@ def main(days):
         voice = np.concatenate(pieces)
         sf.write(out / "voice.wav", voice, SR)
 
-        bed = MUSIC / f"bed-{BED_BY_PILLAR[r['pillar']]}.wav"
-        mix = out / "mix.wav"
-        # Voice: loudness-normalised and slightly brightened. Music: low, ducked under the voice,
-        # faded out at the end. Final: -14 LUFS (Instagram's playback target), true peak -1.
-        fc = (
-            f"[0:a]aresample=48000,highpass=f=70,equalizer=f=3500:t=q:w=1:g=2,loudnorm=I=-16:TP=-2:LRA=7,asplit=2[vo][sc];"
-            f"[1:a]atrim=0:{total:.3f},asetpts=PTS-STARTPTS,volume=-17dB,afade=t=in:d=0.4,afade=t=out:st={total - 1.4:.3f}:d=1.4[mu];"
-            f"[mu][sc]sidechaincompress=threshold=0.04:ratio=5:attack=15:release=350[duck];"
-            f"[vo][duck]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1:LRA=9[out]"
-        )
-        subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(out / "voice.wav"), "-i", str(bed),
-                        "-filter_complex", fc, "-map", "[out]", "-ar", "48000", "-ac", "2", str(mix)], check=True)
-        subprocess.run(["cp", str(mix), str(PUBLIC / f"day{r['day']:02d}.wav")], check=True)
+        mix_reel(r, out, total)
+        subprocess.run(["cp", str(out / "mix.wav"), str(PUBLIC / f"day{r['day']:02d}.wav")], check=True)
         (out / "timing.json").write_text(json.dumps({"day": r["day"], "duration": round(total, 3), "segments": segs}, indent=1))
         print(f"day {r['day']:>2}: {total:5.1f}s  ({len(lines)} lines)  bed {BED_BY_PILLAR[r['pillar']]}")
 
 
 if __name__ == "__main__":
-    main([int(a) for a in sys.argv[1:]])
+    args = sys.argv[1:]
+    if args and args[0] == "--remix":
+        remix([int(a) for a in args[1:]])
+    else:
+        main([int(a) for a in args])
