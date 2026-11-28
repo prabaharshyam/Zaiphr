@@ -32,7 +32,7 @@ const Slam: React.FC<P> = ({ v }) => {
   const p = sp(0, 11, 220);
   const words = String(v.text).split(" ");
   const longest = Math.max(...words.map((w) => w.length));
-  const size = Math.min(170, Math.floor(820 / (longest * 0.86)));
+  const size = Math.min(words.length > 3 ? 124 : 170, Math.floor(820 / (longest * 0.86)));
   const shake = f > 2 && f < 12 ? (random(`s${f}`) - 0.5) * 18 * (1 - (f - 2) / 10) : 0;
   const burst = interpolate(f, [0, 14], [0, 1], { extrapolateRight: "clamp" });
   return (

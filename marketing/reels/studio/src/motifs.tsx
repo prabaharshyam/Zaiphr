@@ -360,7 +360,7 @@ const Bars: React.FC<P> = ({ v, cont }) => {
   const bars: [string, number][] = v.bars;
   const max = Math.max(...bars.map((b) => b[1]));
   return (
-    <Center col={false} gap={90}>
+    <Center col={false} gap={bars.length > 3 ? 44 : 80}>
       {bars.map(([name, val], i) => {
         const p = enter(sp, cont, 4 + i * 8);
         const on = v.highlight === i;
@@ -371,7 +371,7 @@ const Bars: React.FC<P> = ({ v, cont }) => {
               {Math.round(val * p)}
               {v.unit}
             </div>
-            <div style={{ width: 200, height: Math.max(h, 6), borderRadius: "16px 16px 4px 4px", background: on ? C.lime : C.lineStrong, boxShadow: on ? `0 0 60px ${C.lime}55` : "none" }} />
+            <div style={{ width: bars.length > 3 ? 150 : 190, height: Math.max(h, 6), borderRadius: "16px 16px 4px 4px", background: on ? C.lime : C.lineStrong, boxShadow: on ? `0 0 60px ${C.lime}55` : "none" }} />
             <div style={{ ...label(24), color: C.muted }}>{name}</div>
           </div>
         );

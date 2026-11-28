@@ -26,7 +26,24 @@ const STAGE2 = { top: 690, left: 80, width: 840, height: 500 };
 const fit = (text: string, base: number) => {
   const w = text.split(/\s+/);
   const longest = Math.max(...w.map((x) => x.length));
-  return Math.min(base, Math.floor(900 / (longest * 0.88)));
+  let size = Math.min(base, Math.floor(900 / (longest * 0.88)));
+  // Greedy wrap estimate (uppercase display face): keep headlines to two lines so they never meet the stage.
+  const cw = (ch: string) => (/[MW]/i.test(ch) ? 0.92 : /[I:.,' ]/.test(ch) ? 0.3 : 0.72);
+  const ww = (x: string) => [...x].reduce((t, ch) => t + cw(ch), 0);
+  const lines = (sz: number) => {
+    let n = 1;
+    let len = 0;
+    for (const x of w) {
+      const add = len ? len + 0.3 + ww(x) : ww(x);
+      if (add * sz > 800 && len) {
+        n += 1;
+        len = ww(x);
+      } else len = add;
+    }
+    return n;
+  };
+  while (size > 60 && lines(size) > 2) size -= 4;
+  return size;
 };
 
 /** Floating light particles: slow drift up, twinkle. */
@@ -198,6 +215,7 @@ export const Reel2: React.FC<Reel2Props> = (p) => {
         const stage = sc.viz ? (
           <Camera dur={dur} base={(() => {
             const n = Math.max(sc.viz.items?.length ?? 0, sc.viz.steps?.length ?? 0, sc.viz.rows?.length ?? 0);
+            if (sc.viz.m === "bars" || sc.viz.m === "vs") return 0.94;
             return n > 5 ? 0.84 : n > 4 ? 0.98 : 1.1;
           })()}>
             <Motif2 v={sc.viz} cont={cont} dur={dur} />
