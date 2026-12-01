@@ -12,7 +12,7 @@ import path from "node:path";
 import { chromium } from "playwright-core";
 
 const [base = "http://localhost:3100", ...only] = process.argv.slice(2);
-const services = ["ai-strategy", "ai-agents-automation", "conversational-ai", "data-knowledge-ai", "ai-product-engineering", "ai-enablement", "brand-growth"];
+const services = ["private-models", "enterprise-knowledge-ai", "voice-conversational-agents", "autonomous-workflows", "ai-native-platforms", "brand-growth"];
 const shots = {
   home: "/",
   about: "/about",

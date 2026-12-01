@@ -35,7 +35,7 @@ ${services
 
 ## How we engage
 
-We don't publish prices. Each engagement is scoped and priced after a discovery conversation.
+Every engagement is scoped to an outcome agreed up front.
 
 ${engagements.map((e) => `- ${e.name} (${e.duration}): ${e.summary}`).join("\n")}
 

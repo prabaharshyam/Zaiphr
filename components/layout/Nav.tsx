@@ -11,7 +11,6 @@ import { Button } from "@/components/ui/Button";
 import { ScrambleText } from "@/components/ui/ScrambleText";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 import { MobileMenu } from "./MobileMenu";
-import { LocalTime } from "./LocalTime";
 
 export function Nav() {
   const pathname = usePathname();
@@ -61,7 +60,7 @@ export function Nav() {
       </a>
       <header
         ref={bar}
-        className={cn("fixed inset-x-0 top-0 z-[70]", light && "theme-light")}
+        className={cn("fixed inset-x-0 top-0 z-[70]", light && !menuOpen && "theme-light")}
         onPointerLeave={() => setMegaOpen(false)}
       >
         <div
@@ -120,7 +119,6 @@ export function Nav() {
           </ul>
 
           <div className="flex items-center gap-4">
-            <LocalTime className="hidden xl:flex" />
             <div className="hidden sm:block">
               <Button href="/contact" size="sm">
                 Book a strategy call

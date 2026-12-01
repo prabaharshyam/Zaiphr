@@ -28,7 +28,7 @@ const variants: Record<Variant, string> = {
   primary:
     "bg-signature text-signature-ink hover:shadow-[0_0_48px_-6px_var(--signature-glow)]",
   ghost: "glass text-text hover:border-line-strong hover:bg-surface-2",
-  outline: "border border-line-strong text-text hover:border-signature hover:text-signature",
+  outline: "border border-line-strong text-text hover:border-accent hover:text-accent",
 };
 const sizes: Record<Size, string> = {
   sm: "h-10 pl-4 pr-1.5 text-[0.8rem] gap-3",

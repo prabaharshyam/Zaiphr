@@ -11,9 +11,7 @@ import { SelectedWork } from "@/components/sections/landing/SelectedWork";
 import { Partner } from "@/components/sections/landing/Partner";
 import { Trust } from "@/components/sections/landing/Trust";
 import { ClosingCta } from "@/components/sections/landing/ClosingCta";
-import { BlogHighlights } from "@/components/sections/home/BlogHighlights";
 import { CompanyFaq } from "@/components/sections/home/CompanyFaq";
-import { getPosts } from "@/lib/blog";
 
 export const revalidate = 600;
 
@@ -78,7 +76,6 @@ export default function HomePage() {
       <Partner />
       <Trust />
       <div className="theme-light">
-        <BlogHighlights posts={getPosts().filter((p) => !/india/i.test(p.slug + p.title)).slice(0, 3).map((p) => ({ slug: p.slug, title: p.title, category: p.category, minutes: p.minutes, cover: p.cover }))} />
         <CompanyFaq />
       </div>
       <ClosingCta />

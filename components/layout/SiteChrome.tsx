@@ -31,7 +31,7 @@ export function SiteChrome() {
     <div
       role="region"
       aria-label="Cookie notice"
-      className="glass fixed bottom-[5.25rem] left-3 z-[85] md:bottom-6 md:left-6 flex max-w-[calc(100vw-1.5rem)] items-center gap-3 rounded-full py-1.5 pr-1.5 pl-4 text-xs shadow-2xl sm:bottom-4 sm:left-4"
+      className="glass fixed bottom-[5.25rem] left-3 z-[60] md:bottom-6 md:left-6 flex max-w-[calc(100vw-1.5rem)] items-center gap-3 rounded-full py-1.5 pr-1.5 pl-4 text-xs shadow-2xl sm:bottom-4 sm:left-4"
     >
       <p className="text-muted">
         No ad trackers, only cookieless analytics.{" "}

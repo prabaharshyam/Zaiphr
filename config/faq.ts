@@ -5,7 +5,6 @@
  */
 import { site } from "./site";
 import { services } from "./services";
-import { engagements } from "./engagements";
 
 export const companyFaqs: { q: string; a: string }[] = [
   {
@@ -26,7 +25,7 @@ export const companyFaqs: { q: string; a: string }[] = [
   },
   {
     q: "How do engagements work?",
-    a: `Every engagement is scoped to an outcome and priced after a discovery conversation. Clients work with us in three ways: ${engagements.map((e) => `${e.name} (${e.summary.split(",")[0].toLowerCase()})`).join("; ")}.`,
+    a: "Every engagement is scoped to an outcome agreed up front. Clients work with us in three ways: Embedded, where our engineers build alongside yours; Managed, where we design, build and operate the system end to end; and Partner, an ongoing senior team that keeps improving what's live.",
   },
   {
     q: "Who leads Zaiphr Labs?",

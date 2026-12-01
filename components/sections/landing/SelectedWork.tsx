@@ -1,13 +1,12 @@
-import { getProjects, toCard } from "@/lib/work";
+import { getProjects, isConcept, toCard } from "@/lib/work";
 import { ProjectCard } from "@/components/work/ProjectCard";
 import { Button } from "@/components/ui/Button";
 
-/** Live and shipped work first; concept work lives on /work, clearly labelled. */
+/** Live, shipped work only; concept work lives on /work, clearly labelled. */
 export function SelectedWork() {
-  const order = { "Live Project": 0, "Client Project": 1, "Showcase Build": 2, "Concept Project": 3 } as const;
+  // Shipped client work only: concept and showcase builds stay on /work, where they're labelled.
   const projects = getProjects()
-    .filter((p) => p.label !== "Concept Project")
-    .sort((a, b) => order[a.label] - order[b.label])
+    .filter((p) => !isConcept(p))
     .slice(0, 4)
     .map(toCard);
   if (!projects.length) return null;

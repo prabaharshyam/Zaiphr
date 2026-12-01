@@ -1,5 +1,4 @@
 import Image from "next/image";
-import { RevealText } from "@/components/ui/RevealText";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 
 export interface HighlightPost {

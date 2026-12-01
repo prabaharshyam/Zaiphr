@@ -131,7 +131,7 @@
     color: var(--signature-ink);
   }
   :focus-visible {
-    outline: 2px solid var(--signature);
+    outline: 2px solid var(--accent);
     outline-offset: 3px;
     border-radius: 4px;
   }
