@@ -1,0 +1,580 @@
+{
+ "day": 22,
+ "date": "2026-12-28",
+ "title": "The AI assistant on our own website",
+ "pillar": "From the labs",
+ "pillarKey": "LABS",
+ "hook": "WATCH IT REFUSE TO GUESS",
+ "duration": 28.56,
+ "audio": "audio/day22.wav",
+ "scenes": [
+  {
+   "kind": "hook",
+   "start": 0.0,
+   "end": 4.624,
+   "text": "WATCH IT REFUSE TO GUESS",
+   "words": [
+    {
+     "w": "Ask",
+     "s": 0.12,
+     "e": 0.37
+    },
+    {
+     "w": "our",
+     "s": 0.37,
+     "e": 0.619
+    },
+    {
+     "w": "website's",
+     "s": 0.619,
+     "e": 1.119
+    },
+    {
+     "w": "AI",
+     "s": 1.119,
+     "e": 1.318
+    },
+    {
+     "w": "something",
+     "s": 1.318,
+     "e": 1.867
+    },
+    {
+     "w": "we",
+     "s": 1.867,
+     "e": 2.067
+    },
+    {
+     "w": "never",
+     "s": 2.067,
+     "e": 2.417
+    },
+    {
+     "w": "published.",
+     "s": 2.417,
+     "e": 2.966
+    },
+    {
+     "w": "Watch",
+     "s": 2.966,
+     "e": 3.315
+    },
+    {
+     "w": "it",
+     "s": 3.315,
+     "e": 3.515
+    },
+    {
+     "w": "refuse",
+     "s": 3.515,
+     "e": 3.915
+    },
+    {
+     "w": "to",
+     "s": 3.915,
+     "e": 4.114
+    },
+    {
+     "w": "guess.",
+     "s": 4.114,
+     "e": 4.464
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 4.624,
+   "end": 7.675,
+   "text": "3 RULES",
+   "viz": {
+    "m": "chat",
+    "brand": "Zaiphr AI",
+    "msgs": [
+     [
+      "out",
+      "Do you work with hospitals in Dubai?"
+     ],
+     [
+      "in",
+      "I don't have that information. Let me connect you with the team."
+     ]
+    ]
+   },
+   "words": [
+    {
+     "w": "We",
+     "s": 4.744,
+     "e": 4.933
+    },
+    {
+     "w": "built",
+     "s": 4.933,
+     "e": 5.265
+    },
+    {
+     "w": "the",
+     "s": 5.265,
+     "e": 5.502
+    },
+    {
+     "w": "assistant",
+     "s": 5.502,
+     "e": 6.024
+    },
+    {
+     "w": "on",
+     "s": 6.024,
+     "e": 6.213
+    },
+    {
+     "w": "zaiphr.in",
+     "s": 6.213,
+     "e": 6.687
+    },
+    {
+     "w": "with",
+     "s": 6.687,
+     "e": 6.972
+    },
+    {
+     "w": "three",
+     "s": 6.972,
+     "e": 7.304
+    },
+    {
+     "w": "rules.",
+     "s": 7.304,
+     "e": 7.635
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 7.675,
+   "end": 10.582,
+   "text": "ONLY OUR CONTENT",
+   "viz": {
+    "m": "rules",
+    "items": [
+     "Answers only from our content",
+     "Never invents facts",
+     "Hands off to humans"
+    ],
+    "active": 0
+   },
+   "words": [
+    {
+     "w": "Rule",
+     "s": 7.795,
+     "e": 8.095
+    },
+    {
+     "w": "one:",
+     "s": 8.095,
+     "e": 8.345
+    },
+    {
+     "w": "it",
+     "s": 8.345,
+     "e": 8.544
+    },
+    {
+     "w": "only",
+     "s": 8.544,
+     "e": 8.844
+    },
+    {
+     "w": "answers",
+     "s": 8.844,
+     "e": 9.294
+    },
+    {
+     "w": "from",
+     "s": 9.294,
+     "e": 9.593
+    },
+    {
+     "w": "our",
+     "s": 9.593,
+     "e": 9.843
+    },
+    {
+     "w": "own",
+     "s": 9.843,
+     "e": 10.093
+    },
+    {
+     "w": "content.",
+     "s": 10.093,
+     "e": 10.542
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 10.582,
+   "end": 13.147,
+   "text": "IT SAYS I DON'T KNOW",
+   "viz": {
+    "m": "chat",
+    "brand": "Zaiphr AI",
+    "msgs": [
+     [
+      "out",
+      "What's your cheapest plan?"
+     ],
+     [
+      "in",
+      "We don't publish prices. Every engagement is scoped. Want a call?"
+     ]
+    ]
+   },
+   "words": [
+    {
+     "w": "Ask",
+     "s": 10.702,
+     "e": 10.899
+    },
+    {
+     "w": "it",
+     "s": 10.899,
+     "e": 11.057
+    },
+    {
+     "w": "something",
+     "s": 11.057,
+     "e": 11.491
+    },
+    {
+     "w": "we",
+     "s": 11.491,
+     "e": 11.648
+    },
+    {
+     "w": "never",
+     "s": 11.648,
+     "e": 11.924
+    },
+    {
+     "w": "published,",
+     "s": 11.924,
+     "e": 12.358
+    },
+    {
+     "w": "and",
+     "s": 12.358,
+     "e": 12.555
+    },
+    {
+     "w": "it",
+     "s": 12.555,
+     "e": 12.713
+    },
+    {
+     "w": "says",
+     "s": 12.713,
+     "e": 12.95
+    },
+    {
+     "w": "so.",
+     "s": 12.95,
+     "e": 13.107
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 13.147,
+   "end": 16.741,
+   "text": "NO INVENTED FACTS",
+   "viz": {
+    "m": "rules",
+    "items": [
+     "Answers only from our content",
+     "Never invents facts",
+     "Hands off to humans"
+    ],
+    "active": 1
+   },
+   "words": [
+    {
+     "w": "Rule",
+     "s": 13.267,
+     "e": 13.57
+    },
+    {
+     "w": "two:",
+     "s": 13.57,
+     "e": 13.823
+    },
+    {
+     "w": "it",
+     "s": 13.823,
+     "e": 14.025
+    },
+    {
+     "w": "never",
+     "s": 14.025,
+     "e": 14.378
+    },
+    {
+     "w": "invents",
+     "s": 14.378,
+     "e": 14.833
+    },
+    {
+     "w": "a",
+     "s": 14.833,
+     "e": 14.984
+    },
+    {
+     "w": "price,",
+     "s": 14.984,
+     "e": 15.337
+    },
+    {
+     "w": "a",
+     "s": 15.337,
+     "e": 15.489
+    },
+    {
+     "w": "client",
+     "s": 15.489,
+     "e": 15.893
+    },
+    {
+     "w": "or",
+     "s": 15.893,
+     "e": 16.095
+    },
+    {
+     "w": "a",
+     "s": 16.095,
+     "e": 16.246
+    },
+    {
+     "w": "promise.",
+     "s": 16.246,
+     "e": 16.701
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 16.741,
+   "end": 20.601,
+   "text": "HANDS OFF TO HUMANS",
+   "viz": {
+    "m": "rules",
+    "items": [
+     "Answers only from our content",
+     "Never invents facts",
+     "Hands off to humans"
+    ],
+    "active": 2
+   },
+   "words": [
+    {
+     "w": "Rule",
+     "s": 16.861,
+     "e": 17.173
+    },
+    {
+     "w": "three:",
+     "s": 17.173,
+     "e": 17.538
+    },
+    {
+     "w": "serious",
+     "s": 17.538,
+     "e": 18.007
+    },
+    {
+     "w": "enquiries",
+     "s": 18.007,
+     "e": 18.581
+    },
+    {
+     "w": "go",
+     "s": 18.581,
+     "e": 18.789
+    },
+    {
+     "w": "to",
+     "s": 18.789,
+     "e": 18.997
+    },
+    {
+     "w": "a",
+     "s": 18.997,
+     "e": 19.154
+    },
+    {
+     "w": "human,",
+     "s": 19.154,
+     "e": 19.519
+    },
+    {
+     "w": "with",
+     "s": 19.519,
+     "e": 19.831
+    },
+    {
+     "w": "the",
+     "s": 19.831,
+     "e": 20.092
+    },
+    {
+     "w": "context.",
+     "s": 20.092,
+     "e": 20.561
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 20.601,
+   "end": 24.704,
+   "text": "LIMITS EARN TRUST",
+   "viz": {
+    "m": "vs",
+    "left": [
+     "Guesses",
+     "loses trust"
+    ],
+    "right": [
+     "Knows limits",
+     "earns it"
+    ],
+    "win": "right"
+   },
+   "words": [
+    {
+     "w": "A",
+     "s": 20.721,
+     "e": 20.853
+    },
+    {
+     "w": "chatbot",
+     "s": 20.853,
+     "e": 21.248
+    },
+    {
+     "w": "that",
+     "s": 21.248,
+     "e": 21.511
+    },
+    {
+     "w": "guesses",
+     "s": 21.511,
+     "e": 21.906
+    },
+    {
+     "w": "costs",
+     "s": 21.906,
+     "e": 22.213
+    },
+    {
+     "w": "you",
+     "s": 22.213,
+     "e": 22.433
+    },
+    {
+     "w": "trust.",
+     "s": 22.433,
+     "e": 22.74
+    },
+    {
+     "w": "One",
+     "s": 22.74,
+     "e": 22.96
+    },
+    {
+     "w": "that",
+     "s": 22.96,
+     "e": 23.223
+    },
+    {
+     "w": "knows",
+     "s": 23.223,
+     "e": 23.53
+    },
+    {
+     "w": "its",
+     "s": 23.53,
+     "e": 23.75
+    },
+    {
+     "w": "limits",
+     "s": 23.75,
+     "e": 24.101
+    },
+    {
+     "w": "earns",
+     "s": 24.101,
+     "e": 24.408
+    },
+    {
+     "w": "it.",
+     "s": 24.408,
+     "e": 24.584
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 24.704,
+   "end": 28.56,
+   "text": "TRY IT. LINK IN BIO.",
+   "viz": {
+    "m": "end",
+    "cta": "Try it: link in bio"
+   },
+   "words": [
+    {
+     "w": "Try",
+     "s": 24.824,
+     "e": 25.097
+    },
+    {
+     "w": "it",
+     "s": 25.097,
+     "e": 25.317
+    },
+    {
+     "w": "on",
+     "s": 25.317,
+     "e": 25.536
+    },
+    {
+     "w": "our",
+     "s": 25.536,
+     "e": 25.81
+    },
+    {
+     "w": "site.",
+     "s": 25.81,
+     "e": 26.138
+    },
+    {
+     "w": "Link",
+     "s": 26.138,
+     "e": 26.467
+    },
+    {
+     "w": "in",
+     "s": 26.467,
+     "e": 26.686
+    },
+    {
+     "w": "bio.",
+     "s": 26.686,
+     "e": 26.96
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "Zaiphr Labs' own assistant on zaiphr.in (real system)."
+ ]
+}

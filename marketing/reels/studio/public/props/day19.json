@@ -1,0 +1,457 @@
+{
+ "day": 19,
+ "date": "2026-12-25",
+ "title": "Run a pre-mortem",
+ "pillar": "Founder OS",
+ "pillarKey": "FOUNDER",
+ "hook": "ASSUME IT FAILED",
+ "duration": 20.713,
+ "audio": "audio/day19.wav",
+ "scenes": [
+  {
+   "kind": "hook",
+   "start": 0.0,
+   "end": 2.694,
+   "text": "ASSUME IT FAILED",
+   "words": [
+    {
+     "w": "Don't",
+     "s": 0.12,
+     "e": 0.357
+    },
+    {
+     "w": "ask",
+     "s": 0.357,
+     "e": 0.555
+    },
+    {
+     "w": "what",
+     "s": 0.555,
+     "e": 0.793
+    },
+    {
+     "w": "could",
+     "s": 0.793,
+     "e": 1.07
+    },
+    {
+     "w": "go",
+     "s": 1.07,
+     "e": 1.228
+    },
+    {
+     "w": "wrong.",
+     "s": 1.228,
+     "e": 1.505
+    },
+    {
+     "w": "Assume",
+     "s": 1.505,
+     "e": 1.822
+    },
+    {
+     "w": "it",
+     "s": 1.822,
+     "e": 1.98
+    },
+    {
+     "w": "already",
+     "s": 1.98,
+     "e": 2.337
+    },
+    {
+     "w": "did.",
+     "s": 2.337,
+     "e": 2.534
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 2.694,
+   "end": 4.019,
+   "text": "THE PRE-MORTEM",
+   "viz": {
+    "m": "icon",
+    "glyph": "skull",
+    "label": "The pre-mortem"
+   },
+   "words": [
+    {
+     "w": "It's",
+     "s": 2.814,
+     "e": 3.03
+    },
+    {
+     "w": "called",
+     "s": 3.03,
+     "e": 3.375
+    },
+    {
+     "w": "a",
+     "s": 3.375,
+     "e": 3.504
+    },
+    {
+     "w": "pre-mortem.",
+     "s": 3.504,
+     "e": 3.979
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 4.019,
+   "end": 6.864,
+   "text": "IT FAILED. WHY?",
+   "viz": {
+    "m": "calendar",
+    "weeks": 4,
+    "mark": "jump",
+    "label": "A year from now"
+   },
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 4.139,
+     "e": 4.535
+    },
+    {
+     "w": "it's",
+     "s": 4.535,
+     "e": 4.755
+    },
+    {
+     "w": "a",
+     "s": 4.755,
+     "e": 4.887
+    },
+    {
+     "w": "year",
+     "s": 4.887,
+     "e": 5.151
+    },
+    {
+     "w": "from",
+     "s": 5.151,
+     "e": 5.415
+    },
+    {
+     "w": "now",
+     "s": 5.415,
+     "e": 5.635
+    },
+    {
+     "w": "and",
+     "s": 5.635,
+     "e": 5.855
+    },
+    {
+     "w": "the",
+     "s": 5.855,
+     "e": 6.076
+    },
+    {
+     "w": "project",
+     "s": 6.076,
+     "e": 6.472
+    },
+    {
+     "w": "failed.",
+     "s": 6.472,
+     "e": 6.824
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 6.864,
+   "end": 9.793,
+   "text": "5 MIN. ALONE.",
+   "viz": {
+    "m": "notes",
+    "items": [
+     "Launched too late",
+     "No owner",
+     "Budget ran out",
+     "Users didn't switch",
+     "Vendor lock-in"
+    ],
+    "active": -1
+   },
+   "words": [
+    {
+     "w": "Everyone",
+     "s": 6.984,
+     "e": 7.487
+    },
+    {
+     "w": "writes",
+     "s": 7.487,
+     "e": 7.89
+    },
+    {
+     "w": "down",
+     "s": 7.89,
+     "e": 8.192
+    },
+    {
+     "w": "why,",
+     "s": 8.192,
+     "e": 8.444
+    },
+    {
+     "w": "alone,",
+     "s": 8.444,
+     "e": 8.797
+    },
+    {
+     "w": "in",
+     "s": 8.797,
+     "e": 8.998
+    },
+    {
+     "w": "five",
+     "s": 8.998,
+     "e": 9.3
+    },
+    {
+     "w": "minutes.",
+     "s": 9.3,
+     "e": 9.753
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 9.793,
+   "end": 12.334,
+   "text": "THE UNSAID RISKS",
+   "viz": {
+    "m": "notes",
+    "items": [
+     "Launched too late",
+     "No owner",
+     "Budget ran out",
+     "Users didn't switch",
+     "Vendor lock-in"
+    ],
+    "active": -2
+   },
+   "words": [
+    {
+     "w": "You'll",
+     "s": 9.913,
+     "e": 10.222
+    },
+    {
+     "w": "surface",
+     "s": 10.222,
+     "e": 10.618
+    },
+    {
+     "w": "risks",
+     "s": 10.618,
+     "e": 10.927
+    },
+    {
+     "w": "nobody",
+     "s": 10.927,
+     "e": 11.28
+    },
+    {
+     "w": "would",
+     "s": 11.28,
+     "e": 11.588
+    },
+    {
+     "w": "say",
+     "s": 11.588,
+     "e": 11.809
+    },
+    {
+     "w": "out",
+     "s": 11.809,
+     "e": 12.029
+    },
+    {
+     "w": "loud.",
+     "s": 12.029,
+     "e": 12.293
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 12.334,
+   "end": 14.151,
+   "text": "FIX THE TOP 3",
+   "viz": {
+    "m": "notes",
+    "items": [
+     "Launched too late",
+     "No owner",
+     "Budget ran out",
+     "Users didn't switch",
+     "Vendor lock-in"
+    ],
+    "pick": [
+     1,
+     2,
+     3
+    ]
+   },
+   "words": [
+    {
+     "w": "Fix",
+     "s": 12.454,
+     "e": 12.651
+    },
+    {
+     "w": "the",
+     "s": 12.651,
+     "e": 12.848
+    },
+    {
+     "w": "top",
+     "s": 12.848,
+     "e": 13.046
+    },
+    {
+     "w": "three",
+     "s": 13.046,
+     "e": 13.322
+    },
+    {
+     "w": "before",
+     "s": 13.322,
+     "e": 13.638
+    },
+    {
+     "w": "you",
+     "s": 13.638,
+     "e": 13.835
+    },
+    {
+     "w": "start.",
+     "s": 13.835,
+     "e": 14.111
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 14.151,
+   "end": 17.549,
+   "text": "AI WRITES 10 FAILURES",
+   "viz": {
+    "m": "list",
+    "items": [
+     "Failure story 1",
+     "Failure story 2",
+     "Failure story 3",
+     "…",
+     "Failure story 10"
+    ],
+    "active": -1
+   },
+   "words": [
+    {
+     "w": "Ask",
+     "s": 14.271,
+     "e": 14.534
+    },
+    {
+     "w": "AI",
+     "s": 14.534,
+     "e": 14.745
+    },
+    {
+     "w": "to",
+     "s": 14.745,
+     "e": 14.956
+    },
+    {
+     "w": "write",
+     "s": 14.956,
+     "e": 15.324
+    },
+    {
+     "w": "ten",
+     "s": 15.324,
+     "e": 15.587
+    },
+    {
+     "w": "failure",
+     "s": 15.587,
+     "e": 16.061
+    },
+    {
+     "w": "stories",
+     "s": 16.061,
+     "e": 16.535
+    },
+    {
+     "w": "too.",
+     "s": 16.535,
+     "e": 16.798
+    },
+    {
+     "w": "It's",
+     "s": 16.798,
+     "e": 17.061
+    },
+    {
+     "w": "blunt.",
+     "s": 17.061,
+     "e": 17.429
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 17.549,
+   "end": 20.713,
+   "text": "SAVE THIS",
+   "viz": {
+    "m": "end",
+    "cta": "Save this"
+   },
+   "words": [
+    {
+     "w": "Save",
+     "s": 17.669,
+     "e": 17.903
+    },
+    {
+     "w": "this",
+     "s": 17.903,
+     "e": 18.138
+    },
+    {
+     "w": "for",
+     "s": 18.138,
+     "e": 18.333
+    },
+    {
+     "w": "your",
+     "s": 18.333,
+     "e": 18.567
+    },
+    {
+     "w": "next",
+     "s": 18.567,
+     "e": 18.801
+    },
+    {
+     "w": "launch.",
+     "s": 18.801,
+     "e": 19.113
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "Gary Klein, \"Performing a Project Premortem\", Harvard Business Review, September 2007."
+ ]
+}

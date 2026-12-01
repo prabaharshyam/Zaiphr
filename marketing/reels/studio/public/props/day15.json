@@ -1,0 +1,492 @@
+{
+ "day": 15,
+ "date": "2026-12-21",
+ "title": "Steal this operating rhythm",
+ "pillar": "Founder OS",
+ "pillarKey": "FOUNDER",
+ "hook": "STOP STATUS MEETINGS",
+ "duration": 23.281,
+ "audio": "audio/day15.wav",
+ "scenes": [
+  {
+   "kind": "hook",
+   "start": 0.0,
+   "end": 3.339,
+   "text": "STOP STATUS MEETINGS",
+   "words": [
+    {
+     "w": "Stop",
+     "s": 0.12,
+     "e": 0.421
+    },
+    {
+     "w": "holding",
+     "s": 0.421,
+     "e": 0.872
+    },
+    {
+     "w": "status",
+     "s": 0.872,
+     "e": 1.274
+    },
+    {
+     "w": "meetings.",
+     "s": 1.274,
+     "e": 1.775
+    },
+    {
+     "w": "Run",
+     "s": 1.775,
+     "e": 2.026
+    },
+    {
+     "w": "this",
+     "s": 2.026,
+     "e": 2.327
+    },
+    {
+     "w": "rhythm",
+     "s": 2.327,
+     "e": 2.728
+    },
+    {
+     "w": "instead.",
+     "s": 2.728,
+     "e": 3.179
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 3.339,
+   "end": 6.176,
+   "text": "WEEKLY: 5 NUMBERS",
+   "viz": {
+    "m": "rhythm",
+    "rows": [
+     [
+      "Weekly",
+      "30 min · 5 numbers · 1 decision"
+     ],
+     [
+      "Monthly",
+      "Learn + stop"
+     ],
+     [
+      "Quarterly",
+      "3 priorities"
+     ]
+    ],
+    "active": 0
+   },
+   "words": [
+    {
+     "w": "Weekly:",
+     "s": 3.459,
+     "e": 3.849
+    },
+    {
+     "w": "thirty",
+     "s": 3.849,
+     "e": 4.238
+    },
+    {
+     "w": "minutes,",
+     "s": 4.238,
+     "e": 4.676
+    },
+    {
+     "w": "five",
+     "s": 4.676,
+     "e": 4.968
+    },
+    {
+     "w": "numbers,",
+     "s": 4.968,
+     "e": 5.406
+    },
+    {
+     "w": "one",
+     "s": 5.406,
+     "e": 5.649
+    },
+    {
+     "w": "decision.",
+     "s": 5.649,
+     "e": 6.136
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 6.176,
+   "end": 7.952,
+   "text": "ONLY WHAT'S OFF TRACK",
+   "viz": {
+    "m": "metrics",
+    "items": [
+     [
+      "Revenue",
+      "✓"
+     ],
+     [
+      "Pipeline",
+      "✓"
+     ],
+     [
+      "Cash",
+      "!"
+     ],
+     [
+      "Churn",
+      "✓"
+     ],
+     [
+      "Hiring",
+      "!"
+     ]
+    ],
+    "active": -1,
+    "flag": [
+     2,
+     4
+    ]
+   },
+   "words": [
+    {
+     "w": "Only",
+     "s": 6.296,
+     "e": 6.551
+    },
+    {
+     "w": "talk",
+     "s": 6.551,
+     "e": 6.806
+    },
+    {
+     "w": "about",
+     "s": 6.806,
+     "e": 7.104
+    },
+    {
+     "w": "what's",
+     "s": 7.104,
+     "e": 7.402
+    },
+    {
+     "w": "off",
+     "s": 7.402,
+     "e": 7.615
+    },
+    {
+     "w": "track.",
+     "s": 7.615,
+     "e": 7.912
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 7.952,
+   "end": 10.836,
+   "text": "MONTHLY: LEARN + STOP",
+   "viz": {
+    "m": "rhythm",
+    "rows": [
+     [
+      "Weekly",
+      "30 min · 5 numbers · 1 decision"
+     ],
+     [
+      "Monthly",
+      "Learn + stop"
+     ],
+     [
+      "Quarterly",
+      "3 priorities"
+     ]
+    ],
+    "active": 1
+   },
+   "words": [
+    {
+     "w": "Monthly:",
+     "s": 8.072,
+     "e": 8.433
+    },
+    {
+     "w": "one",
+     "s": 8.433,
+     "e": 8.633
+    },
+    {
+     "w": "hour",
+     "s": 8.633,
+     "e": 8.873
+    },
+    {
+     "w": "on",
+     "s": 8.873,
+     "e": 9.034
+    },
+    {
+     "w": "what",
+     "s": 9.034,
+     "e": 9.274
+    },
+    {
+     "w": "you",
+     "s": 9.274,
+     "e": 9.474
+    },
+    {
+     "w": "learned",
+     "s": 9.474,
+     "e": 9.835
+    },
+    {
+     "w": "and",
+     "s": 9.835,
+     "e": 10.035
+    },
+    {
+     "w": "what",
+     "s": 10.035,
+     "e": 10.276
+    },
+    {
+     "w": "you'll",
+     "s": 10.276,
+     "e": 10.556
+    },
+    {
+     "w": "stop.",
+     "s": 10.556,
+     "e": 10.796
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 10.836,
+   "end": 13.721,
+   "text": "QUARTERLY: 3 PRIORITIES",
+   "viz": {
+    "m": "rhythm",
+    "rows": [
+     [
+      "Weekly",
+      "30 min · 5 numbers · 1 decision"
+     ],
+     [
+      "Monthly",
+      "Learn + stop"
+     ],
+     [
+      "Quarterly",
+      "3 priorities"
+     ]
+    ],
+    "active": 2
+   },
+   "words": [
+    {
+     "w": "Quarterly:",
+     "s": 10.956,
+     "e": 11.568
+    },
+    {
+     "w": "three",
+     "s": 11.568,
+     "e": 11.957
+    },
+    {
+     "w": "priorities.",
+     "s": 11.957,
+     "e": 12.625
+    },
+    {
+     "w": "Not",
+     "s": 12.625,
+     "e": 12.903
+    },
+    {
+     "w": "seven.",
+     "s": 12.903,
+     "e": 13.292
+    },
+    {
+     "w": "Three.",
+     "s": 13.292,
+     "e": 13.681
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 13.721,
+   "end": 16.777,
+   "text": "AI PREPS THE NUMBERS",
+   "viz": {
+    "m": "flow",
+    "nodes": [
+     "Sheets",
+     "CRM",
+     "Bank",
+     "AI brief"
+    ],
+    "active": 3
+   },
+   "words": [
+    {
+     "w": "Let",
+     "s": 13.841,
+     "e": 14.071
+    },
+    {
+     "w": "AI",
+     "s": 14.071,
+     "e": 14.255
+    },
+    {
+     "w": "prepare",
+     "s": 14.255,
+     "e": 14.669
+    },
+    {
+     "w": "the",
+     "s": 14.669,
+     "e": 14.899
+    },
+    {
+     "w": "weekly",
+     "s": 14.899,
+     "e": 15.266
+    },
+    {
+     "w": "numbers",
+     "s": 15.266,
+     "e": 15.68
+    },
+    {
+     "w": "before",
+     "s": 15.68,
+     "e": 16.048
+    },
+    {
+     "w": "you",
+     "s": 16.048,
+     "e": 16.278
+    },
+    {
+     "w": "walk",
+     "s": 16.278,
+     "e": 16.553
+    },
+    {
+     "w": "in.",
+     "s": 16.553,
+     "e": 16.737
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 16.777,
+   "end": 19.322,
+   "text": "DECISIONS > UPDATES",
+   "viz": {
+    "m": "vs",
+    "left": [
+     "Updates",
+     "talk"
+    ],
+    "right": [
+     "Decisions",
+     "act"
+    ],
+    "win": "right"
+   },
+   "words": [
+    {
+     "w": "Meetings",
+     "s": 16.897,
+     "e": 17.433
+    },
+    {
+     "w": "become",
+     "s": 17.433,
+     "e": 17.862
+    },
+    {
+     "w": "decisions,",
+     "s": 17.862,
+     "e": 18.452
+    },
+    {
+     "w": "not",
+     "s": 18.452,
+     "e": 18.719
+    },
+    {
+     "w": "updates.",
+     "s": 18.719,
+     "e": 19.202
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 19.322,
+   "end": 23.281,
+   "text": "SAVE + SHARE",
+   "viz": {
+    "m": "end",
+    "cta": "Save + share"
+   },
+   "words": [
+    {
+     "w": "Save",
+     "s": 19.442,
+     "e": 19.695
+    },
+    {
+     "w": "the",
+     "s": 19.695,
+     "e": 19.906
+    },
+    {
+     "w": "rhythm.",
+     "s": 19.906,
+     "e": 20.244
+    },
+    {
+     "w": "Share",
+     "s": 20.244,
+     "e": 20.54
+    },
+    {
+     "w": "it",
+     "s": 20.54,
+     "e": 20.709
+    },
+    {
+     "w": "with",
+     "s": 20.709,
+     "e": 20.963
+    },
+    {
+     "w": "your",
+     "s": 20.963,
+     "e": 21.216
+    },
+    {
+     "w": "co-founder.",
+     "s": 21.216,
+     "e": 21.681
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

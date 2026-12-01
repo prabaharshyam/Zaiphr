@@ -1,0 +1,486 @@
+{
+ "day": 2,
+ "date": "2026-12-08",
+ "title": "Stop buying AI tools",
+ "pillar": "AI leverage",
+ "pillarKey": "AI",
+ "hook": "STOP BUYING AI TOOLS",
+ "duration": 25.606,
+ "audio": "audio/day02.wav",
+ "scenes": [
+  {
+   "kind": "hook",
+   "start": 0.0,
+   "end": 3.488,
+   "text": "STOP BUYING AI TOOLS",
+   "words": [
+    {
+     "w": "Stop",
+     "s": 0.12,
+     "e": 0.49
+    },
+    {
+     "w": "buying",
+     "s": 0.49,
+     "e": 0.984
+    },
+    {
+     "w": "AI",
+     "s": 0.984,
+     "e": 1.23
+    },
+    {
+     "w": "tools.",
+     "s": 1.23,
+     "e": 1.662
+    },
+    {
+     "w": "Map",
+     "s": 1.662,
+     "e": 1.971
+    },
+    {
+     "w": "one",
+     "s": 1.971,
+     "e": 2.279
+    },
+    {
+     "w": "workflow",
+     "s": 2.279,
+     "e": 2.896
+    },
+    {
+     "w": "first.",
+     "s": 2.896,
+     "e": 3.328
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 3.488,
+   "end": 7.298,
+   "text": "5 TOOLS. SAME BACKLOG.",
+   "viz": {
+    "m": "stack",
+    "items": [
+     "Tool #1",
+     "Tool #2",
+     "Tool #3",
+     "Tool #4",
+     "Tool #5"
+    ]
+   },
+   "words": [
+    {
+     "w": "Most",
+     "s": 3.608,
+     "e": 3.925
+    },
+    {
+     "w": "teams",
+     "s": 3.925,
+     "e": 4.296
+    },
+    {
+     "w": "have",
+     "s": 4.296,
+     "e": 4.613
+    },
+    {
+     "w": "five",
+     "s": 4.613,
+     "e": 4.93
+    },
+    {
+     "w": "AI",
+     "s": 4.93,
+     "e": 5.142
+    },
+    {
+     "w": "subscriptions",
+     "s": 5.142,
+     "e": 5.935
+    },
+    {
+     "w": "and",
+     "s": 5.935,
+     "e": 6.2
+    },
+    {
+     "w": "the",
+     "s": 6.2,
+     "e": 6.464
+    },
+    {
+     "w": "same",
+     "s": 6.464,
+     "e": 6.782
+    },
+    {
+     "w": "backlog.",
+     "s": 6.782,
+     "e": 7.258
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 7.298,
+   "end": 9.782,
+   "text": "THE PROBLEM: HANDOFFS",
+   "viz": {
+    "m": "flow",
+    "nodes": [
+     "Sales",
+     "Ops",
+     "Finance",
+     "Sales"
+    ],
+    "active": -1,
+    "tone": "bad"
+   },
+   "words": [
+    {
+     "w": "The",
+     "s": 7.418,
+     "e": 7.646
+    },
+    {
+     "w": "problem",
+     "s": 7.646,
+     "e": 8.056
+    },
+    {
+     "w": "isn't",
+     "s": 8.056,
+     "e": 8.329
+    },
+    {
+     "w": "the",
+     "s": 8.329,
+     "e": 8.557
+    },
+    {
+     "w": "tool.",
+     "s": 8.557,
+     "e": 8.831
+    },
+    {
+     "w": "It's",
+     "s": 8.831,
+     "e": 9.059
+    },
+    {
+     "w": "the",
+     "s": 9.059,
+     "e": 9.286
+    },
+    {
+     "w": "handoffs.",
+     "s": 9.286,
+     "e": 9.742
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 9.782,
+   "end": 12.541,
+   "text": "1 WORKFLOW. ON PAPER.",
+   "viz": {
+    "m": "check",
+    "items": [
+     "Lead arrives",
+     "Copied to sheet",
+     "Waits for approval",
+     "Chased on WhatsApp",
+     "Invoice sent"
+    ],
+    "done": 0
+   },
+   "words": [
+    {
+     "w": "Pick",
+     "s": 9.902,
+     "e": 10.202
+    },
+    {
+     "w": "one",
+     "s": 10.202,
+     "e": 10.452
+    },
+    {
+     "w": "workflow.",
+     "s": 10.452,
+     "e": 10.952
+    },
+    {
+     "w": "Write",
+     "s": 10.952,
+     "e": 11.301
+    },
+    {
+     "w": "every",
+     "s": 11.301,
+     "e": 11.651
+    },
+    {
+     "w": "step",
+     "s": 11.651,
+     "e": 11.951
+    },
+    {
+     "w": "on",
+     "s": 11.951,
+     "e": 12.151
+    },
+    {
+     "w": "paper.",
+     "s": 12.151,
+     "e": 12.501
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 12.541,
+   "end": 15.864,
+   "text": "COPY. WAIT. CHASE.",
+   "viz": {
+    "m": "check",
+    "items": [
+     "Lead arrives",
+     "Copied to sheet",
+     "Waits for approval",
+     "Chased on WhatsApp",
+     "Invoice sent"
+    ],
+    "flag": [
+     1,
+     2,
+     3
+    ]
+   },
+   "words": [
+    {
+     "w": "Circle",
+     "s": 12.661,
+     "e": 13.056
+    },
+    {
+     "w": "every",
+     "s": 13.056,
+     "e": 13.402
+    },
+    {
+     "w": "step",
+     "s": 13.402,
+     "e": 13.699
+    },
+    {
+     "w": "where",
+     "s": 13.699,
+     "e": 14.045
+    },
+    {
+     "w": "someone",
+     "s": 14.045,
+     "e": 14.489
+    },
+    {
+     "w": "copies,",
+     "s": 14.489,
+     "e": 14.885
+    },
+    {
+     "w": "waits",
+     "s": 14.885,
+     "e": 15.231
+    },
+    {
+     "w": "or",
+     "s": 15.231,
+     "e": 15.429
+    },
+    {
+     "w": "chases.",
+     "s": 15.429,
+     "e": 15.824
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 15.864,
+   "end": 18.398,
+   "text": "AI GOES HERE",
+   "viz": {
+    "m": "check",
+    "items": [
+     "Lead arrives",
+     "AI enters it",
+     "AI routes it",
+     "AI follows up",
+     "Invoice sent"
+    ],
+    "done": 5
+   },
+   "words": [
+    {
+     "w": "That's",
+     "s": 15.984,
+     "e": 16.33
+    },
+    {
+     "w": "where",
+     "s": 16.33,
+     "e": 16.676
+    },
+    {
+     "w": "AI",
+     "s": 16.676,
+     "e": 16.874
+    },
+    {
+     "w": "goes.",
+     "s": 16.874,
+     "e": 17.171
+    },
+    {
+     "w": "Not",
+     "s": 17.171,
+     "e": 17.418
+    },
+    {
+     "w": "everywhere.",
+     "s": 17.418,
+     "e": 18.012
+    },
+    {
+     "w": "There.",
+     "s": 18.012,
+     "e": 18.358
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 18.398,
+   "end": 21.632,
+   "text": "1 DONE > 10 HALF-USED",
+   "viz": {
+    "m": "vs",
+    "left": [
+     "1",
+     "done properly"
+    ],
+    "right": [
+     "10",
+     "half used"
+    ],
+    "win": "left"
+   },
+   "words": [
+    {
+     "w": "One",
+     "s": 18.518,
+     "e": 18.759
+    },
+    {
+     "w": "workflow",
+     "s": 18.759,
+     "e": 19.242
+    },
+    {
+     "w": "done",
+     "s": 19.242,
+     "e": 19.532
+    },
+    {
+     "w": "properly",
+     "s": 19.532,
+     "e": 20.015
+    },
+    {
+     "w": "beats",
+     "s": 20.015,
+     "e": 20.353
+    },
+    {
+     "w": "ten",
+     "s": 20.353,
+     "e": 20.595
+    },
+    {
+     "w": "tools",
+     "s": 20.595,
+     "e": 20.933
+    },
+    {
+     "w": "half",
+     "s": 20.933,
+     "e": 21.222
+    },
+    {
+     "w": "used.",
+     "s": 21.222,
+     "e": 21.512
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 21.632,
+   "end": 25.606,
+   "text": "FOLLOW @ZAIPHR.AI",
+   "viz": {
+    "m": "end",
+    "cta": "Follow @zaiphr.ai"
+   },
+   "words": [
+    {
+     "w": "Follow",
+     "s": 21.752,
+     "e": 22.113
+    },
+    {
+     "w": "for",
+     "s": 22.113,
+     "e": 22.338
+    },
+    {
+     "w": "the",
+     "s": 22.338,
+     "e": 22.563
+    },
+    {
+     "w": "method",
+     "s": 22.563,
+     "e": 22.924
+    },
+    {
+     "w": "we",
+     "s": 22.924,
+     "e": 23.104
+    },
+    {
+     "w": "use",
+     "s": 23.104,
+     "e": 23.33
+    },
+    {
+     "w": "with",
+     "s": 23.33,
+     "e": 23.6
+    },
+    {
+     "w": "clients.",
+     "s": 23.6,
+     "e": 24.006
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

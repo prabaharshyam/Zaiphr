@@ -1,0 +1,526 @@
+{
+ "day": 4,
+ "date": "2026-12-10",
+ "title": "5 jobs to hand AI this week",
+ "pillar": "AI leverage",
+ "pillarKey": "AI",
+ "hook": "STEAL THIS LIST",
+ "duration": 26.808,
+ "audio": "audio/day04.wav",
+ "scenes": [
+  {
+   "kind": "hook",
+   "start": 0.0,
+   "end": 4.107,
+   "text": "STEAL THIS LIST",
+   "words": [
+    {
+     "w": "Steal",
+     "s": 0.12,
+     "e": 0.459
+    },
+    {
+     "w": "this",
+     "s": 0.459,
+     "e": 0.75
+    },
+    {
+     "w": "list.",
+     "s": 0.75,
+     "e": 1.04
+    },
+    {
+     "w": "Five",
+     "s": 1.04,
+     "e": 1.331
+    },
+    {
+     "w": "jobs",
+     "s": 1.331,
+     "e": 1.622
+    },
+    {
+     "w": "your",
+     "s": 1.622,
+     "e": 1.912
+    },
+    {
+     "w": "team",
+     "s": 1.912,
+     "e": 2.203
+    },
+    {
+     "w": "should",
+     "s": 2.203,
+     "e": 2.59
+    },
+    {
+     "w": "never",
+     "s": 2.59,
+     "e": 2.929
+    },
+    {
+     "w": "do",
+     "s": 2.929,
+     "e": 3.123
+    },
+    {
+     "w": "by",
+     "s": 3.123,
+     "e": 3.317
+    },
+    {
+     "w": "hand",
+     "s": 3.317,
+     "e": 3.608
+    },
+    {
+     "w": "again.",
+     "s": 3.608,
+     "e": 3.947
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 4.107,
+   "end": 7.643,
+   "text": "1. NOTES → ACTIONS",
+   "viz": {
+    "m": "list",
+    "items": [
+     "Notes → actions",
+     "Proposal drafts",
+     "Invoices → books",
+     "FAQ replies",
+     "The critic"
+    ],
+    "active": 0
+   },
+   "words": [
+    {
+     "w": "One.",
+     "s": 4.227,
+     "e": 4.475
+    },
+    {
+     "w": "Meeting",
+     "s": 4.475,
+     "e": 4.922
+    },
+    {
+     "w": "notes",
+     "s": 4.922,
+     "e": 5.269
+    },
+    {
+     "w": "into",
+     "s": 5.269,
+     "e": 5.567
+    },
+    {
+     "w": "action",
+     "s": 5.567,
+     "e": 5.964
+    },
+    {
+     "w": "items,",
+     "s": 5.964,
+     "e": 6.312
+    },
+    {
+     "w": "with",
+     "s": 6.312,
+     "e": 6.61
+    },
+    {
+     "w": "owners",
+     "s": 6.61,
+     "e": 7.007
+    },
+    {
+     "w": "and",
+     "s": 7.007,
+     "e": 7.255
+    },
+    {
+     "w": "dates.",
+     "s": 7.255,
+     "e": 7.603
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 7.643,
+   "end": 10.84,
+   "text": "2. PROPOSAL DRAFTS",
+   "viz": {
+    "m": "list",
+    "items": [
+     "Notes → actions",
+     "Proposal drafts",
+     "Invoices → books",
+     "FAQ replies",
+     "The critic"
+    ],
+    "active": 1
+   },
+   "words": [
+    {
+     "w": "Two.",
+     "s": 7.763,
+     "e": 7.986
+    },
+    {
+     "w": "First",
+     "s": 7.986,
+     "e": 8.299
+    },
+    {
+     "w": "drafts",
+     "s": 8.299,
+     "e": 8.656
+    },
+    {
+     "w": "of",
+     "s": 8.656,
+     "e": 8.835
+    },
+    {
+     "w": "proposals",
+     "s": 8.835,
+     "e": 9.326
+    },
+    {
+     "w": "from",
+     "s": 9.326,
+     "e": 9.594
+    },
+    {
+     "w": "your",
+     "s": 9.594,
+     "e": 9.862
+    },
+    {
+     "w": "past",
+     "s": 9.862,
+     "e": 10.13
+    },
+    {
+     "w": "winning",
+     "s": 10.13,
+     "e": 10.532
+    },
+    {
+     "w": "ones.",
+     "s": 10.532,
+     "e": 10.8
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 10.84,
+   "end": 13.775,
+   "text": "3. INVOICES → BOOKS",
+   "viz": {
+    "m": "list",
+    "items": [
+     "Notes → actions",
+     "Proposal drafts",
+     "Invoices → books",
+     "FAQ replies",
+     "The critic"
+    ],
+    "active": 2
+   },
+   "words": [
+    {
+     "w": "Three.",
+     "s": 10.96,
+     "e": 11.258
+    },
+    {
+     "w": "Invoice",
+     "s": 11.258,
+     "e": 11.643
+    },
+    {
+     "w": "and",
+     "s": 11.643,
+     "e": 11.856
+    },
+    {
+     "w": "receipt",
+     "s": 11.856,
+     "e": 12.24
+    },
+    {
+     "w": "data",
+     "s": 12.24,
+     "e": 12.497
+    },
+    {
+     "w": "straight",
+     "s": 12.497,
+     "e": 12.924
+    },
+    {
+     "w": "into",
+     "s": 12.924,
+     "e": 13.18
+    },
+    {
+     "w": "your",
+     "s": 13.18,
+     "e": 13.436
+    },
+    {
+     "w": "books.",
+     "s": 13.436,
+     "e": 13.735
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 13.775,
+   "end": 17.467,
+   "text": "4. FAQ REPLIES",
+   "viz": {
+    "m": "list",
+    "items": [
+     "Notes → actions",
+     "Proposal drafts",
+     "Invoices → books",
+     "FAQ replies",
+     "The critic"
+    ],
+    "active": 3
+   },
+   "words": [
+    {
+     "w": "Four.",
+     "s": 13.895,
+     "e": 14.211
+    },
+    {
+     "w": "Replies",
+     "s": 14.211,
+     "e": 14.685
+    },
+    {
+     "w": "to",
+     "s": 14.685,
+     "e": 14.896
+    },
+    {
+     "w": "the",
+     "s": 14.896,
+     "e": 15.16
+    },
+    {
+     "w": "twenty",
+     "s": 15.16,
+     "e": 15.582
+    },
+    {
+     "w": "questions",
+     "s": 15.582,
+     "e": 16.161
+    },
+    {
+     "w": "customers",
+     "s": 16.161,
+     "e": 16.741
+    },
+    {
+     "w": "always",
+     "s": 16.741,
+     "e": 17.163
+    },
+    {
+     "w": "ask.",
+     "s": 17.163,
+     "e": 17.427
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 17.467,
+   "end": 19.607,
+   "text": "5. THE CRITIC",
+   "viz": {
+    "m": "list",
+    "items": [
+     "Notes → actions",
+     "Proposal drafts",
+     "Invoices → books",
+     "FAQ replies",
+     "The critic"
+    ],
+    "active": 4
+   },
+   "words": [
+    {
+     "w": "Five.",
+     "s": 17.587,
+     "e": 17.857
+    },
+    {
+     "w": "A",
+     "s": 17.857,
+     "e": 17.992
+    },
+    {
+     "w": "critic",
+     "s": 17.992,
+     "e": 18.352
+    },
+    {
+     "w": "for",
+     "s": 18.352,
+     "e": 18.577
+    },
+    {
+     "w": "your",
+     "s": 18.577,
+     "e": 18.847
+    },
+    {
+     "w": "big",
+     "s": 18.847,
+     "e": 19.072
+    },
+    {
+     "w": "decisions.",
+     "s": 19.072,
+     "e": 19.567
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 19.607,
+   "end": 22.408,
+   "text": "ARGUE AGAINST ME",
+   "viz": {
+    "m": "doc",
+    "title": "Q1 plan",
+    "lines": [
+     "Expand to 3 cities",
+     "Hire 12 people",
+     "Launch in March"
+    ],
+    "redline": true
+   },
+   "words": [
+    {
+     "w": "Ask",
+     "s": 19.727,
+     "e": 19.933
+    },
+    {
+     "w": "it",
+     "s": 19.933,
+     "e": 20.098
+    },
+    {
+     "w": "to",
+     "s": 20.098,
+     "e": 20.264
+    },
+    {
+     "w": "argue",
+     "s": 20.264,
+     "e": 20.553
+    },
+    {
+     "w": "against",
+     "s": 20.553,
+     "e": 20.925
+    },
+    {
+     "w": "your",
+     "s": 20.925,
+     "e": 21.173
+    },
+    {
+     "w": "plan",
+     "s": 21.173,
+     "e": 21.421
+    },
+    {
+     "w": "before",
+     "s": 21.421,
+     "e": 21.751
+    },
+    {
+     "w": "you",
+     "s": 21.751,
+     "e": 21.958
+    },
+    {
+     "w": "commit.",
+     "s": 21.958,
+     "e": 22.288
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 22.408,
+   "end": 26.808,
+   "text": "SAVE THIS",
+   "viz": {
+    "m": "end",
+    "cta": "Save this"
+   },
+   "words": [
+    {
+     "w": "Cheapest",
+     "s": 22.528,
+     "e": 22.998
+    },
+    {
+     "w": "second",
+     "s": 22.998,
+     "e": 23.374
+    },
+    {
+     "w": "opinion",
+     "s": 23.374,
+     "e": 23.797
+    },
+    {
+     "w": "you'll",
+     "s": 23.797,
+     "e": 24.127
+    },
+    {
+     "w": "ever",
+     "s": 24.127,
+     "e": 24.409
+    },
+    {
+     "w": "get.",
+     "s": 24.409,
+     "e": 24.644
+    },
+    {
+     "w": "Save",
+     "s": 24.644,
+     "e": 24.926
+    },
+    {
+     "w": "this.",
+     "s": 24.926,
+     "e": 25.208
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

@@ -1,0 +1,2379 @@
+{
+  "start": "2026-12-07",
+  "pillars": {
+    "AI": "AI leverage: how businesses actually make money and time with AI",
+    "GROWTH": "Growth systems: compounding growth for startups and scaling companies",
+    "FOUNDER": "Founder operating system: decisions, cash, rhythm",
+    "LABS": "From the labs: real systems we built and run, shown honestly"
+  },
+  "formats": {
+    "framework": "Kinetic type + animated diagram that builds step by step (save-able)",
+    "breakdown": "System flow animation: data moving between tools, step by step",
+    "list": "Numbered countdown with kinetic type, one item per beat",
+    "opinion": "Bold kinetic typography, hard cuts, one claim per card",
+    "stat": "Animated number or chart, sourced on screen"
+  },
+  "reels": [
+    {
+      "day": 1,
+      "pillar": "AI",
+      "type": "Teach",
+      "format": "framework",
+      "title": "The AI opportunity filter",
+      "cta": "save",
+      "sources": [],
+      "date": "2026-12-07",
+      "weekday": "Mon",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 2,
+          "name": "Negative Command",
+          "spoken": "Stop asking what AI can do. Ask these three questions instead.",
+          "onscreen": "3 QUESTIONS FIRST",
+          "score": 93,
+          "verdict": "STRONG",
+          "weakest": "LENGTH"
+        },
+        {
+          "formula": 11,
+          "name": "Numbered With A Favourite",
+          "spoken": "Three questions that kill bad AI projects. Number three saves the most money.",
+          "onscreen": "3 QUESTIONS. #3 SAVES ₹",
+          "score": 60,
+          "verdict": "OK",
+          "weakest": "ADDRESS"
+        },
+        {
+          "formula": 3,
+          "name": "Nobody Tells You",
+          "spoken": "Nobody tells you most AI projects fail before anyone writes code.",
+          "onscreen": "MOST AI FAILS BEFORE CODE",
+          "score": 54,
+          "verdict": "OK",
+          "weakest": "SPECIFICITY"
+        }
+      ],
+      "hook": {
+        "formula": 2,
+        "name": "Negative Command",
+        "spoken": "Stop asking what AI can do. Ask these three questions instead.",
+        "onscreen": "3 QUESTIONS FIRST",
+        "score": 93,
+        "verdict": "STRONG",
+        "weakest": "LENGTH"
+      },
+      "beats": [
+        {
+          "vo": "Most teams pick a tool, then go looking for a problem.",
+          "onscreen": "TOOL FIRST = WASTE",
+          "visual": "Tool logos pile up, then shatter",
+          "start": 4.0
+        },
+        {
+          "vo": "Run every idea through three questions first.",
+          "onscreen": "THE FILTER",
+          "visual": "A funnel draws itself",
+          "start": 8.0
+        },
+        {
+          "vo": "One: does this task happen fifty times a week or more?",
+          "onscreen": "1. VOLUME",
+          "visual": "Counter ticks to 50+",
+          "start": 10.6
+        },
+        {
+          "vo": "Rare tasks never pay back the build.",
+          "onscreen": "",
+          "visual": "Small task fades out of funnel",
+          "start": 14.6
+        },
+        {
+          "vo": "Two: is the data it needs already in one place?",
+          "onscreen": "2. DATA READY",
+          "visual": "Scattered files snap into one folder",
+          "start": 17.1
+        },
+        {
+          "vo": "Three: what does a mistake cost?",
+          "onscreen": "3. COST OF ERROR",
+          "visual": "Scale tips: low vs high",
+          "start": 20.7
+        },
+        {
+          "vo": "Low cost of error? Automate it fully.",
+          "onscreen": "LOW RISK = AUTOMATE",
+          "visual": "Green path lights up",
+          "start": 22.9
+        },
+        {
+          "vo": "High? Keep a human approving every step.",
+          "onscreen": "HIGH RISK = HUMAN CHECKS",
+          "visual": "Human icon slots into flow",
+          "start": 25.4
+        },
+        {
+          "vo": "Save this. Use it before your next AI meeting.",
+          "onscreen": "SAVE THE FILTER",
+          "visual": "Full funnel, Zaiphr mark",
+          "start": 28.0
+        }
+      ],
+      "seconds": 31.3,
+      "words": 86,
+      "notes": [
+        "Beat 1 takes 4.0s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "Beats 2-4 have nothing concrete in them. Put a number, a name or a price in one of them.",
+        "Loops: the last beat repeats \"ai\" from the hook. Second watches are free reach.",
+        "Length is on target (31.3s against 30.0s)."
+      ]
+    },
+    {
+      "day": 2,
+      "pillar": "AI",
+      "type": "Opinion",
+      "format": "opinion",
+      "title": "Stop buying AI tools",
+      "cta": "follow",
+      "sources": [],
+      "date": "2026-12-08",
+      "weekday": "Tue",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 2,
+          "name": "Negative Command",
+          "spoken": "Stop buying AI tools. Map one workflow first.",
+          "onscreen": "STOP BUYING AI TOOLS",
+          "score": 86,
+          "verdict": "STRONG",
+          "weakest": "SPECIFICITY"
+        },
+        {
+          "formula": 12,
+          "name": "The Objection",
+          "spoken": "\"We should be using more AI.\" Fine. Here's the version that actually works.",
+          "onscreen": "\"USE MORE AI\"",
+          "score": 82,
+          "verdict": "STRONG",
+          "weakest": "ADDRESS"
+        },
+        {
+          "formula": 22,
+          "name": "Contrarian Flip",
+          "spoken": "More AI tools won't make you faster. Fewer handoffs will.",
+          "onscreen": "MORE TOOLS ≠ FASTER",
+          "score": 81,
+          "verdict": "STRONG",
+          "weakest": "STAKES"
+        }
+      ],
+      "hook": {
+        "formula": 2,
+        "name": "Negative Command",
+        "spoken": "Stop buying AI tools. Map one workflow first.",
+        "onscreen": "STOP BUYING AI TOOLS",
+        "score": 86,
+        "verdict": "STRONG",
+        "weakest": "SPECIFICITY"
+      },
+      "beats": [
+        {
+          "vo": "Most teams have five AI subscriptions and the same backlog.",
+          "onscreen": "5 TOOLS. SAME BACKLOG.",
+          "visual": "Subscription cards stack, backlog bar unchanged",
+          "start": 2.9
+        },
+        {
+          "vo": "The problem isn't the tool. It's the handoffs.",
+          "onscreen": "THE PROBLEM: HANDOFFS",
+          "visual": "Arrows bounce between people",
+          "start": 6.5
+        },
+        {
+          "vo": "Pick one workflow. Write every step on paper.",
+          "onscreen": "1 WORKFLOW. ON PAPER.",
+          "visual": "Hand-drawn steps appear",
+          "start": 9.4
+        },
+        {
+          "vo": "Circle every step where someone copies, waits or chases.",
+          "onscreen": "COPY. WAIT. CHASE.",
+          "visual": "Red circles land on steps",
+          "start": 12.4
+        },
+        {
+          "vo": "That's where AI goes. Not everywhere. There.",
+          "onscreen": "AI GOES HERE",
+          "visual": "AI chip drops into circled step",
+          "start": 15.6
+        },
+        {
+          "vo": "One workflow done properly beats ten tools half used.",
+          "onscreen": "1 DONE > 10 HALF-USED",
+          "visual": "Ten icons collapse into one",
+          "start": 18.2
+        },
+        {
+          "vo": "Follow for the method we use with clients.",
+          "onscreen": "FOLLOW @ZAIPHR.AI",
+          "visual": "End card",
+          "start": 21.4
+        }
+      ],
+      "seconds": 24.4,
+      "words": 67,
+      "notes": [
+        "No loop. The last beat shares no word with the hook, so the video ends flat. Echoing one word from beat 1 is the cheapest replay you get.",
+        "5.6s under target. Either add 15 words or shoot it short. Short is usually right."
+      ]
+    },
+    {
+      "day": 3,
+      "pillar": "AI",
+      "type": "Teach",
+      "format": "stat",
+      "title": "Speed to lead",
+      "cta": "share",
+      "sources": [
+        "Oldroyd, McElheran & Elkington, \"The Short Life of Online Sales Leads\", Harvard Business Review, March 2011: firms that tried to contact leads within an hour were nearly 7x as likely to qualify them as those that waited longer."
+      ],
+      "date": "2026-12-09",
+      "weekday": "Wed",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 1,
+          "name": "Cost Confession",
+          "spoken": "Reply in 1 hour, not 24. One study found it makes you 7x likelier to qualify the lead.",
+          "onscreen": "1 HOUR, NOT 24",
+          "score": 56,
+          "verdict": "OK",
+          "weakest": "LENGTH"
+        },
+        {
+          "formula": 23,
+          "name": "The Statistic",
+          "spoken": "Reply within an hour and you're about seven times likelier to qualify the lead.",
+          "onscreen": "7x MORE LIKELY",
+          "score": 44,
+          "verdict": "WEAK",
+          "weakest": "STAKES"
+        },
+        {
+          "formula": 10,
+          "name": "If This, Then Watch",
+          "spoken": "If your leads wait more than an hour for a reply, watch this.",
+          "onscreen": "LEADS WAITING 1HR+?",
+          "score": 35,
+          "verdict": "WEAK",
+          "weakest": "SPECIFICITY"
+        }
+      ],
+      "hook": {
+        "formula": 1,
+        "name": "Cost Confession",
+        "spoken": "Reply in 1 hour, not 24. One study found it makes you 7x likelier to qualify the lead.",
+        "onscreen": "1 HOUR, NOT 24",
+        "score": 56,
+        "verdict": "OK",
+        "weakest": "LENGTH"
+      },
+      "beats": [
+        {
+          "vo": "It's from a study published in Harvard Business Review.",
+          "onscreen": "HARVARD BUSINESS REVIEW",
+          "visual": "Paper headline slides in, source tag",
+          "start": 2.2
+        },
+        {
+          "vo": "Companies that replied within an hour were nearly seven times likelier to qualify the lead.",
+          "onscreen": "WITHIN 1 HOUR = ~7x",
+          "visual": "Bar grows to 7x",
+          "start": 6.5
+        },
+        {
+          "vo": "Most businesses reply the next day.",
+          "onscreen": "MOST REPLY NEXT DAY",
+          "visual": "Clock spins to tomorrow",
+          "start": 9.8
+        },
+        {
+          "vo": "Here's the fix. Form comes in.",
+          "onscreen": "FORM IN",
+          "visual": "Lead card drops in",
+          "start": 15.3
+        },
+        {
+          "vo": "AI reads it, asks two qualifying questions on WhatsApp,",
+          "onscreen": "AI QUALIFIES ON WHATSAPP",
+          "visual": "Chat bubbles pop",
+          "start": 17.4
+        },
+        {
+          "vo": "scores it, and books a call on your calendar.",
+          "onscreen": "SCORED. BOOKED.",
+          "visual": "Calendar slot fills",
+          "start": 19.6
+        },
+        {
+          "vo": "Under a minute. Day or night.",
+          "onscreen": "UNDER 1 MINUTE",
+          "visual": "Timer stops at 0:58",
+          "start": 22.9
+        },
+        {
+          "vo": "Send this to whoever handles your leads.",
+          "onscreen": "SEND TO YOUR SALES LEAD",
+          "visual": "Share icon pulses",
+          "start": 26.2
+        }
+      ],
+      "seconds": 30.9,
+      "words": 85,
+      "notes": [
+        "Beat(s) 2, 4 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.",
+        "No loop. The last beat shares no word with the hook, so the video ends flat. Echoing one word from beat 1 is the cheapest replay you get.",
+        "Length is on target (30.9s against 30.0s)."
+      ]
+    },
+    {
+      "day": 4,
+      "pillar": "AI",
+      "type": "Teach",
+      "format": "list",
+      "title": "5 jobs to hand AI this week",
+      "cta": "save",
+      "sources": [],
+      "date": "2026-12-10",
+      "weekday": "Thu",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 9,
+          "name": "The Steal",
+          "spoken": "Steal this list. Five jobs your team should never do by hand again.",
+          "onscreen": "STEAL THIS LIST",
+          "score": 88,
+          "verdict": "STRONG",
+          "weakest": "LENGTH"
+        },
+        {
+          "formula": 20,
+          "name": "Permission",
+          "spoken": "You don't need an AI team to start. You need these five habits.",
+          "onscreen": "NO AI TEAM NEEDED",
+          "score": 78,
+          "verdict": "STRONG",
+          "weakest": "STAKES"
+        },
+        {
+          "formula": 11,
+          "name": "Numbered With A Favourite",
+          "spoken": "Five jobs to hand to AI this week. Number five is the one nobody uses.",
+          "onscreen": "5 JOBS FOR AI. #5?",
+          "score": 57,
+          "verdict": "OK",
+          "weakest": "ADDRESS"
+        }
+      ],
+      "hook": {
+        "formula": 9,
+        "name": "The Steal",
+        "spoken": "Steal this list. Five jobs your team should never do by hand again.",
+        "onscreen": "STEAL THIS LIST",
+        "score": 88,
+        "verdict": "STRONG",
+        "weakest": "LENGTH"
+      },
+      "beats": [
+        {
+          "vo": "One. Meeting notes into action items, with owners and dates.",
+          "onscreen": "1. NOTES → ACTIONS",
+          "visual": "Transcript collapses into checklist",
+          "start": 4.7
+        },
+        {
+          "vo": "Two. First drafts of proposals from your past winning ones.",
+          "onscreen": "2. PROPOSAL DRAFTS",
+          "visual": "Old proposals merge into new doc",
+          "start": 8.4
+        },
+        {
+          "vo": "Three. Invoice and receipt data straight into your books.",
+          "onscreen": "3. INVOICES → BOOKS",
+          "visual": "Receipt flies into ledger",
+          "start": 12.0
+        },
+        {
+          "vo": "Four. Replies to the twenty questions customers always ask.",
+          "onscreen": "4. FAQ REPLIES",
+          "visual": "Chat answers itself",
+          "start": 15.3
+        },
+        {
+          "vo": "Five. A critic for your big decisions.",
+          "onscreen": "5. THE CRITIC",
+          "visual": "Spotlight on #5",
+          "start": 18.6
+        },
+        {
+          "vo": "Ask it to argue against your plan before you commit.",
+          "onscreen": "ARGUE AGAINST ME",
+          "visual": "Plan card gets red-penned",
+          "start": 21.1
+        },
+        {
+          "vo": "Cheapest second opinion you'll ever get. Save this.",
+          "onscreen": "SAVE THIS",
+          "visual": "End card",
+          "start": 24.7
+        }
+      ],
+      "seconds": 27.6,
+      "words": 76,
+      "notes": [
+        "Beat 1 takes 4.7s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "Beat(s) 1 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.",
+        "No loop. The last beat shares no word with the hook, so the video ends flat. Echoing one word from beat 1 is the cheapest replay you get.",
+        "Length is on target (27.6s against 30.0s)."
+      ]
+    },
+    {
+      "day": 5,
+      "pillar": "AI",
+      "type": "Opinion",
+      "format": "framework",
+      "title": "An AI scoreboard, not a strategy",
+      "cta": "save",
+      "sources": [],
+      "date": "2026-12-11",
+      "weekday": "Fri",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 20,
+          "name": "Permission",
+          "spoken": "You don't need an AI strategy deck. You need an AI scoreboard.",
+          "onscreen": "NOT A DECK. A SCOREBOARD.",
+          "score": 76,
+          "verdict": "STRONG",
+          "weakest": "STAKES"
+        },
+        {
+          "formula": 3,
+          "name": "Nobody Tells You",
+          "spoken": "Nobody tells you how to know if your AI is actually working.",
+          "onscreen": "IS YOUR AI WORKING?",
+          "score": 56,
+          "verdict": "OK",
+          "weakest": "SPECIFICITY"
+        },
+        {
+          "formula": 22,
+          "name": "Contrarian Flip",
+          "spoken": "AI strategy isn't a document. It's three numbers.",
+          "onscreen": "AI STRATEGY = 3 NUMBERS",
+          "score": 44,
+          "verdict": "WEAK",
+          "weakest": "STAKES"
+        }
+      ],
+      "hook": {
+        "formula": 20,
+        "name": "Permission",
+        "spoken": "You don't need an AI strategy deck. You need an AI scoreboard.",
+        "onscreen": "NOT A DECK. A SCOREBOARD.",
+        "score": 76,
+        "verdict": "STRONG",
+        "weakest": "STAKES"
+      },
+      "beats": [
+        {
+          "vo": "If you can't measure it, it's a hobby.",
+          "onscreen": "UNMEASURED = HOBBY",
+          "visual": "Strike-through on 'strategy'",
+          "start": 4.4
+        },
+        {
+          "vo": "Track three numbers for every AI system.",
+          "onscreen": "3 NUMBERS",
+          "visual": "Scoreboard frame appears",
+          "start": 7.3
+        },
+        {
+          "vo": "Hours returned. Time your team got back each week.",
+          "onscreen": "HOURS RETURNED",
+          "visual": "Hours counter rises",
+          "start": 9.8
+        },
+        {
+          "vo": "Cycle time. How long a task takes, start to finish.",
+          "onscreen": "CYCLE TIME",
+          "visual": "Timeline shortens",
+          "start": 13.1
+        },
+        {
+          "vo": "Error rate. How often a person has to fix it.",
+          "onscreen": "ERROR RATE",
+          "visual": "Error bar drops",
+          "start": 16.7
+        },
+        {
+          "vo": "Measure them before you build, then every month.",
+          "onscreen": "BEFORE. THEN MONTHLY.",
+          "visual": "Before/after columns",
+          "start": 20.4
+        },
+        {
+          "vo": "Numbers up? Scale it. Flat? Kill it.",
+          "onscreen": "SCALE OR KILL",
+          "visual": "Two buttons, one lights",
+          "start": 23.3
+        },
+        {
+          "vo": "Save the scoreboard.",
+          "onscreen": "SAVE IT",
+          "visual": "End card",
+          "start": 25.8
+        }
+      ],
+      "seconds": 26.9,
+      "words": 74,
+      "notes": [
+        "Beat 1 takes 4.4s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "Beat(s) 1 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.",
+        "Loops: the last beat repeats \"scoreboard\" from the hook. Second watches are free reach.",
+        "3.1s under target. Either add 8 words or shoot it short. Short is usually right."
+      ]
+    },
+    {
+      "day": 8,
+      "pillar": "GROWTH",
+      "type": "Teach",
+      "format": "framework",
+      "title": "Growth is four loops",
+      "cta": "save",
+      "sources": [],
+      "date": "2026-12-14",
+      "weekday": "Mon",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 22,
+          "name": "Contrarian Flip",
+          "spoken": "Your growth problem isn't 1 missing channel. It's 4 loops, and 1 is leaking.",
+          "onscreen": "4 LOOPS. 1 LEAKS.",
+          "score": 75,
+          "verdict": "STRONG",
+          "weakest": "LENGTH"
+        },
+        {
+          "formula": 3,
+          "name": "Nobody Tells You",
+          "spoken": "Nobody tells you your growth problem is probably a leak, not a lack of leads.",
+          "onscreen": "IT'S A LEAK",
+          "score": 50,
+          "verdict": "OK",
+          "weakest": "SPECIFICITY"
+        },
+        {
+          "formula": 14,
+          "name": "The Callout",
+          "spoken": "Founders spending more on ads every month, this is the one you've been ignoring.",
+          "onscreen": "SPENDING MORE ON ADS?",
+          "score": 34,
+          "verdict": "WEAK",
+          "weakest": "SPECIFICITY"
+        }
+      ],
+      "hook": {
+        "formula": 22,
+        "name": "Contrarian Flip",
+        "spoken": "Your growth problem isn't 1 missing channel. It's 4 loops, and 1 is leaking.",
+        "onscreen": "4 LOOPS. 1 LEAKS.",
+        "score": 75,
+        "verdict": "STRONG",
+        "weakest": "LENGTH"
+      },
+      "beats": [
+        {
+          "vo": "Every business grows through four loops.",
+          "onscreen": "4 LOOPS",
+          "visual": "Four circles draw in",
+          "start": 5.1
+        },
+        {
+          "vo": "Acquire. People find you.",
+          "onscreen": "ACQUIRE",
+          "visual": "Circle 1 lights",
+          "start": 7.3
+        },
+        {
+          "vo": "Activate. They get value fast.",
+          "onscreen": "ACTIVATE",
+          "visual": "Circle 2 lights",
+          "start": 8.7
+        },
+        {
+          "vo": "Retain. They come back.",
+          "onscreen": "RETAIN",
+          "visual": "Circle 3 lights",
+          "start": 10.6
+        },
+        {
+          "vo": "Refer. They bring others.",
+          "onscreen": "REFER",
+          "visual": "Circle 4 lights, arrow back to 1",
+          "start": 12.0
+        },
+        {
+          "vo": "Most founders pour money into the first loop while the third one leaks.",
+          "onscreen": "LOOP 1 IN. LOOP 3 LEAKS.",
+          "visual": "Water pours in, drips out of loop 3",
+          "start": 13.4
+        },
+        {
+          "vo": "Find your leakiest loop. Fix only that this quarter.",
+          "onscreen": "FIX 1 LOOP / QUARTER",
+          "visual": "Wrench on the leak",
+          "start": 18.2
+        },
+        {
+          "vo": "Save this before your next growth meeting.",
+          "onscreen": "SAVE THIS",
+          "visual": "End card",
+          "start": 21.4
+        }
+      ],
+      "seconds": 24.0,
+      "words": 66,
+      "notes": [
+        "Beat 1 takes 5.1s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "Beat(s) 1, 7 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.",
+        "Loops: the last beat repeats \"growth\" from the hook. Second watches are free reach.",
+        "6.0s under target. Either add 16 words or shoot it short. Short is usually right."
+      ]
+    },
+    {
+      "day": 9,
+      "pillar": "GROWTH",
+      "type": "Teach",
+      "format": "framework",
+      "title": "Follow-up is your best salesperson",
+      "cta": "share",
+      "sources": [],
+      "date": "2026-12-15",
+      "weekday": "Tue",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 2,
+          "name": "Negative Command",
+          "spoken": "\"Just checking in\" kills your deals. Here are 3 follow-ups that get replies.",
+          "onscreen": "STOP \"JUST CHECKING IN\"",
+          "score": 78,
+          "verdict": "STRONG",
+          "weakest": "STAKES"
+        },
+        {
+          "formula": 3,
+          "name": "Nobody Tells You",
+          "spoken": "Nobody tells you most deals are lost to silence, not to competitors.",
+          "onscreen": "LOST TO SILENCE",
+          "score": 54,
+          "verdict": "OK",
+          "weakest": "SPECIFICITY"
+        },
+        {
+          "formula": 7,
+          "name": "Wrong Way, Right Way",
+          "spoken": "You're following up wrong, and it's not your fault.",
+          "onscreen": "FOLLOWING UP WRONG",
+          "score": 52,
+          "verdict": "OK",
+          "weakest": "SPECIFICITY"
+        }
+      ],
+      "hook": {
+        "formula": 2,
+        "name": "Negative Command",
+        "spoken": "\"Just checking in\" kills your deals. Here are 3 follow-ups that get replies.",
+        "onscreen": "STOP \"JUST CHECKING IN\"",
+        "score": 78,
+        "verdict": "STRONG",
+        "weakest": "STAKES"
+      },
+      "beats": [
+        {
+          "vo": "Most follow-ups say the same thing: just checking in.",
+          "onscreen": "\"JUST CHECKING IN\"",
+          "visual": "Text gets crossed out",
+          "start": 4.7
+        },
+        {
+          "vo": "That gives the buyer nothing new to reply to.",
+          "onscreen": "NOTHING TO REPLY TO",
+          "visual": "Empty reply box",
+          "start": 8.0
+        },
+        {
+          "vo": "Touch one, day two: answer a question they didn't ask.",
+          "onscreen": "DAY 2: NEW ANSWER",
+          "visual": "Message card 1",
+          "start": 11.3
+        },
+        {
+          "vo": "Touch two, day five: send one proof, a case or a number.",
+          "onscreen": "DAY 5: ONE PROOF",
+          "visual": "Message card 2",
+          "start": 14.9
+        },
+        {
+          "vo": "Touch three, day ten: give them an easy no.",
+          "onscreen": "DAY 10: EASY NO",
+          "visual": "Message card 3",
+          "start": 19.3
+        },
+        {
+          "vo": "Should I close this out? People reply to that.",
+          "onscreen": "\"SHOULD I CLOSE THIS?\"",
+          "visual": "Reply notification pops",
+          "start": 22.6
+        },
+        {
+          "vo": "AI can draft all three. You add one real detail.",
+          "onscreen": "AI DRAFTS. YOU PERSONALISE.",
+          "visual": "Draft + highlighted edit",
+          "start": 25.8
+        },
+        {
+          "vo": "Send this to your sales team.",
+          "onscreen": "SEND TO SALES",
+          "visual": "End card",
+          "start": 29.4
+        }
+      ],
+      "seconds": 31.6,
+      "words": 87,
+      "notes": [
+        "Beat 1 takes 4.7s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "Beat(s) 1, 5 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.",
+        "Beats 2-4 have nothing concrete in them. Put a number, a name or a price in one of them.",
+        "No loop. The last beat shares no word with the hook, so the video ends flat. Echoing one word from beat 1 is the cheapest replay you get.",
+        "Length is on target (31.6s against 30.0s)."
+      ]
+    },
+    {
+      "day": 10,
+      "pillar": "GROWTH",
+      "type": "Teach",
+      "format": "framework",
+      "title": "Build distribution before you need it",
+      "cta": "follow",
+      "sources": [],
+      "date": "2026-12-16",
+      "weekday": "Wed",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 19,
+          "name": "The Deadline",
+          "spoken": "Give your content 52 posts before you judge it. Start this week.",
+          "onscreen": "52 POSTS. THEN JUDGE.",
+          "score": 83,
+          "verdict": "STRONG",
+          "weakest": "STAKES"
+        },
+        {
+          "formula": 22,
+          "name": "Contrarian Flip",
+          "spoken": "Build it and they will come. They won't.",
+          "onscreen": "THEY WON'T COME",
+          "score": 61,
+          "verdict": "OK",
+          "weakest": "FRONTLOAD"
+        },
+        {
+          "formula": 3,
+          "name": "Nobody Tells You",
+          "spoken": "Nobody tells you distribution takes longer to build than the product.",
+          "onscreen": "DISTRIBUTION TAKES LONGER",
+          "score": 51,
+          "verdict": "OK",
+          "weakest": "SPECIFICITY"
+        }
+      ],
+      "hook": {
+        "formula": 19,
+        "name": "The Deadline",
+        "spoken": "Give your content 52 posts before you judge it. Start this week.",
+        "onscreen": "52 POSTS. THEN JUDGE.",
+        "score": 83,
+        "verdict": "STRONG",
+        "weakest": "STAKES"
+      },
+      "beats": [
+        {
+          "vo": "A great product with no audience launches to silence.",
+          "onscreen": "LAUNCH TO SILENCE",
+          "visual": "Launch button, empty room",
+          "start": 4.4
+        },
+        {
+          "vo": "Distribution compounds slowly, so start before you need it.",
+          "onscreen": "START EARLY",
+          "visual": "Line curves upward slowly",
+          "start": 7.6
+        },
+        {
+          "vo": "One rule: publish one useful insight every week.",
+          "onscreen": "1 INSIGHT / WEEK",
+          "visual": "Calendar ticks weekly",
+          "start": 10.9
+        },
+        {
+          "vo": "Something you learned from a customer, a number, a mistake.",
+          "onscreen": "CUSTOMER. NUMBER. MISTAKE.",
+          "visual": "Three source icons",
+          "start": 13.8
+        },
+        {
+          "vo": "Post it where your buyers already read.",
+          "onscreen": "WHERE BUYERS READ",
+          "visual": "LinkedIn, Instagram, newsletter tiles",
+          "start": 17.4
+        },
+        {
+          "vo": "Fifty-two posts later, you have an audience that trusts you.",
+          "onscreen": "52 WEEKS = TRUST",
+          "visual": "Counter to 52, audience grows",
+          "start": 20.0
+        },
+        {
+          "vo": "Start this week. Follow for the weekly playbook.",
+          "onscreen": "FOLLOW FOR MORE",
+          "visual": "End card",
+          "start": 23.6
+        }
+      ],
+      "seconds": 26.6,
+      "words": 73,
+      "notes": [
+        "Beat 1 takes 4.4s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "Beat(s) 1 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.",
+        "Beats 2-4 have nothing concrete in them. Put a number, a name or a price in one of them.",
+        "Loops: the last beat repeats \"start, week\" from the hook. Second watches are free reach.",
+        "3.5s under target. Either add 9 words or shoot it short. Short is usually right."
+      ]
+    },
+    {
+      "day": 11,
+      "pillar": "GROWTH",
+      "type": "Teach",
+      "format": "list",
+      "title": "Pricing is the lever nobody touches",
+      "cta": "save",
+      "sources": [],
+      "date": "2026-12-17",
+      "weekday": "Thu",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 20,
+          "name": "Permission",
+          "spoken": "You don't need more customers. You might need better pricing.",
+          "onscreen": "NOT MORE CUSTOMERS",
+          "score": 76,
+          "verdict": "STRONG",
+          "weakest": "STAKES"
+        },
+        {
+          "formula": 11,
+          "name": "Numbered With A Favourite",
+          "spoken": "Three pricing moves that grow revenue without one new customer. Number two is underrated.",
+          "onscreen": "3 PRICING MOVES",
+          "score": 58,
+          "verdict": "OK",
+          "weakest": "ADDRESS"
+        },
+        {
+          "formula": 3,
+          "name": "Nobody Tells You",
+          "spoken": "Nobody tells you pricing is the fastest growth lever you have.",
+          "onscreen": "PRICING = FASTEST LEVER",
+          "score": 51,
+          "verdict": "OK",
+          "weakest": "SPECIFICITY"
+        }
+      ],
+      "hook": {
+        "formula": 20,
+        "name": "Permission",
+        "spoken": "You don't need more customers. You might need better pricing.",
+        "onscreen": "NOT MORE CUSTOMERS",
+        "score": 76,
+        "verdict": "STRONG",
+        "weakest": "STAKES"
+      },
+      "beats": [
+        {
+          "vo": "A new customer takes weeks. A pricing change takes a day.",
+          "onscreen": "WEEKS vs A DAY",
+          "visual": "Two timelines compare",
+          "start": 3.6
+        },
+        {
+          "vo": "Move one: charge for the value, not the hours.",
+          "onscreen": "1. PRICE THE VALUE",
+          "visual": "Hour icons swap for outcome icon",
+          "start": 7.6
+        },
+        {
+          "vo": "Move two: offer three tiers.",
+          "onscreen": "2. THREE TIERS",
+          "visual": "Three cards slide up",
+          "start": 10.9
+        },
+        {
+          "vo": "Most buyers pick the middle, so design the middle for them.",
+          "onscreen": "DESIGN THE MIDDLE",
+          "visual": "Middle card glows",
+          "start": 12.7
+        },
+        {
+          "vo": "Move three: an anchor. A premium tier that makes the middle look sensible.",
+          "onscreen": "3. THE ANCHOR",
+          "visual": "Top card rises higher",
+          "start": 16.7
+        },
+        {
+          "vo": "Test one change on new customers only.",
+          "onscreen": "TEST ON NEW ONLY",
+          "visual": "Split arrow",
+          "start": 21.4
+        },
+        {
+          "vo": "Save this for your next pricing review.",
+          "onscreen": "SAVE THIS",
+          "visual": "End card",
+          "start": 24.0
+        }
+      ],
+      "seconds": 26.6,
+      "words": 73,
+      "notes": [
+        "Beat 1 takes 3.6s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "Beat(s) 6 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.",
+        "Beats 2-4 have nothing concrete in them. Put a number, a name or a price in one of them.",
+        "Loops: the last beat repeats \"pricing\" from the hook. Second watches are free reach.",
+        "3.5s under target. Either add 9 words or shoot it short. Short is usually right."
+      ]
+    },
+    {
+      "day": 12,
+      "pillar": "GROWTH",
+      "type": "Teach",
+      "format": "breakdown",
+      "title": "The second-purchase play",
+      "cta": "save",
+      "sources": [],
+      "date": "2026-12-18",
+      "weekday": "Fri",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 10,
+          "name": "If This, Then Watch",
+          "spoken": "You won the first sale. These 3 messages win the second, the one that actually matters.",
+          "onscreen": "WIN THE 2ND SALE",
+          "score": 67,
+          "verdict": "OK",
+          "weakest": "LENGTH"
+        },
+        {
+          "formula": 3,
+          "name": "Nobody Tells You",
+          "spoken": "Nobody tells you the second purchase matters more than the first.",
+          "onscreen": "THE 2ND PURCHASE",
+          "score": 54,
+          "verdict": "OK",
+          "weakest": "SPECIFICITY"
+        },
+        {
+          "formula": 9,
+          "name": "The Steal",
+          "spoken": "Steal this three-message sequence for repeat customers.",
+          "onscreen": "STEAL THIS SEQUENCE",
+          "score": 37,
+          "verdict": "WEAK",
+          "weakest": "SPECIFICITY"
+        }
+      ],
+      "hook": {
+        "formula": 10,
+        "name": "If This, Then Watch",
+        "spoken": "You won the first sale. These 3 messages win the second, the one that actually matters.",
+        "onscreen": "WIN THE 2ND SALE",
+        "score": 67,
+        "verdict": "OK",
+        "weakest": "LENGTH"
+      },
+      "beats": [
+        {
+          "vo": "The first sale proves they're curious. The second proves they're yours.",
+          "onscreen": "2ND SALE = LOYALTY",
+          "visual": "Two receipts, second glows",
+          "start": 5.8
+        },
+        {
+          "vo": "Send three messages after every first order.",
+          "onscreen": "3 MESSAGES",
+          "visual": "Phone with three slots",
+          "start": 9.8
+        },
+        {
+          "vo": "Day one: how to get the most out of what they bought.",
+          "onscreen": "DAY 1: HOW TO USE",
+          "visual": "WhatsApp message 1",
+          "start": 12.4
+        },
+        {
+          "vo": "Day seven: a quick check-in. Any problems?",
+          "onscreen": "DAY 7: CHECK IN",
+          "visual": "Message 2",
+          "start": 16.7
+        },
+        {
+          "vo": "Day twenty-one: the natural next product, not a discount.",
+          "onscreen": "DAY 21: NEXT PRODUCT",
+          "visual": "Message 3 with product card",
+          "start": 19.3
+        },
+        {
+          "vo": "Automate it once, it runs for every customer.",
+          "onscreen": "SET ONCE. RUNS FOREVER.",
+          "visual": "Loop arrow spins",
+          "start": 22.6
+        },
+        {
+          "vo": "Save this, then set it up this week.",
+          "onscreen": "SAVE IT",
+          "visual": "End card",
+          "start": 25.4
+        }
+      ],
+      "seconds": 28.4,
+      "words": 78,
+      "notes": [
+        "Beat 1 takes 5.8s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "Beat(s) 1, 4 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.",
+        "Beats 6-8 have nothing concrete in them. Put a number, a name or a price in one of them.",
+        "No loop. The last beat shares no word with the hook, so the video ends flat. Echoing one word from beat 1 is the cheapest replay you get.",
+        "Length is on target (28.4s against 30.0s)."
+      ]
+    },
+    {
+      "day": 15,
+      "pillar": "FOUNDER",
+      "type": "Teach",
+      "format": "framework",
+      "title": "Steal this operating rhythm",
+      "cta": "save",
+      "sources": [],
+      "date": "2026-12-21",
+      "weekday": "Mon",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 2,
+          "name": "Negative Command",
+          "spoken": "Stop holding status meetings. Run this rhythm instead.",
+          "onscreen": "STOP STATUS MEETINGS",
+          "score": 86,
+          "verdict": "STRONG",
+          "weakest": "SPECIFICITY"
+        },
+        {
+          "formula": 9,
+          "name": "The Steal",
+          "spoken": "Steal this operating rhythm. It replaces half your meetings.",
+          "onscreen": "STEAL THIS RHYTHM",
+          "score": 78,
+          "verdict": "STRONG",
+          "weakest": "STAKES"
+        },
+        {
+          "formula": 3,
+          "name": "Nobody Tells You",
+          "spoken": "Nobody tells you companies stall from missing rhythm, not missing ideas.",
+          "onscreen": "MISSING RHYTHM",
+          "score": 54,
+          "verdict": "OK",
+          "weakest": "SPECIFICITY"
+        }
+      ],
+      "hook": {
+        "formula": 2,
+        "name": "Negative Command",
+        "spoken": "Stop holding status meetings. Run this rhythm instead.",
+        "onscreen": "STOP STATUS MEETINGS",
+        "score": 86,
+        "verdict": "STRONG",
+        "weakest": "SPECIFICITY"
+      },
+      "beats": [
+        {
+          "vo": "Weekly: thirty minutes, five numbers, one decision.",
+          "onscreen": "WEEKLY: 5 NUMBERS",
+          "visual": "Week block fills",
+          "start": 2.9
+        },
+        {
+          "vo": "Only talk about what's off track.",
+          "onscreen": "ONLY WHAT'S OFF TRACK",
+          "visual": "Green rows fade, red stays",
+          "start": 5.5
+        },
+        {
+          "vo": "Monthly: one hour on what you learned and what you'll stop.",
+          "onscreen": "MONTHLY: LEARN + STOP",
+          "visual": "Month block",
+          "start": 7.6
+        },
+        {
+          "vo": "Quarterly: three priorities. Not seven. Three.",
+          "onscreen": "QUARTERLY: 3 PRIORITIES",
+          "visual": "Seven cards drop to three",
+          "start": 11.6
+        },
+        {
+          "vo": "Let AI prepare the weekly numbers before you walk in.",
+          "onscreen": "AI PREPS THE NUMBERS",
+          "visual": "Dashboard auto-fills",
+          "start": 13.8
+        },
+        {
+          "vo": "Meetings become decisions, not updates.",
+          "onscreen": "DECISIONS > UPDATES",
+          "visual": "Gavel tap",
+          "start": 17.4
+        },
+        {
+          "vo": "Save the rhythm. Share it with your co-founder.",
+          "onscreen": "SAVE + SHARE",
+          "visual": "End card",
+          "start": 19.3
+        }
+      ],
+      "seconds": 22.2,
+      "words": 61,
+      "notes": [
+        "Beats 2-4 have nothing concrete in them. Put a number, a name or a price in one of them.",
+        "Loops: the last beat repeats \"rhythm\" from the hook. Second watches are free reach.",
+        "7.8s under target. Either add 21 words or shoot it short. Short is usually right."
+      ]
+    },
+    {
+      "day": 16,
+      "pillar": "FOUNDER",
+      "type": "Opinion",
+      "format": "opinion",
+      "title": "Fix the process before you hire",
+      "cta": "follow",
+      "sources": [],
+      "date": "2026-12-22",
+      "weekday": "Tue",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 2,
+          "name": "Negative Command",
+          "spoken": "Stop hiring to fix chaos. Fix the process first.",
+          "onscreen": "DON'T HIRE INTO CHAOS",
+          "score": 86,
+          "verdict": "STRONG",
+          "weakest": "SPECIFICITY"
+        },
+        {
+          "formula": 12,
+          "name": "The Objection",
+          "spoken": "\"We just need one more person.\" Maybe. Do this first.",
+          "onscreen": "\"ONE MORE PERSON\"",
+          "score": 59,
+          "verdict": "OK",
+          "weakest": "FRONTLOAD"
+        },
+        {
+          "formula": 22,
+          "name": "Contrarian Flip",
+          "spoken": "Hiring doesn't scale a messy process. It multiplies it.",
+          "onscreen": "HIRING MULTIPLIES MESS",
+          "score": 41,
+          "verdict": "WEAK",
+          "weakest": "SPECIFICITY"
+        }
+      ],
+      "hook": {
+        "formula": 2,
+        "name": "Negative Command",
+        "spoken": "Stop hiring to fix chaos. Fix the process first.",
+        "onscreen": "DON'T HIRE INTO CHAOS",
+        "score": 86,
+        "verdict": "STRONG",
+        "weakest": "SPECIFICITY"
+      },
+      "beats": [
+        {
+          "vo": "Add a person to a broken process and you get two people stuck.",
+          "onscreen": "2 PEOPLE STUCK",
+          "visual": "Two figures in a tangle",
+          "start": 3.3
+        },
+        {
+          "vo": "Before every hire, write down the work they'd do.",
+          "onscreen": "WRITE THE WORK DOWN",
+          "visual": "Job list appears",
+          "start": 8.0
+        },
+        {
+          "vo": "Cross out what software or AI can already do.",
+          "onscreen": "CROSS OUT THE AUTOMATABLE",
+          "visual": "Lines struck through",
+          "start": 11.3
+        },
+        {
+          "vo": "What's left is the real job.",
+          "onscreen": "WHAT'S LEFT = THE JOB",
+          "visual": "Remaining lines glow",
+          "start": 14.6
+        },
+        {
+          "vo": "Often it's half the size. Sometimes it's a better hire.",
+          "onscreen": "SMALLER. OR BETTER.",
+          "visual": "Role card shrinks or upgrades",
+          "start": 16.7
+        },
+        {
+          "vo": "Either way, you hire for judgement, not for copying data.",
+          "onscreen": "HIRE FOR JUDGEMENT",
+          "visual": "Brain icon",
+          "start": 20.4
+        },
+        {
+          "vo": "Follow for more founder playbooks.",
+          "onscreen": "FOLLOW",
+          "visual": "End card",
+          "start": 24.0
+        }
+      ],
+      "seconds": 25.8,
+      "words": 71,
+      "notes": [
+        "Beat 1 takes 3.3s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "Beat(s) 2 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.",
+        "Beats 2-4 have nothing concrete in them. Put a number, a name or a price in one of them.",
+        "No loop. The last beat shares no word with the hook, so the video ends flat. Echoing one word from beat 1 is the cheapest replay you get.",
+        "4.2s under target. Either add 11 words or shoot it short. Short is usually right."
+      ]
+    },
+    {
+      "day": 17,
+      "pillar": "FOUNDER",
+      "type": "Teach",
+      "format": "framework",
+      "title": "Decide in writing",
+      "cta": "save",
+      "sources": [
+        "Amazon's narrative-memo practice: Jeff Bezos's 2004 email ending PowerPoint in senior meetings, and his 2017 letter to shareholders on six-page memos."
+      ],
+      "date": "2026-12-23",
+      "weekday": "Wed",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 8,
+          "name": "Insider Leak",
+          "spoken": "Amazon replaced slides with written memos. Steal the 1-page version.",
+          "onscreen": "MEMOS, NOT SLIDES",
+          "score": 61,
+          "verdict": "OK",
+          "weakest": "ADDRESS"
+        },
+        {
+          "formula": 3,
+          "name": "Nobody Tells You",
+          "spoken": "Nobody tells you meetings are where good decisions go to die.",
+          "onscreen": "MEETINGS KILL DECISIONS",
+          "score": 51,
+          "verdict": "OK",
+          "weakest": "SPECIFICITY"
+        },
+        {
+          "formula": 9,
+          "name": "The Steal",
+          "spoken": "Steal this one-page decision memo.",
+          "onscreen": "STEAL THIS MEMO",
+          "score": 37,
+          "verdict": "WEAK",
+          "weakest": "SPECIFICITY"
+        }
+      ],
+      "hook": {
+        "formula": 8,
+        "name": "Insider Leak",
+        "spoken": "Amazon replaced slides with written memos. Steal the 1-page version.",
+        "onscreen": "MEMOS, NOT SLIDES",
+        "score": 61,
+        "verdict": "OK",
+        "weakest": "ADDRESS"
+      },
+      "beats": [
+        {
+          "vo": "Jeff Bezos ended slide decks in senior meetings back in 2004.",
+          "onscreen": "NO SLIDES SINCE 2004",
+          "visual": "Slide deck burns to page",
+          "start": 3.6
+        },
+        {
+          "vo": "Writing forces clear thinking. Slides let you hide gaps.",
+          "onscreen": "WRITING EXPOSES GAPS",
+          "visual": "Gaps highlight in red",
+          "start": 7.6
+        },
+        {
+          "vo": "Use one page. Four parts.",
+          "onscreen": "1 PAGE. 4 PARTS.",
+          "visual": "Page with four sections",
+          "start": 10.9
+        },
+        {
+          "vo": "The decision. The options. What you recommend. What would change your mind.",
+          "onscreen": "DECISION. OPTIONS. PICK. RISK.",
+          "visual": "Each section fills",
+          "start": 12.7
+        },
+        {
+          "vo": "Everyone reads it silently for five minutes, then discusses.",
+          "onscreen": "READ, THEN TALK",
+          "visual": "Timer 5:00",
+          "start": 17.1
+        },
+        {
+          "vo": "Ask AI to attack your memo before the meeting.",
+          "onscreen": "LET AI ATTACK IT",
+          "visual": "Red comments appear",
+          "start": 20.4
+        },
+        {
+          "vo": "Save the template.",
+          "onscreen": "SAVE IT",
+          "visual": "End card",
+          "start": 23.6
+        }
+      ],
+      "seconds": 24.7,
+      "words": 68,
+      "notes": [
+        "Beat 1 takes 3.6s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "Beat(s) 5 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.",
+        "Beats 6-8 have nothing concrete in them. Put a number, a name or a price in one of them.",
+        "No loop. The last beat shares no word with the hook, so the video ends flat. Echoing one word from beat 1 is the cheapest replay you get.",
+        "5.3s under target. Either add 14 words or shoot it short. Short is usually right."
+      ]
+    },
+    {
+      "day": 18,
+      "pillar": "FOUNDER",
+      "type": "Teach",
+      "format": "list",
+      "title": "Three cash numbers to check weekly",
+      "cta": "save",
+      "sources": [],
+      "date": "2026-12-24",
+      "weekday": "Thu",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 22,
+          "name": "Contrarian Flip",
+          "spoken": "Check 3 cash numbers every Monday, or a profitable year can still sink you.",
+          "onscreen": "3 NUMBERS. EVERY MONDAY.",
+          "score": 79,
+          "verdict": "STRONG",
+          "weakest": "LENGTH"
+        },
+        {
+          "formula": 11,
+          "name": "Numbered With A Favourite",
+          "spoken": "Three cash numbers every founder should check weekly. Number three gets ignored.",
+          "onscreen": "3 CASH NUMBERS",
+          "score": 61,
+          "verdict": "OK",
+          "weakest": "ADDRESS"
+        },
+        {
+          "formula": 3,
+          "name": "Nobody Tells You",
+          "spoken": "Nobody tells you profitable companies still run out of cash.",
+          "onscreen": "PROFITABLE. STILL BROKE.",
+          "score": 56,
+          "verdict": "OK",
+          "weakest": "SPECIFICITY"
+        }
+      ],
+      "hook": {
+        "formula": 22,
+        "name": "Contrarian Flip",
+        "spoken": "Check 3 cash numbers every Monday, or a profitable year can still sink you.",
+        "onscreen": "3 NUMBERS. EVERY MONDAY.",
+        "score": 79,
+        "verdict": "STRONG",
+        "weakest": "LENGTH"
+      },
+      "beats": [
+        {
+          "vo": "Profit is an opinion. Cash is a fact.",
+          "onscreen": "CASH IS A FACT",
+          "visual": "Opinion text dissolves, cash stays",
+          "start": 5.1
+        },
+        {
+          "vo": "One: runway. Months left at today's spend.",
+          "onscreen": "1. RUNWAY",
+          "visual": "Fuel gauge",
+          "start": 8.0
+        },
+        {
+          "vo": "Two: burn. What actually left the bank last month.",
+          "onscreen": "2. BURN",
+          "visual": "Bank balance ticks down",
+          "start": 10.6
+        },
+        {
+          "vo": "Three: receivable days. How long customers take to pay you.",
+          "onscreen": "3. RECEIVABLE DAYS",
+          "visual": "Invoice timer",
+          "start": 13.8
+        },
+        {
+          "vo": "Growing sales with slow payments can still sink you.",
+          "onscreen": "SLOW PAYERS SINK YOU",
+          "visual": "Boat tilts",
+          "start": 17.4
+        },
+        {
+          "vo": "Automate the reminders. Shorten the days.",
+          "onscreen": "AUTOMATE REMINDERS",
+          "visual": "Reminder pings",
+          "start": 20.7
+        },
+        {
+          "vo": "Save this and check it every Monday.",
+          "onscreen": "EVERY MONDAY",
+          "visual": "End card",
+          "start": 22.9
+        }
+      ],
+      "seconds": 25.4,
+      "words": 70,
+      "notes": [
+        "Beat 1 takes 5.1s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "Beat(s) 1 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.",
+        "Loops: the last beat repeats \"check, every, monday\" from the hook. Second watches are free reach.",
+        "4.5s under target. Either add 12 words or shoot it short. Short is usually right."
+      ]
+    },
+    {
+      "day": 19,
+      "pillar": "FOUNDER",
+      "type": "Teach",
+      "format": "framework",
+      "title": "Run a pre-mortem",
+      "cta": "save",
+      "sources": [
+        "Gary Klein, \"Performing a Project Premortem\", Harvard Business Review, September 2007."
+      ],
+      "date": "2026-12-25",
+      "weekday": "Fri",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 22,
+          "name": "Contrarian Flip",
+          "spoken": "Don't ask what could go wrong. Assume it already did.",
+          "onscreen": "ASSUME IT FAILED",
+          "score": 86,
+          "verdict": "STRONG",
+          "weakest": "SPECIFICITY"
+        },
+        {
+          "formula": 3,
+          "name": "Nobody Tells You",
+          "spoken": "Nobody tells you the best time to find a project's fatal flaw is before it starts.",
+          "onscreen": "FIND THE FLAW FIRST",
+          "score": 49,
+          "verdict": "WEAK",
+          "weakest": "SPECIFICITY"
+        },
+        {
+          "formula": 10,
+          "name": "If This, Then Watch",
+          "spoken": "If you're about to launch something big, do this ten-minute exercise first.",
+          "onscreen": "BEFORE YOU LAUNCH",
+          "score": 44,
+          "verdict": "WEAK",
+          "weakest": "SPECIFICITY"
+        }
+      ],
+      "hook": {
+        "formula": 22,
+        "name": "Contrarian Flip",
+        "spoken": "Don't ask what could go wrong. Assume it already did.",
+        "onscreen": "ASSUME IT FAILED",
+        "score": 86,
+        "verdict": "STRONG",
+        "weakest": "SPECIFICITY"
+      },
+      "beats": [
+        {
+          "vo": "It's called a pre-mortem.",
+          "onscreen": "THE PRE-MORTEM",
+          "visual": "Title card",
+          "start": 3.6
+        },
+        {
+          "vo": "Imagine it's a year from now and the project failed.",
+          "onscreen": "IT FAILED. WHY?",
+          "visual": "Calendar flips a year",
+          "start": 5.1
+        },
+        {
+          "vo": "Everyone writes down why, alone, in five minutes.",
+          "onscreen": "5 MIN. ALONE.",
+          "visual": "Sticky notes appear",
+          "start": 8.7
+        },
+        {
+          "vo": "You'll surface risks nobody would say out loud.",
+          "onscreen": "THE UNSAID RISKS",
+          "visual": "Notes cluster",
+          "start": 11.6
+        },
+        {
+          "vo": "Fix the top three before you start.",
+          "onscreen": "FIX THE TOP 3",
+          "visual": "Three notes highlighted",
+          "start": 14.6
+        },
+        {
+          "vo": "Ask AI to write ten failure stories too. It's blunt.",
+          "onscreen": "AI WRITES 10 FAILURES",
+          "visual": "List generates",
+          "start": 17.1
+        },
+        {
+          "vo": "Save this for your next launch.",
+          "onscreen": "SAVE THIS",
+          "visual": "End card",
+          "start": 20.7
+        }
+      ],
+      "seconds": 22.9,
+      "words": 63,
+      "notes": [
+        "Beat 1 takes 3.6s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "Beats 2-4 have nothing concrete in them. Put a number, a name or a price in one of them.",
+        "No loop. The last beat shares no word with the hook, so the video ends flat. Echoing one word from beat 1 is the cheapest replay you get.",
+        "7.1s under target. Either add 19 words or shoot it short. Short is usually right."
+      ]
+    },
+    {
+      "day": 22,
+      "pillar": "LABS",
+      "type": "Proof",
+      "format": "breakdown",
+      "title": "The AI assistant on our own website",
+      "cta": "link",
+      "sources": [
+        "Zaiphr Labs' own assistant on zaiphr.in (real system)."
+      ],
+      "date": "2026-12-28",
+      "weekday": "Mon",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 18,
+          "name": "Cold Open Demo",
+          "spoken": "Ask our website's AI something we never published. Watch it refuse to guess.",
+          "onscreen": "WATCH IT REFUSE TO GUESS",
+          "score": 71,
+          "verdict": "STRONG",
+          "weakest": "STAKES"
+        },
+        {
+          "formula": 3,
+          "name": "Nobody Tells You",
+          "spoken": "Nobody tells you the most important thing a chatbot can say is: I don't know.",
+          "onscreen": "\"I DON'T KNOW\"",
+          "score": 50,
+          "verdict": "OK",
+          "weakest": "SPECIFICITY"
+        },
+        {
+          "formula": 24,
+          "name": "The Reveal",
+          "spoken": "This is how a business chatbot should behave.",
+          "onscreen": "HOW A CHATBOT SHOULD ACT",
+          "score": 37,
+          "verdict": "WEAK",
+          "weakest": "SPECIFICITY"
+        }
+      ],
+      "hook": {
+        "formula": 18,
+        "name": "Cold Open Demo",
+        "spoken": "Ask our website's AI something we never published. Watch it refuse to guess.",
+        "onscreen": "WATCH IT REFUSE TO GUESS",
+        "score": 71,
+        "verdict": "STRONG",
+        "weakest": "STAKES"
+      },
+      "beats": [
+        {
+          "vo": "We built the assistant on zaiphr.in with three rules.",
+          "onscreen": "3 RULES",
+          "visual": "Screen recording of the chat",
+          "start": 4.7
+        },
+        {
+          "vo": "Rule one: it only answers from our own content.",
+          "onscreen": "ONLY OUR CONTENT",
+          "visual": "Knowledge base highlights",
+          "start": 8.4
+        },
+        {
+          "vo": "Ask it something we never published, and it says so.",
+          "onscreen": "IT SAYS I DON'T KNOW",
+          "visual": "Chat bubble: honest answer",
+          "start": 11.6
+        },
+        {
+          "vo": "Rule two: it never invents a price, a client or a promise.",
+          "onscreen": "NO INVENTED FACTS",
+          "visual": "Crossed-out fake number",
+          "start": 15.3
+        },
+        {
+          "vo": "Rule three: serious enquiries go to a human, with the context.",
+          "onscreen": "HANDS OFF TO HUMANS",
+          "visual": "Handoff card to inbox",
+          "start": 19.6
+        },
+        {
+          "vo": "A chatbot that guesses costs you trust. One that knows its limits earns it.",
+          "onscreen": "LIMITS EARN TRUST",
+          "visual": "Shield icon",
+          "start": 23.6
+        },
+        {
+          "vo": "Try it on our site. Link in bio.",
+          "onscreen": "TRY IT. LINK IN BIO.",
+          "visual": "End card",
+          "start": 28.7
+        }
+      ],
+      "seconds": 31.6,
+      "words": 87,
+      "notes": [
+        "Beat 1 takes 4.7s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "Beat(s) 1, 5, 7 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.",
+        "Beats 2-4 have nothing concrete in them. Put a number, a name or a price in one of them.",
+        "No loop. The last beat shares no word with the hook, so the video ends flat. Echoing one word from beat 1 is the cheapest replay you get.",
+        "Length is on target (31.6s against 30.0s)."
+      ]
+    },
+    {
+      "day": 23,
+      "pillar": "LABS",
+      "type": "Teach",
+      "format": "breakdown",
+      "title": "Why your chatbot makes things up",
+      "cta": "share",
+      "sources": [],
+      "date": "2026-12-29",
+      "weekday": "Tue",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 7,
+          "name": "Wrong Way, Right Way",
+          "spoken": "Your chatbot isn't lying. It just can't see your documents. 1 fix.",
+          "onscreen": "IT CAN'T SEE YOUR DOCS",
+          "score": 80,
+          "verdict": "STRONG",
+          "weakest": "FRONTLOAD"
+        },
+        {
+          "formula": 3,
+          "name": "Nobody Tells You",
+          "spoken": "Nobody tells you why AI chatbots confidently say wrong things.",
+          "onscreen": "CONFIDENTLY WRONG",
+          "score": 54,
+          "verdict": "OK",
+          "weakest": "SPECIFICITY"
+        },
+        {
+          "formula": 10,
+          "name": "If This, Then Watch",
+          "spoken": "If your AI assistant ever gave a customer a wrong answer, watch this.",
+          "onscreen": "WRONG ANSWERS?",
+          "score": 42,
+          "verdict": "WEAK",
+          "weakest": "SPECIFICITY"
+        }
+      ],
+      "hook": {
+        "formula": 7,
+        "name": "Wrong Way, Right Way",
+        "spoken": "Your chatbot isn't lying. It just can't see your documents. 1 fix.",
+        "onscreen": "IT CAN'T SEE YOUR DOCS",
+        "score": 80,
+        "verdict": "STRONG",
+        "weakest": "FRONTLOAD"
+      },
+      "beats": [
+        {
+          "vo": "A general model doesn't know your prices, policies or products.",
+          "onscreen": "IT DOESN'T KNOW YOU",
+          "visual": "Model icon, blank file",
+          "start": 4.4
+        },
+        {
+          "vo": "So it fills the gaps with something that sounds right.",
+          "onscreen": "IT FILLS GAPS",
+          "visual": "Gap fills with fake text",
+          "start": 8.0
+        },
+        {
+          "vo": "The fix has a name: retrieval.",
+          "onscreen": "THE FIX: RETRIEVAL",
+          "visual": "Title card",
+          "start": 11.6
+        },
+        {
+          "vo": "Before answering, it searches your documents.",
+          "onscreen": "SEARCH YOUR DOCS FIRST",
+          "visual": "Docs light up",
+          "start": 13.8
+        },
+        {
+          "vo": "Then answers only from what it found, and cites it.",
+          "onscreen": "ANSWER + SOURCE",
+          "visual": "Answer with citation chip",
+          "start": 16.0
+        },
+        {
+          "vo": "Nothing found? It says so and hands over.",
+          "onscreen": "NOTHING FOUND = HANDOFF",
+          "visual": "Handoff arrow",
+          "start": 19.6
+        },
+        {
+          "vo": "Send this to whoever runs your support.",
+          "onscreen": "SEND TO SUPPORT",
+          "visual": "End card",
+          "start": 22.6
+        }
+      ],
+      "seconds": 25.1,
+      "words": 69,
+      "notes": [
+        "Beat 1 takes 4.4s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "Beat(s) 1 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.",
+        "Beats 2-4 have nothing concrete in them. Put a number, a name or a price in one of them.",
+        "No loop. The last beat shares no word with the hook, so the video ends flat. Echoing one word from beat 1 is the cheapest replay you get.",
+        "4.9s under target. Either add 13 words or shoot it short. Short is usually right."
+      ]
+    },
+    {
+      "day": 24,
+      "pillar": "LABS",
+      "type": "Proof",
+      "format": "breakdown",
+      "title": "Our 3-minute AI news brief",
+      "cta": "link",
+      "sources": [
+        "Zaiphr Labs' AI News pipeline on zaiphr.in/news (real system; source count from config/news-sources.ts)."
+      ],
+      "date": "2026-12-30",
+      "weekday": "Wed",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 18,
+          "name": "Cold Open Demo",
+          "spoken": "Every morning at six, this system reads the AI news so we don't have to.",
+          "onscreen": "IT READS THE NEWS",
+          "score": 66,
+          "verdict": "OK",
+          "weakest": "LENGTH"
+        },
+        {
+          "formula": 5,
+          "name": "Time Collapse",
+          "spoken": "Keeping up with AI can eat an hour a day. Ours takes three minutes.",
+          "onscreen": "1 HOUR → 3 MIN",
+          "score": 39,
+          "verdict": "WEAK",
+          "weakest": "STAKES"
+        },
+        {
+          "formula": 9,
+          "name": "The Steal",
+          "spoken": "Steal the idea behind our daily AI news brief.",
+          "onscreen": "STEAL THIS SYSTEM",
+          "score": 37,
+          "verdict": "WEAK",
+          "weakest": "SPECIFICITY"
+        }
+      ],
+      "hook": {
+        "formula": 18,
+        "name": "Cold Open Demo",
+        "spoken": "Every morning at six, this system reads the AI news so we don't have to.",
+        "onscreen": "IT READS THE NEWS",
+        "score": 66,
+        "verdict": "OK",
+        "weakest": "LENGTH"
+      },
+      "beats": [
+        {
+          "vo": "Our lab built it, and it runs without anyone touching it.",
+          "onscreen": "6 AM. AUTOMATIC.",
+          "visual": "Clock, server wakes",
+          "start": 5.5
+        },
+        {
+          "vo": "It collects stories from more than a dozen trusted sources.",
+          "onscreen": "12+ SOURCES",
+          "visual": "Source logos stream in",
+          "start": 9.4
+        },
+        {
+          "vo": "Removes duplicates. Ranks what matters for business.",
+          "onscreen": "DE-DUPE. RANK.",
+          "visual": "Cards merge and sort",
+          "start": 13.1
+        },
+        {
+          "vo": "Writes a short summary and why it matters.",
+          "onscreen": "SUMMARY + WHY",
+          "visual": "Card text writes itself",
+          "start": 15.6
+        },
+        {
+          "vo": "Publishes the brief and emails subscribers.",
+          "onscreen": "PUBLISHED. EMAILED.",
+          "visual": "Site page + inbox",
+          "start": 18.6
+        },
+        {
+          "vo": "You can build the same for your industry's news.",
+          "onscreen": "BUILD YOURS",
+          "visual": "Industry icons",
+          "start": 20.7
+        },
+        {
+          "vo": "Read ours free. Link in bio.",
+          "onscreen": "FREE. LINK IN BIO.",
+          "visual": "End card",
+          "start": 24.0
+        }
+      ],
+      "seconds": 26.2,
+      "words": 72,
+      "notes": [
+        "Beat 1 takes 5.5s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "Beat 1 has no number and no name in it. Hooks without something checkable are the ones that get scrolled.",
+        "Beat(s) 1 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.",
+        "Beats 1-3 have nothing concrete in them. Put a number, a name or a price in one of them.",
+        "Beats 5-7 have nothing concrete in them. Put a number, a name or a price in one of them.",
+        "No loop. The last beat shares no word with the hook, so the video ends flat. Echoing one word from beat 1 is the cheapest replay you get.",
+        "3.8s under target. Either add 10 words or shoot it short. Short is usually right."
+      ]
+    },
+    {
+      "day": 25,
+      "pillar": "LABS",
+      "type": "Teach",
+      "format": "framework",
+      "title": "AI agent or automation?",
+      "cta": "save",
+      "sources": [],
+      "date": "2026-12-31",
+      "weekday": "Thu",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 20,
+          "name": "Permission",
+          "spoken": "You probably don't need an AI agent. Here's the 10-second test.",
+          "onscreen": "THE 10-SECOND TEST",
+          "score": 79,
+          "verdict": "STRONG",
+          "weakest": "STAKES"
+        },
+        {
+          "formula": 17,
+          "name": "Head To Head",
+          "spoken": "AI agent versus automation. Most businesses pick the wrong one.",
+          "onscreen": "AGENT vs AUTOMATION",
+          "score": 62,
+          "verdict": "OK",
+          "weakest": "ADDRESS"
+        },
+        {
+          "formula": 3,
+          "name": "Nobody Tells You",
+          "spoken": "Nobody tells you most problems don't need an AI agent.",
+          "onscreen": "YOU MAY NOT NEED AN AGENT",
+          "score": 56,
+          "verdict": "OK",
+          "weakest": "SPECIFICITY"
+        }
+      ],
+      "hook": {
+        "formula": 20,
+        "name": "Permission",
+        "spoken": "You probably don't need an AI agent. Here's the 10-second test.",
+        "onscreen": "THE 10-SECOND TEST",
+        "score": 79,
+        "verdict": "STRONG",
+        "weakest": "STAKES"
+      },
+      "beats": [
+        {
+          "vo": "Automation follows rules. Same input, same steps, every time.",
+          "onscreen": "AUTOMATION = RULES",
+          "visual": "Straight conveyor",
+          "start": 4.0
+        },
+        {
+          "vo": "An agent reads messy input and decides the next step.",
+          "onscreen": "AGENT = JUDGEMENT",
+          "visual": "Branching paths",
+          "start": 7.3
+        },
+        {
+          "vo": "Invoices in one format? Automation. Cheaper and safer.",
+          "onscreen": "FIXED FORMAT → AUTOMATE",
+          "visual": "Invoice on conveyor",
+          "start": 10.9
+        },
+        {
+          "vo": "Emails in any language, asking anything? That's an agent.",
+          "onscreen": "MESSY INPUT → AGENT",
+          "visual": "Mixed emails, branching",
+          "start": 13.8
+        },
+        {
+          "vo": "Most good systems use both, with rules around the agent.",
+          "onscreen": "BEST: BOTH",
+          "visual": "Agent inside rule box",
+          "start": 17.1
+        },
+        {
+          "vo": "Start with automation. Add judgement only where you need it.",
+          "onscreen": "RULES FIRST",
+          "visual": "Step-by-step build",
+          "start": 20.7
+        },
+        {
+          "vo": "Save this cheat sheet.",
+          "onscreen": "SAVE IT",
+          "visual": "End card",
+          "start": 24.4
+        }
+      ],
+      "seconds": 25.8,
+      "words": 71,
+      "notes": [
+        "Beat 1 takes 4.0s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "No loop. The last beat shares no word with the hook, so the video ends flat. Echoing one word from beat 1 is the cheapest replay you get.",
+        "4.2s under target. Either add 11 words or shoot it short. Short is usually right."
+      ]
+    },
+    {
+      "day": 26,
+      "pillar": "LABS",
+      "type": "Offer",
+      "format": "framework",
+      "title": "The six-week AI pilot",
+      "cta": "save",
+      "sources": [],
+      "date": "2027-01-01",
+      "weekday": "Fri",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 2,
+          "name": "Negative Command",
+          "spoken": "Stop running AI pilots that never end. Use six weeks and a verdict.",
+          "onscreen": "6 WEEKS. A VERDICT.",
+          "score": 87,
+          "verdict": "STRONG",
+          "weakest": "LENGTH"
+        },
+        {
+          "formula": 3,
+          "name": "Nobody Tells You",
+          "spoken": "Nobody tells you how to test an AI idea without burning a year.",
+          "onscreen": "DON'T BURN A YEAR",
+          "score": 53,
+          "verdict": "OK",
+          "weakest": "SPECIFICITY"
+        },
+        {
+          "formula": 9,
+          "name": "The Steal",
+          "spoken": "Steal the six-week plan we use to test an AI idea before anyone spends real money.",
+          "onscreen": "THE 6-WEEK PILOT",
+          "score": 37,
+          "verdict": "WEAK",
+          "weakest": "SPECIFICITY"
+        }
+      ],
+      "hook": {
+        "formula": 2,
+        "name": "Negative Command",
+        "spoken": "Stop running AI pilots that never end. Use six weeks and a verdict.",
+        "onscreen": "6 WEEKS. A VERDICT.",
+        "score": 87,
+        "verdict": "STRONG",
+        "weakest": "LENGTH"
+      },
+      "beats": [
+        {
+          "vo": "Week one: pick one use case and agree what success looks like.",
+          "onscreen": "WEEK 1: DEFINE SUCCESS",
+          "visual": "Target appears",
+          "start": 4.7
+        },
+        {
+          "vo": "Weeks two and three: build it on your real data.",
+          "onscreen": "WEEKS 2-3: BUILD",
+          "visual": "Prototype assembles",
+          "start": 9.1
+        },
+        {
+          "vo": "Week four: test it on real cases with your experts.",
+          "onscreen": "WEEK 4: TEST",
+          "visual": "Checkmarks and crosses",
+          "start": 12.7
+        },
+        {
+          "vo": "Weeks five and six: decide. Go, or no-go.",
+          "onscreen": "WEEKS 5-6: DECIDE",
+          "visual": "Two doors",
+          "start": 16.4
+        },
+        {
+          "vo": "A no-go in six weeks isn't failure. It's money saved.",
+          "onscreen": "NO-GO = MONEY SAVED",
+          "visual": "Coins stay in wallet",
+          "start": 19.3
+        },
+        {
+          "vo": "This is how our Labs Prototype works.",
+          "onscreen": "OUR LABS PROTOTYPE",
+          "visual": "Zaiphr Labs card",
+          "start": 22.9
+        },
+        {
+          "vo": "Save this before your next AI pitch lands.",
+          "onscreen": "SAVE THE PLAN",
+          "visual": "End card",
+          "start": 25.4
+        }
+      ],
+      "seconds": 28.4,
+      "words": 78,
+      "notes": [
+        "Beat 1 takes 4.7s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "Beat(s) 1, 2 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.",
+        "Beats 2-4 have nothing concrete in them. Put a number, a name or a price in one of them.",
+        "Loops: the last beat repeats \"ai\" from the hook. Second watches are free reach.",
+        "Length is on target (28.4s against 30.0s)."
+      ]
+    },
+    {
+      "day": 29,
+      "pillar": "AI",
+      "type": "Opinion",
+      "format": "list",
+      "title": "3 AI mistakes to avoid in 2027",
+      "cta": "follow",
+      "sources": [],
+      "date": "2027-01-04",
+      "weekday": "Mon",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 2,
+          "name": "Negative Command",
+          "spoken": "Stop making these three AI mistakes this year.",
+          "onscreen": "STOP THESE 3",
+          "score": 86,
+          "verdict": "STRONG",
+          "weakest": "SPECIFICITY"
+        },
+        {
+          "formula": 19,
+          "name": "The Deadline",
+          "spoken": "Before 2027 gets busy, fix these three AI mistakes.",
+          "onscreen": "BEFORE 2027",
+          "score": 66,
+          "verdict": "OK",
+          "weakest": "ADDRESS"
+        },
+        {
+          "formula": 11,
+          "name": "Numbered With A Favourite",
+          "spoken": "Three AI mistakes businesses will make in 2027. The third is the expensive one.",
+          "onscreen": "3 AI MISTAKES IN 2027",
+          "score": 58,
+          "verdict": "OK",
+          "weakest": "ADDRESS"
+        }
+      ],
+      "hook": {
+        "formula": 2,
+        "name": "Negative Command",
+        "spoken": "Stop making these three AI mistakes this year.",
+        "onscreen": "STOP THESE 3",
+        "score": 86,
+        "verdict": "STRONG",
+        "weakest": "SPECIFICITY"
+      },
+      "beats": [
+        {
+          "vo": "One: buying tools before fixing the data they need.",
+          "onscreen": "1. TOOLS BEFORE DATA",
+          "visual": "Tool on empty shelf",
+          "start": 2.9
+        },
+        {
+          "vo": "Two: nobody owns the AI system after launch.",
+          "onscreen": "2. NO OWNER",
+          "visual": "Empty chair at dashboard",
+          "start": 6.2
+        },
+        {
+          "vo": "So it quietly gets worse, and nobody notices.",
+          "onscreen": "IT QUIETLY DECAYS",
+          "visual": "Graph drifts down",
+          "start": 9.1
+        },
+        {
+          "vo": "Three: never measuring what it actually saved.",
+          "onscreen": "3. NO MEASUREMENT",
+          "visual": "Blank scoreboard",
+          "start": 12.0
+        },
+        {
+          "vo": "That's the expensive one. You can't defend the budget.",
+          "onscreen": "CAN'T DEFEND BUDGET",
+          "visual": "Budget slashed",
+          "start": 14.6
+        },
+        {
+          "vo": "Fix these three and you're ahead of most companies.",
+          "onscreen": "FIX 3 = AHEAD",
+          "visual": "Arrow pulls ahead",
+          "start": 17.8
+        },
+        {
+          "vo": "Follow for the 2027 playbook tomorrow.",
+          "onscreen": "PLAYBOOK TOMORROW",
+          "visual": "End card",
+          "start": 21.1
+        }
+      ],
+      "seconds": 23.3,
+      "words": 64,
+      "notes": [
+        "Beat 1 has no number and no name in it. Hooks without something checkable are the ones that get scrolled.",
+        "Beats 1-3 have nothing concrete in them. Put a number, a name or a price in one of them.",
+        "No loop. The last beat shares no word with the hook, so the video ends flat. Echoing one word from beat 1 is the cheapest replay you get.",
+        "6.7s under target. Either add 18 words or shoot it short. Short is usually right."
+      ]
+    },
+    {
+      "day": 30,
+      "pillar": "AI",
+      "type": "Teach",
+      "format": "framework",
+      "title": "The 2027 AI playbook in 30 seconds",
+      "cta": "save",
+      "sources": [],
+      "date": "2027-01-05",
+      "weekday": "Tue",
+      "time": "8:30 AM IST",
+      "hooks": [
+        {
+          "formula": 24,
+          "name": "The Reveal",
+          "spoken": "5 steps. 30 seconds. Your whole 2027 AI plan. Don't lose it.",
+          "onscreen": "YOUR 2027 AI PLAN",
+          "score": 100,
+          "verdict": "STRONG",
+          "weakest": "LENGTH"
+        },
+        {
+          "formula": 9,
+          "name": "The Steal",
+          "spoken": "Steal our 2027 AI playbook. Five steps.",
+          "onscreen": "STEAL THE PLAYBOOK",
+          "score": 57,
+          "verdict": "OK",
+          "weakest": "STAKES"
+        },
+        {
+          "formula": 26,
+          "name": "The Superlative",
+          "spoken": "The fastest way to get real value from AI in 2027 fits in thirty seconds.",
+          "onscreen": "2027 PLAYBOOK, 30 SEC",
+          "score": 38,
+          "verdict": "WEAK",
+          "weakest": "STAKES"
+        }
+      ],
+      "hook": {
+        "formula": 24,
+        "name": "The Reveal",
+        "spoken": "5 steps. 30 seconds. Your whole 2027 AI plan. Don't lose it.",
+        "onscreen": "YOUR 2027 AI PLAN",
+        "score": 100,
+        "verdict": "STRONG",
+        "weakest": "LENGTH"
+      },
+      "beats": [
+        {
+          "vo": "Step one: filter. Volume, data, cost of error.",
+          "onscreen": "1. FILTER",
+          "visual": "Funnel from day 1",
+          "start": 4.4
+        },
+        {
+          "vo": "Step two: pick one workflow and map it.",
+          "onscreen": "2. ONE WORKFLOW",
+          "visual": "Mapped steps",
+          "start": 7.3
+        },
+        {
+          "vo": "Step three: set the scoreboard before you build.",
+          "onscreen": "3. SCOREBOARD",
+          "visual": "Three numbers",
+          "start": 10.2
+        },
+        {
+          "vo": "Step four: a six-week pilot with a verdict.",
+          "onscreen": "4. 6-WEEK PILOT",
+          "visual": "Go or no-go",
+          "start": 13.1
+        },
+        {
+          "vo": "Step five: scale what works. Kill what doesn't.",
+          "onscreen": "5. SCALE OR KILL",
+          "visual": "One path grows",
+          "start": 16.0
+        },
+        {
+          "vo": "That's the whole playbook. Save it for January.",
+          "onscreen": "SAVE FOR JANUARY",
+          "visual": "All five stacked",
+          "start": 18.9
+        }
+      ],
+      "seconds": 21.8,
+      "words": 60,
+      "notes": [
+        "Beat 1 takes 4.4s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.",
+        "Beat(s) 1 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.",
+        "Beats 3-5 have nothing concrete in them. Put a number, a name or a price in one of them.",
+        "Loops: the last beat repeats \"whole\" from the hook. Second watches are free reach.",
+        "8.2s under target. Either add 22 words or shoot it short. Short is usually right."
+      ]
+    }
+  ],
+  "carousels": [
+    {
+      "day": 6,
+      "title": "The AI opportunity filter",
+      "from_day": 1,
+      "slides": [
+        "Most AI projects fail before code. Here's the filter.",
+        "1. Does it happen 50+ times a week?",
+        "2. Is the data in one place?",
+        "3. What does a mistake cost?",
+        "Low risk: automate fully",
+        "High risk: human approves",
+        "Save this for your next AI meeting"
+      ],
+      "date": "2026-12-12",
+      "weekday": "Sat",
+      "time": "10:00 AM IST"
+    },
+    {
+      "day": 13,
+      "title": "Growth is four loops",
+      "from_day": 8,
+      "slides": [
+        "Marketing doesn't grow companies. Loops do.",
+        "Acquire",
+        "Activate",
+        "Retain",
+        "Refer",
+        "Find your leakiest loop",
+        "Fix one loop per quarter"
+      ],
+      "date": "2026-12-19",
+      "weekday": "Sat",
+      "time": "10:00 AM IST"
+    },
+    {
+      "day": 20,
+      "title": "Steal this operating rhythm",
+      "from_day": 15,
+      "slides": [
+        "Replace half your meetings with a rhythm",
+        "Weekly: 30 min, 5 numbers, 1 decision",
+        "Monthly: what we learned, what we stop",
+        "Quarterly: 3 priorities, not 7",
+        "Let AI prep the numbers",
+        "Meetings become decisions"
+      ],
+      "date": "2026-12-26",
+      "weekday": "Sat",
+      "time": "10:00 AM IST"
+    },
+    {
+      "day": 27,
+      "title": "AI agent or automation? Cheat sheet",
+      "from_day": 25,
+      "slides": [
+        "Agent or automation?",
+        "Automation: same input, same steps",
+        "Agent: messy input, decides next step",
+        "Fixed format → automate",
+        "Messy input → agent",
+        "Best systems use both",
+        "Rules first, judgement where needed"
+      ],
+      "date": "2027-01-02",
+      "weekday": "Sat",
+      "time": "10:00 AM IST"
+    }
+  ]
+}

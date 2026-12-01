@@ -1,0 +1,905 @@
+{
+ "season": 2,
+ "day": 22,
+ "date": "2027-01-27",
+ "title": "5 mistakes that kill AI chatbots",
+ "pillar": "From the labs",
+ "pillarKey": "LABS",
+ "hook": "WHY CHATBOTS FAIL",
+ "promise": "#5 quietly loses customers",
+ "chapters": 5,
+ "duration": 50.296,
+ "audio": "audio/s2-22.wav",
+ "scenes": [
+  {
+   "kind": "hook",
+   "start": 0.0,
+   "end": 4.898,
+   "text": "WHY CHATBOTS FAIL",
+   "words": [
+    {
+     "w": "Most",
+     "s": 0.15,
+     "e": 0.477
+    },
+    {
+     "w": "AI",
+     "s": 0.477,
+     "e": 0.695
+    },
+    {
+     "w": "chatbots",
+     "s": 0.695,
+     "e": 1.241
+    },
+    {
+     "w": "on",
+     "s": 1.241,
+     "e": 1.459
+    },
+    {
+     "w": "business",
+     "s": 1.459,
+     "e": 2.005
+    },
+    {
+     "w": "websites",
+     "s": 2.005,
+     "e": 2.55
+    },
+    {
+     "w": "fail",
+     "s": 2.55,
+     "e": 2.877
+    },
+    {
+     "w": "for",
+     "s": 2.877,
+     "e": 3.15
+    },
+    {
+     "w": "the",
+     "s": 3.15,
+     "e": 3.423
+    },
+    {
+     "w": "same",
+     "s": 3.423,
+     "e": 3.75
+    },
+    {
+     "w": "five",
+     "s": 3.75,
+     "e": 4.077
+    },
+    {
+     "w": "reasons.",
+     "s": 4.077,
+     "e": 4.568
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 4.898,
+   "end": 8.593,
+   "text": "1. WRONG SOURCE",
+   "viz": {
+    "m": "check",
+    "items": [
+     "Answers from the internet",
+     "Never updated",
+     "Hides the human",
+     "Email before answers",
+     "Nobody reads the chats"
+    ],
+    "flag": [
+     0
+    ]
+   },
+   "ch": 1,
+   "words": [
+    {
+     "w": "One.",
+     "s": 5.018,
+     "e": 5.263
+    },
+    {
+     "w": "It",
+     "s": 5.263,
+     "e": 5.458
+    },
+    {
+     "w": "answers",
+     "s": 5.458,
+     "e": 5.898
+    },
+    {
+     "w": "from",
+     "s": 5.898,
+     "e": 6.191
+    },
+    {
+     "w": "the",
+     "s": 6.191,
+     "e": 6.436
+    },
+    {
+     "w": "internet,",
+     "s": 6.436,
+     "e": 6.925
+    },
+    {
+     "w": "not",
+     "s": 6.925,
+     "e": 7.169
+    },
+    {
+     "w": "from",
+     "s": 7.169,
+     "e": 7.462
+    },
+    {
+     "w": "your",
+     "s": 7.462,
+     "e": 7.756
+    },
+    {
+     "w": "documents.",
+     "s": 7.756,
+     "e": 8.293
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 8.593,
+   "end": 12.272,
+   "text": "2. NEVER UPDATED",
+   "viz": {
+    "m": "check",
+    "items": [
+     "Answers from the internet",
+     "Never updated",
+     "Hides the human",
+     "Email before answers",
+     "Nobody reads the chats"
+    ],
+    "flag": [
+     0,
+     1
+    ]
+   },
+   "ch": 2,
+   "words": [
+    {
+     "w": "Two.",
+     "s": 8.713,
+     "e": 8.976
+    },
+    {
+     "w": "Nobody",
+     "s": 8.976,
+     "e": 9.397
+    },
+    {
+     "w": "updates",
+     "s": 9.397,
+     "e": 9.87
+    },
+    {
+     "w": "it",
+     "s": 9.87,
+     "e": 10.08
+    },
+    {
+     "w": "when",
+     "s": 10.08,
+     "e": 10.395
+    },
+    {
+     "w": "prices",
+     "s": 10.395,
+     "e": 10.816
+    },
+    {
+     "w": "or",
+     "s": 10.816,
+     "e": 11.026
+    },
+    {
+     "w": "policies",
+     "s": 11.026,
+     "e": 11.552
+    },
+    {
+     "w": "change.",
+     "s": 11.552,
+     "e": 11.972
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 12.272,
+   "end": 15.937,
+   "text": "3. HIDES THE HUMAN",
+   "viz": {
+    "m": "check",
+    "items": [
+     "Answers from the internet",
+     "Never updated",
+     "Hides the human",
+     "Email before answers",
+     "Nobody reads the chats"
+    ],
+    "flag": [
+     0,
+     1,
+     2
+    ]
+   },
+   "ch": 3,
+   "words": [
+    {
+     "w": "Three.",
+     "s": 12.392,
+     "e": 12.736
+    },
+    {
+     "w": "It",
+     "s": 12.736,
+     "e": 12.933
+    },
+    {
+     "w": "hides",
+     "s": 12.933,
+     "e": 13.277
+    },
+    {
+     "w": "the",
+     "s": 13.277,
+     "e": 13.523
+    },
+    {
+     "w": "human.",
+     "s": 13.523,
+     "e": 13.867
+    },
+    {
+     "w": "Customers",
+     "s": 13.867,
+     "e": 14.408
+    },
+    {
+     "w": "get",
+     "s": 14.408,
+     "e": 14.654
+    },
+    {
+     "w": "stuck",
+     "s": 14.654,
+     "e": 14.998
+    },
+    {
+     "w": "in",
+     "s": 14.998,
+     "e": 15.195
+    },
+    {
+     "w": "a",
+     "s": 15.195,
+     "e": 15.342
+    },
+    {
+     "w": "loop.",
+     "s": 15.342,
+     "e": 15.637
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 15.937,
+   "end": 19.214,
+   "text": "4. EMAIL FIRST",
+   "viz": {
+    "m": "check",
+    "items": [
+     "Answers from the internet",
+     "Never updated",
+     "Hides the human",
+     "Email before answers",
+     "Nobody reads the chats"
+    ],
+    "flag": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   "ch": 4,
+   "words": [
+    {
+     "w": "Four.",
+     "s": 16.057,
+     "e": 16.329
+    },
+    {
+     "w": "It",
+     "s": 16.329,
+     "e": 16.511
+    },
+    {
+     "w": "asks",
+     "s": 16.511,
+     "e": 16.783
+    },
+    {
+     "w": "for",
+     "s": 16.783,
+     "e": 17.01
+    },
+    {
+     "w": "an",
+     "s": 17.01,
+     "e": 17.191
+    },
+    {
+     "w": "email",
+     "s": 17.191,
+     "e": 17.508
+    },
+    {
+     "w": "before",
+     "s": 17.508,
+     "e": 17.871
+    },
+    {
+     "w": "it",
+     "s": 17.871,
+     "e": 18.053
+    },
+    {
+     "w": "answers",
+     "s": 18.053,
+     "e": 18.461
+    },
+    {
+     "w": "anything.",
+     "s": 18.461,
+     "e": 18.914
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 19.214,
+   "end": 26.143,
+   "text": "5. NOBODY READS IT",
+   "viz": {
+    "m": "check",
+    "items": [
+     "Answers from the internet",
+     "Never updated",
+     "Hides the human",
+     "Email before answers",
+     "Nobody reads the chats"
+    ],
+    "flag": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "ch": 5,
+   "words": [
+    {
+     "w": "Five.",
+     "s": 19.334,
+     "e": 19.683
+    },
+    {
+     "w": "Nobody",
+     "s": 19.683,
+     "e": 20.148
+    },
+    {
+     "w": "reads",
+     "s": 20.148,
+     "e": 20.555
+    },
+    {
+     "w": "the",
+     "s": 20.555,
+     "e": 20.846
+    },
+    {
+     "w": "conversations.",
+     "s": 20.846,
+     "e": 21.718
+    },
+    {
+     "w": "The",
+     "s": 21.718,
+     "e": 22.009
+    },
+    {
+     "w": "same",
+     "s": 22.009,
+     "e": 22.358
+    },
+    {
+     "w": "failure",
+     "s": 22.358,
+     "e": 22.881
+    },
+    {
+     "w": "repeats",
+     "s": 22.881,
+     "e": 23.404
+    },
+    {
+     "w": "every",
+     "s": 23.404,
+     "e": 23.811
+    },
+    {
+     "w": "day,",
+     "s": 23.811,
+     "e": 24.102
+    },
+    {
+     "w": "and",
+     "s": 24.102,
+     "e": 24.393
+    },
+    {
+     "w": "customers",
+     "s": 24.393,
+     "e": 25.032
+    },
+    {
+     "w": "quietly",
+     "s": 25.032,
+     "e": 25.555
+    },
+    {
+     "w": "leave.",
+     "s": 25.555,
+     "e": 25.963
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 26.143,
+   "end": 32.928,
+   "text": "HOW IT GOES WRONG",
+   "viz": {
+    "m": "phone",
+    "app": "Website chat",
+    "msgs": [
+     [
+      "in",
+      "What's your refund window?"
+     ],
+     [
+      "out",
+      "Our refund window is 60 days."
+     ],
+     [
+      "in",
+      "Can I talk to someone?"
+     ],
+     [
+      "out",
+      "I can help! What's your refund question?"
+     ]
+    ]
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "Here's",
+     "s": 26.263,
+     "e": 26.641
+    },
+    {
+     "w": "how",
+     "s": 26.641,
+     "e": 26.911
+    },
+    {
+     "w": "it",
+     "s": 26.911,
+     "e": 27.127
+    },
+    {
+     "w": "goes",
+     "s": 27.127,
+     "e": 27.452
+    },
+    {
+     "w": "wrong.",
+     "s": 27.452,
+     "e": 27.83
+    },
+    {
+     "w": "A",
+     "s": 27.83,
+     "e": 27.992
+    },
+    {
+     "w": "customer",
+     "s": 27.992,
+     "e": 28.533
+    },
+    {
+     "w": "asks",
+     "s": 28.533,
+     "e": 28.857
+    },
+    {
+     "w": "about",
+     "s": 28.857,
+     "e": 29.235
+    },
+    {
+     "w": "refunds,",
+     "s": 29.235,
+     "e": 29.722
+    },
+    {
+     "w": "gets",
+     "s": 29.722,
+     "e": 30.046
+    },
+    {
+     "w": "last",
+     "s": 30.046,
+     "e": 30.37
+    },
+    {
+     "w": "year's",
+     "s": 30.37,
+     "e": 30.748
+    },
+    {
+     "w": "policy,",
+     "s": 30.748,
+     "e": 31.181
+    },
+    {
+     "w": "and",
+     "s": 31.181,
+     "e": 31.451
+    },
+    {
+     "w": "can't",
+     "s": 31.451,
+     "e": 31.775
+    },
+    {
+     "w": "reach",
+     "s": 31.775,
+     "e": 32.154
+    },
+    {
+     "w": "a",
+     "s": 32.154,
+     "e": 32.316
+    },
+    {
+     "w": "person.",
+     "s": 32.316,
+     "e": 32.748
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 32.928,
+   "end": 35.588,
+   "text": "FIX: YOUR DOCS ONLY",
+   "viz": {
+    "m": "rules",
+    "items": [
+     "Your documents only",
+     "Monthly content check",
+     "Visible 'talk to a person'",
+     "Weekly chat review"
+    ],
+    "active": 0
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "The",
+     "s": 33.048,
+     "e": 33.31
+    },
+    {
+     "w": "fix",
+     "s": 33.31,
+     "e": 33.573
+    },
+    {
+     "w": "is",
+     "s": 33.573,
+     "e": 33.782
+    },
+    {
+     "w": "simple.",
+     "s": 33.782,
+     "e": 34.202
+    },
+    {
+     "w": "Your",
+     "s": 34.202,
+     "e": 34.517
+    },
+    {
+     "w": "documents",
+     "s": 34.517,
+     "e": 35.094
+    },
+    {
+     "w": "only.",
+     "s": 35.094,
+     "e": 35.408
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 35.588,
+   "end": 41.737,
+   "text": "FIX THE REST",
+   "viz": {
+    "m": "rules",
+    "items": [
+     "Your documents only",
+     "Monthly content check",
+     "Visible 'talk to a person'",
+     "Weekly chat review"
+    ],
+    "active": 3
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "A",
+     "s": 35.708,
+     "e": 35.868
+    },
+    {
+     "w": "monthly",
+     "s": 35.868,
+     "e": 36.346
+    },
+    {
+     "w": "content",
+     "s": 36.346,
+     "e": 36.825
+    },
+    {
+     "w": "check.",
+     "s": 36.825,
+     "e": 37.197
+    },
+    {
+     "w": "A",
+     "s": 37.197,
+     "e": 37.357
+    },
+    {
+     "w": "visible",
+     "s": 37.357,
+     "e": 37.835
+    },
+    {
+     "w": "talk",
+     "s": 37.835,
+     "e": 38.154
+    },
+    {
+     "w": "to",
+     "s": 38.154,
+     "e": 38.367
+    },
+    {
+     "w": "a",
+     "s": 38.367,
+     "e": 38.526
+    },
+    {
+     "w": "person",
+     "s": 38.526,
+     "e": 38.952
+    },
+    {
+     "w": "button.",
+     "s": 38.952,
+     "e": 39.377
+    },
+    {
+     "w": "And",
+     "s": 39.377,
+     "e": 39.643
+    },
+    {
+     "w": "a",
+     "s": 39.643,
+     "e": 39.803
+    },
+    {
+     "w": "weekly",
+     "s": 39.803,
+     "e": 40.228
+    },
+    {
+     "w": "review",
+     "s": 40.228,
+     "e": 40.653
+    },
+    {
+     "w": "of",
+     "s": 40.653,
+     "e": 40.866
+    },
+    {
+     "w": "real",
+     "s": 40.866,
+     "e": 41.185
+    },
+    {
+     "w": "chats.",
+     "s": 41.185,
+     "e": 41.557
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 41.737,
+   "end": 46.229,
+   "text": "FROM LOSING TO EARNING TRUST",
+   "viz": {
+    "m": "curve",
+    "label": "Trust after the fixes"
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "Do",
+     "s": 41.857,
+     "e": 42.027
+    },
+    {
+     "w": "these",
+     "s": 42.027,
+     "e": 42.325
+    },
+    {
+     "w": "four",
+     "s": 42.325,
+     "e": 42.581
+    },
+    {
+     "w": "things,",
+     "s": 42.581,
+     "e": 42.921
+    },
+    {
+     "w": "and",
+     "s": 42.921,
+     "e": 43.134
+    },
+    {
+     "w": "the",
+     "s": 43.134,
+     "e": 43.346
+    },
+    {
+     "w": "same",
+     "s": 43.346,
+     "e": 43.602
+    },
+    {
+     "w": "bot",
+     "s": 43.602,
+     "e": 43.814
+    },
+    {
+     "w": "starts",
+     "s": 43.814,
+     "e": 44.155
+    },
+    {
+     "w": "earning",
+     "s": 44.155,
+     "e": 44.538
+    },
+    {
+     "w": "trust",
+     "s": 44.538,
+     "e": 44.836
+    },
+    {
+     "w": "instead",
+     "s": 44.836,
+     "e": 45.218
+    },
+    {
+     "w": "of",
+     "s": 45.218,
+     "e": 45.389
+    },
+    {
+     "w": "losing",
+     "s": 45.389,
+     "e": 45.729
+    },
+    {
+     "w": "it.",
+     "s": 45.729,
+     "e": 45.899
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 46.229,
+   "end": 50.296,
+   "text": "",
+   "viz": {
+    "m": "end",
+    "cta": "Share with your web team",
+    "kind": "share"
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "Share",
+     "s": 46.349,
+     "e": 46.627
+    },
+    {
+     "w": "this",
+     "s": 46.627,
+     "e": 46.866
+    },
+    {
+     "w": "with",
+     "s": 46.866,
+     "e": 47.104
+    },
+    {
+     "w": "whoever",
+     "s": 47.104,
+     "e": 47.462
+    },
+    {
+     "w": "runs",
+     "s": 47.462,
+     "e": 47.7
+    },
+    {
+     "w": "your",
+     "s": 47.7,
+     "e": 47.938
+    },
+    {
+     "w": "website.",
+     "s": 47.938,
+     "e": 48.296
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

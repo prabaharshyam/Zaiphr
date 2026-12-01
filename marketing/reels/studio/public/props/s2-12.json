@@ -1,0 +1,980 @@
+{
+ "season": 2,
+ "day": 12,
+ "date": "2027-01-17",
+ "title": "5 signs your business is ready for AI",
+ "pillar": "AI leverage",
+ "pillarKey": "AI",
+ "hook": "READY FOR AI? 5 SIGNS",
+ "promise": "No #2? Stop here.",
+ "chapters": 5,
+ "duration": 52.684,
+ "audio": "audio/s2-12.wav",
+ "scenes": [
+  {
+   "kind": "hook",
+   "start": 0.0,
+   "end": 4.471,
+   "text": "READY FOR AI? 5 SIGNS",
+   "words": [
+    {
+     "w": "Not",
+     "s": 0.15,
+     "e": 0.409
+    },
+    {
+     "w": "every",
+     "s": 0.409,
+     "e": 0.772
+    },
+    {
+     "w": "business",
+     "s": 0.772,
+     "e": 1.29
+    },
+    {
+     "w": "is",
+     "s": 1.29,
+     "e": 1.498
+    },
+    {
+     "w": "ready",
+     "s": 1.498,
+     "e": 1.861
+    },
+    {
+     "w": "for",
+     "s": 1.861,
+     "e": 2.12
+    },
+    {
+     "w": "AI.",
+     "s": 2.12,
+     "e": 2.327
+    },
+    {
+     "w": "Here",
+     "s": 2.327,
+     "e": 2.638
+    },
+    {
+     "w": "are",
+     "s": 2.638,
+     "e": 2.897
+    },
+    {
+     "w": "five",
+     "s": 2.897,
+     "e": 3.208
+    },
+    {
+     "w": "signs",
+     "s": 3.208,
+     "e": 3.571
+    },
+    {
+     "w": "yours",
+     "s": 3.571,
+     "e": 3.934
+    },
+    {
+     "w": "is.",
+     "s": 3.934,
+     "e": 4.141
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 4.471,
+   "end": 9.191,
+   "text": "TRUE TODAY?",
+   "viz": {
+    "m": "slam",
+    "text": "TRUE TODAY?"
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "Answer",
+     "s": 4.591,
+     "e": 5.006
+    },
+    {
+     "w": "honestly.",
+     "s": 5.006,
+     "e": 5.524
+    },
+    {
+     "w": "Tick",
+     "s": 5.524,
+     "e": 5.835
+    },
+    {
+     "w": "each",
+     "s": 5.835,
+     "e": 6.146
+    },
+    {
+     "w": "one",
+     "s": 6.146,
+     "e": 6.405
+    },
+    {
+     "w": "only",
+     "s": 6.405,
+     "e": 6.715
+    },
+    {
+     "w": "if",
+     "s": 6.715,
+     "e": 6.923
+    },
+    {
+     "w": "it's",
+     "s": 6.923,
+     "e": 7.182
+    },
+    {
+     "w": "true",
+     "s": 7.182,
+     "e": 7.493
+    },
+    {
+     "w": "today,",
+     "s": 7.493,
+     "e": 7.855
+    },
+    {
+     "w": "not",
+     "s": 7.855,
+     "e": 8.114
+    },
+    {
+     "w": "next",
+     "s": 8.114,
+     "e": 8.425
+    },
+    {
+     "w": "quarter.",
+     "s": 8.425,
+     "e": 8.891
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 9.191,
+   "end": 12.771,
+   "text": "1. HIGH VOLUME",
+   "viz": {
+    "m": "check",
+    "items": [
+     "Task repeats 50+ times a week",
+     "Data is digital, in one place",
+     "Good result fits one sentence",
+     "Someone owns the process",
+     "You know today's cost"
+    ],
+    "done": 1
+   },
+   "ch": 1,
+   "words": [
+    {
+     "w": "One.",
+     "s": 9.311,
+     "e": 9.544
+    },
+    {
+     "w": "You",
+     "s": 9.544,
+     "e": 9.776
+    },
+    {
+     "w": "repeat",
+     "s": 9.776,
+     "e": 10.148
+    },
+    {
+     "w": "the",
+     "s": 10.148,
+     "e": 10.38
+    },
+    {
+     "w": "same",
+     "s": 10.38,
+     "e": 10.659
+    },
+    {
+     "w": "task",
+     "s": 10.659,
+     "e": 10.938
+    },
+    {
+     "w": "fifty",
+     "s": 10.938,
+     "e": 11.263
+    },
+    {
+     "w": "times",
+     "s": 11.263,
+     "e": 11.588
+    },
+    {
+     "w": "a",
+     "s": 11.588,
+     "e": 11.728
+    },
+    {
+     "w": "week",
+     "s": 11.728,
+     "e": 12.007
+    },
+    {
+     "w": "or",
+     "s": 12.007,
+     "e": 12.193
+    },
+    {
+     "w": "more.",
+     "s": 12.193,
+     "e": 12.471
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 12.771,
+   "end": 18.784,
+   "text": "2. DATA IN ONE PLACE",
+   "viz": {
+    "m": "check",
+    "items": [
+     "Task repeats 50+ times a week",
+     "Data is digital, in one place",
+     "Good result fits one sentence",
+     "Someone owns the process",
+     "You know today's cost"
+    ],
+    "done": 2
+   },
+   "ch": 2,
+   "words": [
+    {
+     "w": "Two.",
+     "s": 12.891,
+     "e": 13.16
+    },
+    {
+     "w": "The",
+     "s": 13.16,
+     "e": 13.429
+    },
+    {
+     "w": "data",
+     "s": 13.429,
+     "e": 13.752
+    },
+    {
+     "w": "that",
+     "s": 13.752,
+     "e": 14.074
+    },
+    {
+     "w": "task",
+     "s": 14.074,
+     "e": 14.397
+    },
+    {
+     "w": "needs",
+     "s": 14.397,
+     "e": 14.773
+    },
+    {
+     "w": "is",
+     "s": 14.773,
+     "e": 14.988
+    },
+    {
+     "w": "already",
+     "s": 14.988,
+     "e": 15.472
+    },
+    {
+     "w": "digital,",
+     "s": 15.472,
+     "e": 15.956
+    },
+    {
+     "w": "and",
+     "s": 15.956,
+     "e": 16.225
+    },
+    {
+     "w": "in",
+     "s": 16.225,
+     "e": 16.44
+    },
+    {
+     "w": "one",
+     "s": 16.44,
+     "e": 16.709
+    },
+    {
+     "w": "place.",
+     "s": 16.709,
+     "e": 17.085
+    },
+    {
+     "w": "Without",
+     "s": 17.085,
+     "e": 17.569
+    },
+    {
+     "w": "this",
+     "s": 17.569,
+     "e": 17.892
+    },
+    {
+     "w": "one,",
+     "s": 17.892,
+     "e": 18.161
+    },
+    {
+     "w": "stop.",
+     "s": 18.161,
+     "e": 18.483
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 18.784,
+   "end": 21.945,
+   "text": "3. CLEAR GOOD RESULT",
+   "viz": {
+    "m": "check",
+    "items": [
+     "Task repeats 50+ times a week",
+     "Data is digital, in one place",
+     "Good result fits one sentence",
+     "Someone owns the process",
+     "You know today's cost"
+    ],
+    "done": 3
+   },
+   "ch": 3,
+   "words": [
+    {
+     "w": "Three.",
+     "s": 18.904,
+     "e": 19.208
+    },
+    {
+     "w": "You",
+     "s": 19.208,
+     "e": 19.426
+    },
+    {
+     "w": "can",
+     "s": 19.426,
+     "e": 19.643
+    },
+    {
+     "w": "describe",
+     "s": 19.643,
+     "e": 20.078
+    },
+    {
+     "w": "a",
+     "s": 20.078,
+     "e": 20.209
+    },
+    {
+     "w": "good",
+     "s": 20.209,
+     "e": 20.47
+    },
+    {
+     "w": "result",
+     "s": 20.47,
+     "e": 20.818
+    },
+    {
+     "w": "in",
+     "s": 20.818,
+     "e": 20.992
+    },
+    {
+     "w": "one",
+     "s": 20.992,
+     "e": 21.21
+    },
+    {
+     "w": "sentence.",
+     "s": 21.21,
+     "e": 21.645
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 21.945,
+   "end": 26.211,
+   "text": "4. AN OWNER",
+   "viz": {
+    "m": "check",
+    "items": [
+     "Task repeats 50+ times a week",
+     "Data is digital, in one place",
+     "Good result fits one sentence",
+     "Someone owns the process",
+     "You know today's cost"
+    ],
+    "done": 4
+   },
+   "ch": 4,
+   "words": [
+    {
+     "w": "Four.",
+     "s": 22.065,
+     "e": 22.357
+    },
+    {
+     "w": "Someone",
+     "s": 22.357,
+     "e": 22.795
+    },
+    {
+     "w": "owns",
+     "s": 22.795,
+     "e": 23.087
+    },
+    {
+     "w": "the",
+     "s": 23.087,
+     "e": 23.33
+    },
+    {
+     "w": "process,",
+     "s": 23.33,
+     "e": 23.769
+    },
+    {
+     "w": "and",
+     "s": 23.769,
+     "e": 24.012
+    },
+    {
+     "w": "will",
+     "s": 24.012,
+     "e": 24.304
+    },
+    {
+     "w": "own",
+     "s": 24.304,
+     "e": 24.548
+    },
+    {
+     "w": "the",
+     "s": 24.548,
+     "e": 24.791
+    },
+    {
+     "w": "system",
+     "s": 24.791,
+     "e": 25.181
+    },
+    {
+     "w": "after",
+     "s": 25.181,
+     "e": 25.521
+    },
+    {
+     "w": "launch.",
+     "s": 25.521,
+     "e": 25.911
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 26.211,
+   "end": 30.109,
+   "text": "5. KNOWN COST",
+   "viz": {
+    "m": "check",
+    "items": [
+     "Task repeats 50+ times a week",
+     "Data is digital, in one place",
+     "Good result fits one sentence",
+     "Someone owns the process",
+     "You know today's cost"
+    ],
+    "done": 5
+   },
+   "ch": 5,
+   "words": [
+    {
+     "w": "Five.",
+     "s": 26.331,
+     "e": 26.623
+    },
+    {
+     "w": "You",
+     "s": 26.623,
+     "e": 26.866
+    },
+    {
+     "w": "know",
+     "s": 26.866,
+     "e": 27.158
+    },
+    {
+     "w": "what",
+     "s": 27.158,
+     "e": 27.449
+    },
+    {
+     "w": "the",
+     "s": 27.449,
+     "e": 27.692
+    },
+    {
+     "w": "task",
+     "s": 27.692,
+     "e": 27.984
+    },
+    {
+     "w": "costs",
+     "s": 27.984,
+     "e": 28.325
+    },
+    {
+     "w": "today,",
+     "s": 28.325,
+     "e": 28.665
+    },
+    {
+     "w": "in",
+     "s": 28.665,
+     "e": 28.86
+    },
+    {
+     "w": "hours",
+     "s": 28.86,
+     "e": 29.2
+    },
+    {
+     "w": "or",
+     "s": 29.2,
+     "e": 29.394
+    },
+    {
+     "w": "in",
+     "s": 29.394,
+     "e": 29.589
+    },
+    {
+     "w": "money.",
+     "s": 29.589,
+     "e": 29.929
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 30.109,
+   "end": 37.073,
+   "text": "EXAMPLE: CLINIC BOOKINGS",
+   "viz": {
+    "m": "check",
+    "items": [
+     "200 calls a week",
+     "Digital calendar",
+     "Booked = success",
+     "Front desk lead owns it",
+     "Staff hours known"
+    ],
+    "done": 5,
+    "eg": true
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "A",
+     "s": 30.229,
+     "e": 30.382
+    },
+    {
+     "w": "quick",
+     "s": 30.382,
+     "e": 30.738
+    },
+    {
+     "w": "example.",
+     "s": 30.738,
+     "e": 31.196
+    },
+    {
+     "w": "A",
+     "s": 31.196,
+     "e": 31.349
+    },
+    {
+     "w": "clinic",
+     "s": 31.349,
+     "e": 31.755
+    },
+    {
+     "w": "gets",
+     "s": 31.755,
+     "e": 32.061
+    },
+    {
+     "w": "two",
+     "s": 32.061,
+     "e": 32.315
+    },
+    {
+     "w": "hundred",
+     "s": 32.315,
+     "e": 32.773
+    },
+    {
+     "w": "booking",
+     "s": 32.773,
+     "e": 33.231
+    },
+    {
+     "w": "calls",
+     "s": 33.231,
+     "e": 33.587
+    },
+    {
+     "w": "a",
+     "s": 33.587,
+     "e": 33.739
+    },
+    {
+     "w": "week,",
+     "s": 33.739,
+     "e": 34.045
+    },
+    {
+     "w": "and",
+     "s": 34.045,
+     "e": 34.299
+    },
+    {
+     "w": "the",
+     "s": 34.299,
+     "e": 34.553
+    },
+    {
+     "w": "calendar",
+     "s": 34.553,
+     "e": 35.062
+    },
+    {
+     "w": "is",
+     "s": 35.062,
+     "e": 35.265
+    },
+    {
+     "w": "already",
+     "s": 35.265,
+     "e": 35.723
+    },
+    {
+     "w": "digital.",
+     "s": 35.723,
+     "e": 36.181
+    },
+    {
+     "w": "That's",
+     "s": 36.181,
+     "e": 36.537
+    },
+    {
+     "w": "ready.",
+     "s": 36.537,
+     "e": 36.893
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 37.073,
+   "end": 39.028,
+   "text": "3+ = START A PILOT",
+   "viz": {
+    "m": "gauge",
+    "label": "Ready",
+    "value": 0.8,
+    "text": "3 or more signs"
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "Three",
+     "s": 37.193,
+     "e": 37.534
+    },
+    {
+     "w": "or",
+     "s": 37.534,
+     "e": 37.729
+    },
+    {
+     "w": "more?",
+     "s": 37.729,
+     "e": 38.021
+    },
+    {
+     "w": "Start",
+     "s": 38.021,
+     "e": 38.361
+    },
+    {
+     "w": "a",
+     "s": 38.361,
+     "e": 38.507
+    },
+    {
+     "w": "pilot.",
+     "s": 38.507,
+     "e": 38.848
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 39.028,
+   "end": 41.6,
+   "text": "<3 = FIX PROCESS",
+   "viz": {
+    "m": "gauge",
+    "label": "Not yet",
+    "value": 0.3,
+    "text": "fewer than 3 signs"
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "Fewer",
+     "s": 39.148,
+     "e": 39.494
+    },
+    {
+     "w": "than",
+     "s": 39.494,
+     "e": 39.79
+    },
+    {
+     "w": "three?",
+     "s": 39.79,
+     "e": 40.136
+    },
+    {
+     "w": "Fix",
+     "s": 40.136,
+     "e": 40.383
+    },
+    {
+     "w": "the",
+     "s": 40.383,
+     "e": 40.63
+    },
+    {
+     "w": "process",
+     "s": 40.63,
+     "e": 41.075
+    },
+    {
+     "w": "first.",
+     "s": 41.075,
+     "e": 41.42
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 41.6,
+   "end": 44.792,
+   "text": "FASTER ≠ BETTER",
+   "viz": {
+    "m": "slam",
+    "text": "FASTER ≠ BETTER"
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "AI",
+     "s": 41.72,
+     "e": 41.947
+    },
+    {
+     "w": "makes",
+     "s": 41.947,
+     "e": 42.344
+    },
+    {
+     "w": "a",
+     "s": 42.344,
+     "e": 42.514
+    },
+    {
+     "w": "messy",
+     "s": 42.514,
+     "e": 42.911
+    },
+    {
+     "w": "process",
+     "s": 42.911,
+     "e": 43.421
+    },
+    {
+     "w": "faster.",
+     "s": 43.421,
+     "e": 43.875
+    },
+    {
+     "w": "Not",
+     "s": 43.875,
+     "e": 44.158
+    },
+    {
+     "w": "better.",
+     "s": 44.158,
+     "e": 44.612
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 44.792,
+   "end": 48.063,
+   "text": "START WITH 5 OUT OF 5",
+   "viz": {
+    "m": "gauge",
+    "label": "5 / 5",
+    "value": 1.0,
+    "text": "start here"
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "Then",
+     "s": 44.912,
+     "e": 45.172
+    },
+    {
+     "w": "start",
+     "s": 45.172,
+     "e": 45.476
+    },
+    {
+     "w": "with",
+     "s": 45.476,
+     "e": 45.737
+    },
+    {
+     "w": "the",
+     "s": 45.737,
+     "e": 45.954
+    },
+    {
+     "w": "task",
+     "s": 45.954,
+     "e": 46.214
+    },
+    {
+     "w": "that",
+     "s": 46.214,
+     "e": 46.474
+    },
+    {
+     "w": "scores",
+     "s": 46.474,
+     "e": 46.822
+    },
+    {
+     "w": "five",
+     "s": 46.822,
+     "e": 47.082
+    },
+    {
+     "w": "out",
+     "s": 47.082,
+     "e": 47.299
+    },
+    {
+     "w": "of",
+     "s": 47.299,
+     "e": 47.473
+    },
+    {
+     "w": "five.",
+     "s": 47.473,
+     "e": 47.733
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 48.063,
+   "end": 52.684,
+   "text": "",
+   "viz": {
+    "m": "end",
+    "cta": "Save the checklist",
+    "kind": "save"
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "Save",
+     "s": 48.183,
+     "e": 48.442
+    },
+    {
+     "w": "this",
+     "s": 48.442,
+     "e": 48.701
+    },
+    {
+     "w": "checklist",
+     "s": 48.701,
+     "e": 49.175
+    },
+    {
+     "w": "and",
+     "s": 49.175,
+     "e": 49.391
+    },
+    {
+     "w": "score",
+     "s": 49.391,
+     "e": 49.692
+    },
+    {
+     "w": "your",
+     "s": 49.692,
+     "e": 49.951
+    },
+    {
+     "w": "business",
+     "s": 49.951,
+     "e": 50.383
+    },
+    {
+     "w": "today.",
+     "s": 50.383,
+     "e": 50.684
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

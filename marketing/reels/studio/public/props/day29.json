@@ -1,0 +1,441 @@
+{
+ "day": 29,
+ "date": "2027-01-04",
+ "title": "3 AI mistakes to avoid in 2027",
+ "pillar": "AI leverage",
+ "pillarKey": "AI",
+ "hook": "STOP THESE 3",
+ "duration": 23.605,
+ "audio": "audio/day29.wav",
+ "scenes": [
+  {
+   "kind": "hook",
+   "start": 0.0,
+   "end": 2.75,
+   "text": "STOP THESE 3",
+   "words": [
+    {
+     "w": "Stop",
+     "s": 0.12,
+     "e": 0.394
+    },
+    {
+     "w": "making",
+     "s": 0.394,
+     "e": 0.76
+    },
+    {
+     "w": "these",
+     "s": 0.76,
+     "e": 1.081
+    },
+    {
+     "w": "three",
+     "s": 1.081,
+     "e": 1.401
+    },
+    {
+     "w": "AI",
+     "s": 1.401,
+     "e": 1.584
+    },
+    {
+     "w": "mistakes",
+     "s": 1.584,
+     "e": 2.041
+    },
+    {
+     "w": "this",
+     "s": 2.041,
+     "e": 2.316
+    },
+    {
+     "w": "year.",
+     "s": 2.316,
+     "e": 2.59
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 2.75,
+   "end": 5.586,
+   "text": "1. TOOLS BEFORE DATA",
+   "viz": {
+    "m": "list",
+    "items": [
+     "Tools before data",
+     "No owner",
+     "No measurement"
+    ],
+    "active": 0
+   },
+   "words": [
+    {
+     "w": "One:",
+     "s": 2.87,
+     "e": 3.097
+    },
+    {
+     "w": "buying",
+     "s": 3.097,
+     "e": 3.46
+    },
+    {
+     "w": "tools",
+     "s": 3.46,
+     "e": 3.777
+    },
+    {
+     "w": "before",
+     "s": 3.777,
+     "e": 4.14
+    },
+    {
+     "w": "fixing",
+     "s": 4.14,
+     "e": 4.503
+    },
+    {
+     "w": "the",
+     "s": 4.503,
+     "e": 4.73
+    },
+    {
+     "w": "data",
+     "s": 4.73,
+     "e": 5.002
+    },
+    {
+     "w": "they",
+     "s": 5.002,
+     "e": 5.274
+    },
+    {
+     "w": "need.",
+     "s": 5.274,
+     "e": 5.546
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 5.586,
+   "end": 8.503,
+   "text": "2. NO OWNER",
+   "viz": {
+    "m": "list",
+    "items": [
+     "Tools before data",
+     "No owner",
+     "No measurement"
+    ],
+    "active": 1
+   },
+   "words": [
+    {
+     "w": "Two:",
+     "s": 5.706,
+     "e": 5.976
+    },
+    {
+     "w": "nobody",
+     "s": 5.976,
+     "e": 6.409
+    },
+    {
+     "w": "owns",
+     "s": 6.409,
+     "e": 6.733
+    },
+    {
+     "w": "the",
+     "s": 6.733,
+     "e": 7.004
+    },
+    {
+     "w": "AI",
+     "s": 7.004,
+     "e": 7.22
+    },
+    {
+     "w": "system",
+     "s": 7.22,
+     "e": 7.652
+    },
+    {
+     "w": "after",
+     "s": 7.652,
+     "e": 8.031
+    },
+    {
+     "w": "launch.",
+     "s": 8.031,
+     "e": 8.463
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 8.503,
+   "end": 11.329,
+   "text": "IT QUIETLY DECAYS",
+   "viz": {
+    "m": "curve",
+    "label": "Quietly decays",
+    "down": true
+   },
+   "words": [
+    {
+     "w": "So",
+     "s": 8.623,
+     "e": 8.828
+    },
+    {
+     "w": "it",
+     "s": 8.828,
+     "e": 9.033
+    },
+    {
+     "w": "quietly",
+     "s": 9.033,
+     "e": 9.495
+    },
+    {
+     "w": "gets",
+     "s": 9.495,
+     "e": 9.802
+    },
+    {
+     "w": "worse,",
+     "s": 9.802,
+     "e": 10.161
+    },
+    {
+     "w": "and",
+     "s": 10.161,
+     "e": 10.417
+    },
+    {
+     "w": "nobody",
+     "s": 10.417,
+     "e": 10.827
+    },
+    {
+     "w": "notices.",
+     "s": 10.827,
+     "e": 11.289
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 11.329,
+   "end": 13.731,
+   "text": "3. NO MEASUREMENT",
+   "viz": {
+    "m": "list",
+    "items": [
+     "Tools before data",
+     "No owner",
+     "No measurement"
+    ],
+    "active": 2
+   },
+   "words": [
+    {
+     "w": "Three:",
+     "s": 11.449,
+     "e": 11.751
+    },
+    {
+     "w": "never",
+     "s": 11.751,
+     "e": 12.052
+    },
+    {
+     "w": "measuring",
+     "s": 12.052,
+     "e": 12.527
+    },
+    {
+     "w": "what",
+     "s": 12.527,
+     "e": 12.785
+    },
+    {
+     "w": "it",
+     "s": 12.785,
+     "e": 12.958
+    },
+    {
+     "w": "actually",
+     "s": 12.958,
+     "e": 13.389
+    },
+    {
+     "w": "saved.",
+     "s": 13.389,
+     "e": 13.691
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 13.731,
+   "end": 16.592,
+   "text": "CAN'T DEFEND BUDGET",
+   "viz": {
+    "m": "strike",
+    "text": "AI budget"
+   },
+   "words": [
+    {
+     "w": "That's",
+     "s": 13.851,
+     "e": 14.166
+    },
+    {
+     "w": "the",
+     "s": 14.166,
+     "e": 14.391
+    },
+    {
+     "w": "expensive",
+     "s": 14.391,
+     "e": 14.886
+    },
+    {
+     "w": "one.",
+     "s": 14.886,
+     "e": 15.111
+    },
+    {
+     "w": "You",
+     "s": 15.111,
+     "e": 15.336
+    },
+    {
+     "w": "can't",
+     "s": 15.336,
+     "e": 15.606
+    },
+    {
+     "w": "defend",
+     "s": 15.606,
+     "e": 15.967
+    },
+    {
+     "w": "the",
+     "s": 15.967,
+     "e": 16.192
+    },
+    {
+     "w": "budget.",
+     "s": 16.192,
+     "e": 16.552
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 16.592,
+   "end": 19.08,
+   "text": "FIX 3 = AHEAD",
+   "viz": {
+    "m": "curve",
+    "label": "Ahead of most companies"
+   },
+   "words": [
+    {
+     "w": "Fix",
+     "s": 16.712,
+     "e": 16.902
+    },
+    {
+     "w": "these",
+     "s": 16.902,
+     "e": 17.169
+    },
+    {
+     "w": "three",
+     "s": 17.169,
+     "e": 17.436
+    },
+    {
+     "w": "and",
+     "s": 17.436,
+     "e": 17.626
+    },
+    {
+     "w": "you're",
+     "s": 17.626,
+     "e": 17.893
+    },
+    {
+     "w": "ahead",
+     "s": 17.893,
+     "e": 18.16
+    },
+    {
+     "w": "of",
+     "s": 18.16,
+     "e": 18.312
+    },
+    {
+     "w": "most",
+     "s": 18.312,
+     "e": 18.541
+    },
+    {
+     "w": "companies.",
+     "s": 18.541,
+     "e": 18.96
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 19.08,
+   "end": 23.605,
+   "text": "PLAYBOOK TOMORROW",
+   "viz": {
+    "m": "end",
+    "cta": "Playbook tomorrow"
+   },
+   "words": [
+    {
+     "w": "Follow",
+     "s": 19.2,
+     "e": 19.71
+    },
+    {
+     "w": "for",
+     "s": 19.71,
+     "e": 20.029
+    },
+    {
+     "w": "the",
+     "s": 20.029,
+     "e": 20.347
+    },
+    {
+     "w": "2027",
+     "s": 20.347,
+     "e": 20.73
+    },
+    {
+     "w": "playbook",
+     "s": 20.73,
+     "e": 21.368
+    },
+    {
+     "w": "tomorrow.",
+     "s": 21.368,
+     "e": 22.005
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

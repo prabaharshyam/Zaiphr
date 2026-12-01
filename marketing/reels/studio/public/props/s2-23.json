@@ -1,0 +1,1103 @@
+{
+ "season": 2,
+ "day": 23,
+ "date": "2027-01-28",
+ "title": "The one-sentence positioning template",
+ "pillar": "Growth systems",
+ "pillarKey": "GROWTH",
+ "hook": "THE POSITIONING TEMPLATE",
+ "promise": "Blank 6 is your edge",
+ "chapters": 6,
+ "duration": 55.582,
+ "audio": "audio/s2-23.wav",
+ "scenes": [
+  {
+   "kind": "hook",
+   "start": 0.0,
+   "end": 4.437,
+   "text": "THE POSITIONING TEMPLATE",
+   "words": [
+    {
+     "w": "If",
+     "s": 0.15,
+     "e": 0.332
+    },
+    {
+     "w": "people",
+     "s": 0.332,
+     "e": 0.696
+    },
+    {
+     "w": "can't",
+     "s": 0.696,
+     "e": 0.969
+    },
+    {
+     "w": "explain",
+     "s": 0.969,
+     "e": 1.378
+    },
+    {
+     "w": "what",
+     "s": 1.378,
+     "e": 1.651
+    },
+    {
+     "w": "you",
+     "s": 1.651,
+     "e": 1.879
+    },
+    {
+     "w": "do",
+     "s": 1.879,
+     "e": 2.06
+    },
+    {
+     "w": "in",
+     "s": 2.06,
+     "e": 2.242
+    },
+    {
+     "w": "one",
+     "s": 2.242,
+     "e": 2.47
+    },
+    {
+     "w": "sentence,",
+     "s": 2.47,
+     "e": 2.925
+    },
+    {
+     "w": "fill",
+     "s": 2.925,
+     "e": 3.198
+    },
+    {
+     "w": "in",
+     "s": 3.198,
+     "e": 3.38
+    },
+    {
+     "w": "this",
+     "s": 3.38,
+     "e": 3.653
+    },
+    {
+     "w": "template.",
+     "s": 3.653,
+     "e": 4.107
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 4.437,
+   "end": 7.795,
+   "text": "FROM CROSSING THE CHASM",
+   "viz": {
+    "m": "book",
+    "title": "Crossing the Chasm",
+    "author": "Geoffrey A. Moore"
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "It's",
+     "s": 4.557,
+     "e": 4.78
+    },
+    {
+     "w": "adapted",
+     "s": 4.78,
+     "e": 5.181
+    },
+    {
+     "w": "from",
+     "s": 5.181,
+     "e": 5.448
+    },
+    {
+     "w": "Geoffrey",
+     "s": 5.448,
+     "e": 5.893
+    },
+    {
+     "w": "Moore's",
+     "s": 5.893,
+     "e": 6.249
+    },
+    {
+     "w": "book,",
+     "s": 6.249,
+     "e": 6.516
+    },
+    {
+     "w": "Crossing",
+     "s": 6.516,
+     "e": 6.961
+    },
+    {
+     "w": "the",
+     "s": 6.961,
+     "e": 7.184
+    },
+    {
+     "w": "Chasm.",
+     "s": 7.184,
+     "e": 7.495
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 7.795,
+   "end": 13.907,
+   "text": "1. FOR WHO, EXACTLY",
+   "viz": {
+    "m": "template",
+    "parts": [
+     "For ",
+     "dental clinics with 3–10 chairs",
+     " who ",
+     "lose bookings to missed calls",
+     ", our ",
+     "booking assistant",
+     " is a ",
+     "WhatsApp front desk",
+     " that ",
+     "books patients 24/7",
+     ". Unlike ",
+     "a receptionist's phone",
+     ", we ",
+     "reply in seconds"
+    ],
+    "fill": 1
+   },
+   "ch": 1,
+   "words": [
+    {
+     "w": "For.",
+     "s": 7.915,
+     "e": 8.176
+    },
+    {
+     "w": "Who",
+     "s": 8.176,
+     "e": 8.437
+    },
+    {
+     "w": "exactly",
+     "s": 8.437,
+     "e": 8.907
+    },
+    {
+     "w": "is",
+     "s": 8.907,
+     "e": 9.116
+    },
+    {
+     "w": "the",
+     "s": 9.116,
+     "e": 9.377
+    },
+    {
+     "w": "customer?",
+     "s": 9.377,
+     "e": 9.9
+    },
+    {
+     "w": "Not",
+     "s": 9.9,
+     "e": 10.161
+    },
+    {
+     "w": "small",
+     "s": 10.161,
+     "e": 10.526
+    },
+    {
+     "w": "businesses.",
+     "s": 10.526,
+     "e": 11.153
+    },
+    {
+     "w": "Dental",
+     "s": 11.153,
+     "e": 11.571
+    },
+    {
+     "w": "clinics",
+     "s": 11.571,
+     "e": 12.041
+    },
+    {
+     "w": "with",
+     "s": 12.041,
+     "e": 12.354
+    },
+    {
+     "w": "three",
+     "s": 12.354,
+     "e": 12.72
+    },
+    {
+     "w": "to",
+     "s": 12.72,
+     "e": 12.928
+    },
+    {
+     "w": "ten",
+     "s": 12.928,
+     "e": 13.19
+    },
+    {
+     "w": "chairs.",
+     "s": 13.19,
+     "e": 13.607
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 13.907,
+   "end": 16.644,
+   "text": "2. THEIR PROBLEM",
+   "viz": {
+    "m": "template",
+    "parts": [
+     "For ",
+     "dental clinics with 3–10 chairs",
+     " who ",
+     "lose bookings to missed calls",
+     ", our ",
+     "booking assistant",
+     " is a ",
+     "WhatsApp front desk",
+     " that ",
+     "books patients 24/7",
+     ". Unlike ",
+     "a receptionist's phone",
+     ", we ",
+     "reply in seconds"
+    ],
+    "fill": 2
+   },
+   "ch": 2,
+   "words": [
+    {
+     "w": "Who.",
+     "s": 14.027,
+     "e": 14.242
+    },
+    {
+     "w": "What",
+     "s": 14.242,
+     "e": 14.499
+    },
+    {
+     "w": "problem",
+     "s": 14.499,
+     "e": 14.885
+    },
+    {
+     "w": "do",
+     "s": 14.885,
+     "e": 15.057
+    },
+    {
+     "w": "they",
+     "s": 15.057,
+     "e": 15.314
+    },
+    {
+     "w": "have,",
+     "s": 15.314,
+     "e": 15.572
+    },
+    {
+     "w": "in",
+     "s": 15.572,
+     "e": 15.743
+    },
+    {
+     "w": "their",
+     "s": 15.743,
+     "e": 16.043
+    },
+    {
+     "w": "words?",
+     "s": 16.043,
+     "e": 16.344
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 16.644,
+   "end": 19.143,
+   "text": "3. THE CATEGORY",
+   "viz": {
+    "m": "template",
+    "parts": [
+     "For ",
+     "dental clinics with 3–10 chairs",
+     " who ",
+     "lose bookings to missed calls",
+     ", our ",
+     "booking assistant",
+     " is a ",
+     "WhatsApp front desk",
+     " that ",
+     "books patients 24/7",
+     ". Unlike ",
+     "a receptionist's phone",
+     ", we ",
+     "reply in seconds"
+    ],
+    "fill": 4
+   },
+   "ch": 3,
+   "words": [
+    {
+     "w": "Is",
+     "s": 16.764,
+     "e": 16.962
+    },
+    {
+     "w": "a.",
+     "s": 16.962,
+     "e": 17.11
+    },
+    {
+     "w": "The",
+     "s": 17.11,
+     "e": 17.358
+    },
+    {
+     "w": "category",
+     "s": 17.358,
+     "e": 17.853
+    },
+    {
+     "w": "they'd",
+     "s": 17.853,
+     "e": 18.2
+    },
+    {
+     "w": "search",
+     "s": 18.2,
+     "e": 18.596
+    },
+    {
+     "w": "for.",
+     "s": 18.596,
+     "e": 18.843
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 19.143,
+   "end": 22.46,
+   "text": "4. THE OUTCOME",
+   "viz": {
+    "m": "template",
+    "parts": [
+     "For ",
+     "dental clinics with 3–10 chairs",
+     " who ",
+     "lose bookings to missed calls",
+     ", our ",
+     "booking assistant",
+     " is a ",
+     "WhatsApp front desk",
+     " that ",
+     "books patients 24/7",
+     ". Unlike ",
+     "a receptionist's phone",
+     ", we ",
+     "reply in seconds"
+    ],
+    "fill": 5
+   },
+   "ch": 4,
+   "words": [
+    {
+     "w": "That.",
+     "s": 19.263,
+     "e": 19.563
+    },
+    {
+     "w": "The",
+     "s": 19.563,
+     "e": 19.813
+    },
+    {
+     "w": "key",
+     "s": 19.813,
+     "e": 20.063
+    },
+    {
+     "w": "benefit.",
+     "s": 20.063,
+     "e": 20.512
+    },
+    {
+     "w": "The",
+     "s": 20.512,
+     "e": 20.762
+    },
+    {
+     "w": "outcome,",
+     "s": 20.762,
+     "e": 21.211
+    },
+    {
+     "w": "not",
+     "s": 21.211,
+     "e": 21.461
+    },
+    {
+     "w": "the",
+     "s": 21.461,
+     "e": 21.711
+    },
+    {
+     "w": "feature.",
+     "s": 21.711,
+     "e": 22.16
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 22.46,
+   "end": 26.545,
+   "text": "5. THE ALTERNATIVE",
+   "viz": {
+    "m": "template",
+    "parts": [
+     "For ",
+     "dental clinics with 3–10 chairs",
+     " who ",
+     "lose bookings to missed calls",
+     ", our ",
+     "booking assistant",
+     " is a ",
+     "WhatsApp front desk",
+     " that ",
+     "books patients 24/7",
+     ". Unlike ",
+     "a receptionist's phone",
+     ", we ",
+     "reply in seconds"
+    ],
+    "fill": 6
+   },
+   "ch": 5,
+   "words": [
+    {
+     "w": "Unlike.",
+     "s": 22.58,
+     "e": 22.961
+    },
+    {
+     "w": "What",
+     "s": 22.961,
+     "e": 23.247
+    },
+    {
+     "w": "they",
+     "s": 23.247,
+     "e": 23.532
+    },
+    {
+     "w": "use",
+     "s": 23.532,
+     "e": 23.77
+    },
+    {
+     "w": "today,",
+     "s": 23.77,
+     "e": 24.103
+    },
+    {
+     "w": "even",
+     "s": 24.103,
+     "e": 24.389
+    },
+    {
+     "w": "if",
+     "s": 24.389,
+     "e": 24.579
+    },
+    {
+     "w": "it's",
+     "s": 24.579,
+     "e": 24.817
+    },
+    {
+     "w": "a",
+     "s": 24.817,
+     "e": 24.96
+    },
+    {
+     "w": "spreadsheet",
+     "s": 24.96,
+     "e": 25.578
+    },
+    {
+     "w": "or",
+     "s": 25.578,
+     "e": 25.769
+    },
+    {
+     "w": "a",
+     "s": 25.769,
+     "e": 25.912
+    },
+    {
+     "w": "phone.",
+     "s": 25.912,
+     "e": 26.245
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 26.545,
+   "end": 30.581,
+   "text": "6. YOUR EDGE",
+   "viz": {
+    "m": "template",
+    "parts": [
+     "For ",
+     "dental clinics with 3–10 chairs",
+     " who ",
+     "lose bookings to missed calls",
+     ", our ",
+     "booking assistant",
+     " is a ",
+     "WhatsApp front desk",
+     " that ",
+     "books patients 24/7",
+     ". Unlike ",
+     "a receptionist's phone",
+     ", we ",
+     "reply in seconds"
+    ],
+    "fill": 7
+   },
+   "ch": 6,
+   "words": [
+    {
+     "w": "We.",
+     "s": 26.665,
+     "e": 26.854
+    },
+    {
+     "w": "The",
+     "s": 26.854,
+     "e": 27.09
+    },
+    {
+     "w": "one",
+     "s": 27.09,
+     "e": 27.327
+    },
+    {
+     "w": "thing",
+     "s": 27.327,
+     "e": 27.658
+    },
+    {
+     "w": "you",
+     "s": 27.658,
+     "e": 27.894
+    },
+    {
+     "w": "do",
+     "s": 27.894,
+     "e": 28.083
+    },
+    {
+     "w": "that",
+     "s": 28.083,
+     "e": 28.367
+    },
+    {
+     "w": "the",
+     "s": 28.367,
+     "e": 28.604
+    },
+    {
+     "w": "alternative",
+     "s": 28.604,
+     "e": 29.219
+    },
+    {
+     "w": "can't.",
+     "s": 29.219,
+     "e": 29.502
+    },
+    {
+     "w": "That's",
+     "s": 29.502,
+     "e": 29.833
+    },
+    {
+     "w": "your",
+     "s": 29.833,
+     "e": 30.117
+    },
+    {
+     "w": "edge.",
+     "s": 30.117,
+     "e": 30.401
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 30.581,
+   "end": 41.382,
+   "text": "THE FULL SENTENCE",
+   "viz": {
+    "m": "template",
+    "parts": [
+     "For ",
+     "dental clinics with 3–10 chairs",
+     " who ",
+     "lose bookings to missed calls",
+     ", our ",
+     "booking assistant",
+     " is a ",
+     "WhatsApp front desk",
+     " that ",
+     "books patients 24/7",
+     ". Unlike ",
+     "a receptionist's phone",
+     ", we ",
+     "reply in seconds"
+    ],
+    "fill": 7
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "Here's",
+     "s": 30.701,
+     "e": 31.038
+    },
+    {
+     "w": "the",
+     "s": 31.038,
+     "e": 31.279
+    },
+    {
+     "w": "full",
+     "s": 31.279,
+     "e": 31.568
+    },
+    {
+     "w": "sentence.",
+     "s": 31.568,
+     "e": 32.05
+    },
+    {
+     "w": "For",
+     "s": 32.05,
+     "e": 32.29
+    },
+    {
+     "w": "dental",
+     "s": 32.29,
+     "e": 32.676
+    },
+    {
+     "w": "clinics",
+     "s": 32.676,
+     "e": 33.109
+    },
+    {
+     "w": "with",
+     "s": 33.109,
+     "e": 33.398
+    },
+    {
+     "w": "three",
+     "s": 33.398,
+     "e": 33.736
+    },
+    {
+     "w": "to",
+     "s": 33.736,
+     "e": 33.928
+    },
+    {
+     "w": "ten",
+     "s": 33.928,
+     "e": 34.169
+    },
+    {
+     "w": "chairs,",
+     "s": 34.169,
+     "e": 34.554
+    },
+    {
+     "w": "who",
+     "s": 34.554,
+     "e": 34.795
+    },
+    {
+     "w": "lose",
+     "s": 34.795,
+     "e": 35.084
+    },
+    {
+     "w": "bookings",
+     "s": 35.084,
+     "e": 35.566
+    },
+    {
+     "w": "to",
+     "s": 35.566,
+     "e": 35.759
+    },
+    {
+     "w": "missed",
+     "s": 35.759,
+     "e": 36.144
+    },
+    {
+     "w": "calls,",
+     "s": 36.144,
+     "e": 36.481
+    },
+    {
+     "w": "our",
+     "s": 36.481,
+     "e": 36.722
+    },
+    {
+     "w": "booking",
+     "s": 36.722,
+     "e": 37.156
+    },
+    {
+     "w": "assistant",
+     "s": 37.156,
+     "e": 37.685
+    },
+    {
+     "w": "is",
+     "s": 37.685,
+     "e": 37.878
+    },
+    {
+     "w": "a",
+     "s": 37.878,
+     "e": 38.023
+    },
+    {
+     "w": "WhatsApp",
+     "s": 38.023,
+     "e": 38.504
+    },
+    {
+     "w": "front",
+     "s": 38.504,
+     "e": 38.842
+    },
+    {
+     "w": "desk",
+     "s": 38.842,
+     "e": 39.131
+    },
+    {
+     "w": "that",
+     "s": 39.131,
+     "e": 39.42
+    },
+    {
+     "w": "books",
+     "s": 39.42,
+     "e": 39.757
+    },
+    {
+     "w": "patients",
+     "s": 39.757,
+     "e": 40.239
+    },
+    {
+     "w": "around",
+     "s": 40.239,
+     "e": 40.624
+    },
+    {
+     "w": "the",
+     "s": 40.624,
+     "e": 40.865
+    },
+    {
+     "w": "clock.",
+     "s": 40.865,
+     "e": 41.202
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 41.382,
+   "end": 47.234,
+   "text": "TEST IT ON 5 CUSTOMERS",
+   "viz": {
+    "m": "chat",
+    "msgs": [
+     [
+      "out",
+      "How would you describe us to a friend?"
+     ],
+     [
+      "in",
+      "They answer WhatsApp bookings for clinics."
+     ]
+    ],
+    "brand": "Customer call"
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "Test",
+     "s": 41.502,
+     "e": 41.813
+    },
+    {
+     "w": "it",
+     "s": 41.813,
+     "e": 42.021
+    },
+    {
+     "w": "on",
+     "s": 42.021,
+     "e": 42.228
+    },
+    {
+     "w": "five",
+     "s": 42.228,
+     "e": 42.54
+    },
+    {
+     "w": "customers.",
+     "s": 42.54,
+     "e": 43.11
+    },
+    {
+     "w": "Ask",
+     "s": 43.11,
+     "e": 43.37
+    },
+    {
+     "w": "them",
+     "s": 43.37,
+     "e": 43.681
+    },
+    {
+     "w": "to",
+     "s": 43.681,
+     "e": 43.889
+    },
+    {
+     "w": "describe",
+     "s": 43.889,
+     "e": 44.407
+    },
+    {
+     "w": "you",
+     "s": 44.407,
+     "e": 44.667
+    },
+    {
+     "w": "to",
+     "s": 44.667,
+     "e": 44.874
+    },
+    {
+     "w": "a",
+     "s": 44.874,
+     "e": 45.03
+    },
+    {
+     "w": "friend,",
+     "s": 45.03,
+     "e": 45.445
+    },
+    {
+     "w": "and",
+     "s": 45.445,
+     "e": 45.705
+    },
+    {
+     "w": "listen",
+     "s": 45.705,
+     "e": 46.12
+    },
+    {
+     "w": "for",
+     "s": 46.12,
+     "e": 46.379
+    },
+    {
+     "w": "your",
+     "s": 46.379,
+     "e": 46.69
+    },
+    {
+     "w": "words.",
+     "s": 46.69,
+     "e": 47.054
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 47.234,
+   "end": 51.463,
+   "text": "IF THEY NOD, SHIP IT",
+   "viz": {
+    "m": "slam",
+    "text": "SAY IT IN ONE LINE"
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "Read",
+     "s": 47.354,
+     "e": 47.641
+    },
+    {
+     "w": "it",
+     "s": 47.641,
+     "e": 47.832
+    },
+    {
+     "w": "out",
+     "s": 47.832,
+     "e": 48.071
+    },
+    {
+     "w": "loud.",
+     "s": 48.071,
+     "e": 48.358
+    },
+    {
+     "w": "If",
+     "s": 48.358,
+     "e": 48.55
+    },
+    {
+     "w": "a",
+     "s": 48.55,
+     "e": 48.693
+    },
+    {
+     "w": "customer",
+     "s": 48.693,
+     "e": 49.171
+    },
+    {
+     "w": "would",
+     "s": 49.171,
+     "e": 49.506
+    },
+    {
+     "w": "nod,",
+     "s": 49.506,
+     "e": 49.745
+    },
+    {
+     "w": "put",
+     "s": 49.745,
+     "e": 49.985
+    },
+    {
+     "w": "it",
+     "s": 49.985,
+     "e": 50.176
+    },
+    {
+     "w": "on",
+     "s": 50.176,
+     "e": 50.367
+    },
+    {
+     "w": "your",
+     "s": 50.367,
+     "e": 50.654
+    },
+    {
+     "w": "homepage.",
+     "s": 50.654,
+     "e": 51.133
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 51.463,
+   "end": 55.582,
+   "text": "",
+   "viz": {
+    "m": "end",
+    "cta": "Save the template",
+    "kind": "save"
+   },
+   "ch": null,
+   "words": [
+    {
+     "w": "Save",
+     "s": 51.583,
+     "e": 51.833
+    },
+    {
+     "w": "this",
+     "s": 51.833,
+     "e": 52.083
+    },
+    {
+     "w": "template",
+     "s": 52.083,
+     "e": 52.499
+    },
+    {
+     "w": "and",
+     "s": 52.499,
+     "e": 52.707
+    },
+    {
+     "w": "fill",
+     "s": 52.707,
+     "e": 52.957
+    },
+    {
+     "w": "it",
+     "s": 52.957,
+     "e": 53.124
+    },
+    {
+     "w": "in",
+     "s": 53.124,
+     "e": 53.291
+    },
+    {
+     "w": "today.",
+     "s": 53.291,
+     "e": 53.582
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "Geoffrey A. Moore, Crossing the Chasm (1991): the positioning statement template."
+ ]
+}

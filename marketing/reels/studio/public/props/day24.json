@@ -1,0 +1,497 @@
+{
+ "day": 24,
+ "date": "2026-12-30",
+ "title": "Our 3-minute AI news brief",
+ "pillar": "From the labs",
+ "pillarKey": "LABS",
+ "hook": "IT READS THE NEWS",
+ "duration": 24.784,
+ "audio": "audio/day24.wav",
+ "scenes": [
+  {
+   "kind": "hook",
+   "start": 0.0,
+   "end": 4.473,
+   "text": "IT READS THE NEWS",
+   "words": [
+    {
+     "w": "Every",
+     "s": 0.12,
+     "e": 0.465
+    },
+    {
+     "w": "morning",
+     "s": 0.465,
+     "e": 0.909
+    },
+    {
+     "w": "at",
+     "s": 0.909,
+     "e": 1.107
+    },
+    {
+     "w": "six,",
+     "s": 1.107,
+     "e": 1.353
+    },
+    {
+     "w": "this",
+     "s": 1.353,
+     "e": 1.649
+    },
+    {
+     "w": "system",
+     "s": 1.649,
+     "e": 2.044
+    },
+    {
+     "w": "reads",
+     "s": 2.044,
+     "e": 2.389
+    },
+    {
+     "w": "the",
+     "s": 2.389,
+     "e": 2.636
+    },
+    {
+     "w": "AI",
+     "s": 2.636,
+     "e": 2.833
+    },
+    {
+     "w": "news",
+     "s": 2.833,
+     "e": 3.129
+    },
+    {
+     "w": "so",
+     "s": 3.129,
+     "e": 3.326
+    },
+    {
+     "w": "we",
+     "s": 3.326,
+     "e": 3.524
+    },
+    {
+     "w": "don't",
+     "s": 3.524,
+     "e": 3.82
+    },
+    {
+     "w": "have",
+     "s": 3.82,
+     "e": 4.115
+    },
+    {
+     "w": "to.",
+     "s": 4.115,
+     "e": 4.313
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 4.473,
+   "end": 7.571,
+   "text": "6 AM. AUTOMATIC.",
+   "viz": {
+    "m": "clock",
+    "label": "6:00 AM",
+    "spin": 0
+   },
+   "words": [
+    {
+     "w": "Our",
+     "s": 4.593,
+     "e": 4.812
+    },
+    {
+     "w": "lab",
+     "s": 4.812,
+     "e": 5.031
+    },
+    {
+     "w": "built",
+     "s": 5.031,
+     "e": 5.338
+    },
+    {
+     "w": "it,",
+     "s": 5.338,
+     "e": 5.514
+    },
+    {
+     "w": "and",
+     "s": 5.514,
+     "e": 5.733
+    },
+    {
+     "w": "it",
+     "s": 5.733,
+     "e": 5.908
+    },
+    {
+     "w": "runs",
+     "s": 5.908,
+     "e": 6.171
+    },
+    {
+     "w": "without",
+     "s": 6.171,
+     "e": 6.566
+    },
+    {
+     "w": "anyone",
+     "s": 6.566,
+     "e": 6.917
+    },
+    {
+     "w": "touching",
+     "s": 6.917,
+     "e": 7.355
+    },
+    {
+     "w": "it.",
+     "s": 7.355,
+     "e": 7.531
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 7.571,
+   "end": 10.747,
+   "text": "12+ SOURCES",
+   "viz": {
+    "m": "stack",
+    "items": [
+     "AI labs",
+     "Tech press",
+     "Research",
+     "Business media",
+     "Policy"
+    ],
+    "label": "12+ sources"
+   },
+   "words": [
+    {
+     "w": "It",
+     "s": 7.691,
+     "e": 7.865
+    },
+    {
+     "w": "collects",
+     "s": 7.865,
+     "e": 8.303
+    },
+    {
+     "w": "stories",
+     "s": 8.303,
+     "e": 8.696
+    },
+    {
+     "w": "from",
+     "s": 8.696,
+     "e": 8.959
+    },
+    {
+     "w": "more",
+     "s": 8.959,
+     "e": 9.221
+    },
+    {
+     "w": "than",
+     "s": 9.221,
+     "e": 9.483
+    },
+    {
+     "w": "a",
+     "s": 9.483,
+     "e": 9.614
+    },
+    {
+     "w": "dozen",
+     "s": 9.614,
+     "e": 9.92
+    },
+    {
+     "w": "trusted",
+     "s": 9.92,
+     "e": 10.314
+    },
+    {
+     "w": "sources.",
+     "s": 10.314,
+     "e": 10.708
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 10.747,
+   "end": 13.846,
+   "text": "DE-DUPE. RANK.",
+   "viz": {
+    "m": "flow",
+    "nodes": [
+     "Collect",
+     "De-dupe",
+     "Rank"
+    ],
+    "active": 2
+   },
+   "words": [
+    {
+     "w": "Removes",
+     "s": 10.867,
+     "e": 11.324
+    },
+    {
+     "w": "duplicates.",
+     "s": 11.324,
+     "e": 11.932
+    },
+    {
+     "w": "Ranks",
+     "s": 11.932,
+     "e": 12.286
+    },
+    {
+     "w": "what",
+     "s": 12.286,
+     "e": 12.59
+    },
+    {
+     "w": "matters",
+     "s": 12.59,
+     "e": 13.046
+    },
+    {
+     "w": "for",
+     "s": 13.046,
+     "e": 13.3
+    },
+    {
+     "w": "business.",
+     "s": 13.3,
+     "e": 13.806
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 13.846,
+   "end": 16.128,
+   "text": "SUMMARY + WHY",
+   "viz": {
+    "m": "doc",
+    "title": "Today in AI",
+    "lines": [
+     "Story summary in 60 words",
+     "Why it matters:",
+     "a business takeaway"
+    ],
+    "highlight": 1
+   },
+   "words": [
+    {
+     "w": "Writes",
+     "s": 13.966,
+     "e": 14.306
+    },
+    {
+     "w": "a",
+     "s": 14.306,
+     "e": 14.433
+    },
+    {
+     "w": "short",
+     "s": 14.433,
+     "e": 14.73
+    },
+    {
+     "w": "summary",
+     "s": 14.73,
+     "e": 15.112
+    },
+    {
+     "w": "and",
+     "s": 15.112,
+     "e": 15.324
+    },
+    {
+     "w": "why",
+     "s": 15.324,
+     "e": 15.536
+    },
+    {
+     "w": "it",
+     "s": 15.536,
+     "e": 15.706
+    },
+    {
+     "w": "matters.",
+     "s": 15.706,
+     "e": 16.088
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 16.128,
+   "end": 18.656,
+   "text": "PUBLISHED. EMAILED.",
+   "viz": {
+    "m": "flow",
+    "nodes": [
+     "Brief",
+     "zaiphr.in/news",
+     "Inbox"
+    ],
+    "active": 2
+   },
+   "words": [
+    {
+     "w": "Publishes",
+     "s": 16.248,
+     "e": 16.78
+    },
+    {
+     "w": "the",
+     "s": 16.78,
+     "e": 17.021
+    },
+    {
+     "w": "brief",
+     "s": 17.021,
+     "e": 17.36
+    },
+    {
+     "w": "and",
+     "s": 17.36,
+     "e": 17.601
+    },
+    {
+     "w": "emails",
+     "s": 17.601,
+     "e": 17.988
+    },
+    {
+     "w": "subscribers.",
+     "s": 17.988,
+     "e": 18.616
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 18.656,
+   "end": 21.168,
+   "text": "BUILD YOURS",
+   "viz": {
+    "m": "list",
+    "items": [
+     "Healthcare",
+     "Fintech",
+     "Retail",
+     "Real estate"
+    ],
+    "active": -1
+   },
+   "words": [
+    {
+     "w": "You",
+     "s": 18.776,
+     "e": 18.979
+    },
+    {
+     "w": "can",
+     "s": 18.979,
+     "e": 19.182
+    },
+    {
+     "w": "build",
+     "s": 19.182,
+     "e": 19.466
+    },
+    {
+     "w": "the",
+     "s": 19.466,
+     "e": 19.669
+    },
+    {
+     "w": "same",
+     "s": 19.669,
+     "e": 19.912
+    },
+    {
+     "w": "for",
+     "s": 19.912,
+     "e": 20.115
+    },
+    {
+     "w": "your",
+     "s": 20.115,
+     "e": 20.359
+    },
+    {
+     "w": "industry's",
+     "s": 20.359,
+     "e": 20.805
+    },
+    {
+     "w": "news.",
+     "s": 20.805,
+     "e": 21.048
+    }
+   ]
+  },
+  {
+   "kind": "beat",
+   "start": 21.168,
+   "end": 24.784,
+   "text": "FREE. LINK IN BIO.",
+   "viz": {
+    "m": "end",
+    "cta": "Free: link in bio"
+   },
+   "words": [
+    {
+     "w": "Read",
+     "s": 21.288,
+     "e": 21.633
+    },
+    {
+     "w": "ours",
+     "s": 21.633,
+     "e": 21.978
+    },
+    {
+     "w": "free.",
+     "s": 21.978,
+     "e": 22.322
+    },
+    {
+     "w": "Link",
+     "s": 22.322,
+     "e": 22.667
+    },
+    {
+     "w": "in",
+     "s": 22.667,
+     "e": 22.897
+    },
+    {
+     "w": "bio.",
+     "s": 22.897,
+     "e": 23.184
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "Zaiphr Labs' AI News pipeline on zaiphr.in/news (real system; source count from config/news-sources.ts)."
+ ]
+}
