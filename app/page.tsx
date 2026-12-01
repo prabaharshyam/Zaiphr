@@ -3,6 +3,7 @@ import { pageMeta } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { services } from "@/config/services";
 import { site } from "@/config/site";
+import { about } from "@/config/about";
 import { LandingHero } from "@/components/sections/landing/LandingHero";
 import { FounderBand } from "@/components/sections/landing/FounderBand";
 import { Pillars } from "@/components/sections/landing/Pillars";
@@ -51,6 +52,13 @@ export default function HomePage() {
                 "@type": "Offer",
                 itemOffered: { "@type": "Service", name: x.title, description: x.summary, url: `${site.url}/services/${x.slug}` },
               })),
+            },
+            founder: {
+              "@type": "Person",
+              name: about.founder.name,
+              jobTitle: about.founder.role,
+              image: `${site.url}${about.founder.photo}`,
+              sameAs: [about.founder.linkedin],
             },
             sameAs: site.socials.map((x) => x.href),
             contactPoint: { "@type": "ContactPoint", contactType: "sales", email: site.email, telephone: site.phone.replace(/\s/g, ""), availableLanguage: ["English"] },

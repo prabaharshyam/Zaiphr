@@ -3,6 +3,8 @@ export const about = {
   founder: {
     name: "Shyam Prabahar",
     role: "Founder & CEO",
+    photo: "/team/shyam-prabahar.jpg",
+    linkedin: "https://www.linkedin.com/in/shyam-prabahar/",
     bio: [
       "Twelve years building brands that lead their categories, now building the AI that runs them.",
       "Before Zaiphr, Shyam led brand and marketing for a Fortune 500 multinational across 16 European markets, and for a world-leading luxury automaker. Since then, Shyam has partnered with more than 350 brands, from first-time founders to established enterprises across India, the Gulf, Europe and the US.",

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { pageMeta } from "@/lib/seo";
 import { about } from "@/config/about";
 import { EditorialHead } from "@/components/ui/EditorialHead";
@@ -39,10 +40,28 @@ export default function AboutPage() {
         <div className="container-x grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-5">
             <p className="label-mono text-muted">( The founder )</p>
-            <h2 id="founder-heading" className="mt-6 font-editorial text-[clamp(2.6rem,5vw,5rem)] leading-[0.96]">
+            <div className="relative mt-6 aspect-[4/5] max-w-md overflow-hidden rounded-3xl border border-line bg-bg">
+              <Image
+                src={founder.photo}
+                alt={`${founder.name}, ${founder.role} of Zaiphr Labs`}
+                fill
+                sizes="(min-width: 1024px) 28rem, 92vw"
+                className="object-cover object-top"
+                priority
+              />
+            </div>
+            <h2 id="founder-heading" className="mt-8 font-editorial text-[clamp(2.6rem,5vw,5rem)] leading-[0.96]">
               {founder.name}
             </h2>
             <p className="mt-3 text-lg text-muted">{founder.role}</p>
+            <a
+              href={founder.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="label-mono mt-6 inline-flex items-center gap-2 text-text underline-offset-4 hover:underline"
+            >
+              LinkedIn <span aria-hidden>↗</span>
+            </a>
           </div>
           <div className="space-y-6 lg:col-span-7">
             {founder.bio.map((para, i) => (

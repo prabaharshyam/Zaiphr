@@ -1,3 +1,5 @@
+import Image from "next/image";
+import { about } from "@/config/about";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 
 /** Credibility without client names: the founder's record, stated plainly. */
@@ -22,9 +24,23 @@ export function FounderBand() {
             luxury automaker and alongside more than 350 companies. Zaiphr pairs that market instinct with frontier AI
             engineering, so what we build gets adopted, not just deployed.
           </p>
-          <TransitionLink href="/about#founder" className="label-mono mt-8 inline-flex items-center gap-2 text-text underline-offset-4 hover:underline">
-            Meet the founder <span aria-hidden>→</span>
-          </TransitionLink>
+          <div className="mt-10 flex items-center gap-4 border-t border-line pt-8">
+            <span className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full border border-line bg-bg-2">
+              <Image src={about.founder.photo} alt="" fill sizes="64px" className="object-cover object-top" />
+            </span>
+            <div className="min-w-0">
+              <p className="text-lg font-medium">{about.founder.name}</p>
+              <p className="text-sm text-muted">{about.founder.role}</p>
+            </div>
+            <div className="ml-auto flex flex-col items-end gap-1.5">
+              <TransitionLink href="/about#founder" className="label-mono text-text underline-offset-4 hover:underline">
+                Meet the founder →
+              </TransitionLink>
+              <a href={about.founder.linkedin} target="_blank" rel="noopener noreferrer" className="label-mono text-muted underline-offset-4 hover:text-text hover:underline">
+                LinkedIn ↗
+              </a>
+            </div>
+          </div>
         </div>
         <dl className="grid grid-cols-1 gap-px self-end overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-2 lg:col-span-7">
           {STATS.map((s) => (
