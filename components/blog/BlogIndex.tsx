@@ -9,7 +9,7 @@ export function BlogIndex({ posts, categories }: { posts: PostCardData[]; catego
   const [cat, setCat] = useState<string>("all");
   const shown = cat === "all" ? posts : posts.filter((p) => p.category === cat);
   const chip = (on: boolean) =>
-    cn("rounded-full border px-4 py-2 text-sm transition-colors", on ? "border-signature bg-signature text-signature-ink" : "border-line-strong hover:border-text");
+    cn("rounded-full border px-4 py-2 text-sm transition-colors", on ? "border-accent bg-signature text-signature-ink" : "border-line-strong hover:border-text");
   return (
     <>
       <div className="flex flex-wrap gap-2" role="group" aria-label="Filter by topic">

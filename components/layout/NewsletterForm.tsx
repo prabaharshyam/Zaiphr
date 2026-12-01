@@ -27,7 +27,7 @@ export function NewsletterForm({ className }: { className?: string }) {
 
   if (state === "saved" || state === "mailto")
     return (
-      <p className="label-mono text-signature" role="status">
+      <p className="label-mono text-accent" role="status">
         {state === "saved"
           ? "✓ You're on the list. The digest lands every morning."
           : "✓ Almost there. Send the email that just opened and you're on the list."}
@@ -39,7 +39,7 @@ export function NewsletterForm({ className }: { className?: string }) {
       <label htmlFor="nl-email" className="sr-only">
         Email address
       </label>
-      <div className="flex h-12 items-center rounded-full border border-line-strong bg-surface pl-5 transition-colors focus-within:border-signature">
+      <div className="flex h-12 items-center rounded-full border border-line-strong bg-surface pl-5 transition-colors focus-within:border-accent">
         <input
           id="nl-email"
           name="email"

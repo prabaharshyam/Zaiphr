@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import { useCases } from "@/config/use-cases";
-import { Eyebrow } from "@/components/ui/SectionHeading";
-import { RevealText } from "@/components/ui/RevealText";
 import { UseCaseExplorer } from "@/components/sections/UseCaseExplorer";
 
 export const metadata: Metadata = pageMeta({
@@ -14,16 +12,18 @@ export const metadata: Metadata = pageMeta({
 
 export default function UseCasesPage() {
   return (
-    <section className="relative overflow-hidden pt-[calc(var(--nav-h)+12vh)] pb-28">
-      <div className="bg-grid pointer-events-none absolute inset-x-0 top-0 h-[80vh] opacity-70" aria-hidden />
-      <div className="container-x relative">
-        <Eyebrow>Industries</Eyebrow>
-        <RevealText as="h1" trigger="ready" className="font-display-wide mt-8 max-w-[14ch] text-[length:var(--text-giga)]">
-          AI, applied to your industry.
-        </RevealText>
-        <RevealText as="p" split="words" trigger="ready" delay={0.3} className="mt-8 max-w-2xl text-xl leading-relaxed text-muted">
-          {`${useCases.length} proven AI patterns across financial services, healthcare, retail, real estate, education, technology and hospitality. Open any card to see how it works, the systems involved and the time it typically returns.`}
-        </RevealText>
+    <section className="theme-light relative bg-bg pt-[calc(var(--nav-h)+12vh)] pb-28">
+      <div className="container-x">
+        <p className="rise label-mono flex items-center gap-3 text-muted">
+          <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden />
+          Industries
+        </p>
+        <h1 className="rise mt-8 max-w-[15ch] font-editorial text-[clamp(3rem,7.6vw,8rem)] leading-[0.94] tracking-[-0.03em]" style={{ animationDelay: "0.08s" }}>
+          AI, applied <span className="italic text-muted">to your industry.</span>
+        </h1>
+        <p className="rise mt-10 max-w-2xl text-xl leading-relaxed text-muted" style={{ animationDelay: "0.22s" }}>
+          {`${useCases.length} proven AI patterns across financial services, healthcare, retail, real estate, education, technology and hospitality. Open any card to see how it works, the systems involved and the time it typically returns. Time savings are typical estimates, not guarantees.`}
+        </p>
         <div className="mt-16">
           <UseCaseExplorer items={useCases} />
         </div>

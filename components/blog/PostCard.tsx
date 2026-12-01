@@ -28,9 +28,9 @@ export function PostCard({ post, large = false, priority = false }: { post: Post
       </div>
       <div className={cn(large && "lg:col-span-5")}>
         <p className="label-mono text-[0.65rem] text-muted">
-          <span className="text-signature">{post.category}</span> · {post.minutes} min read · <time dateTime={post.date}>{post.dateLabel}</time>
+          <span className="text-accent">{post.category}</span> · {post.minutes} min read · <time dateTime={post.date}>{post.dateLabel}</time>
         </p>
-        <h3 className={cn("mt-3 font-medium tracking-[-0.01em] transition-colors group-hover:text-signature", large ? "font-display-tight text-[clamp(1.9rem,3.4vw,3rem)] leading-[1.05]" : "text-xl leading-snug")}>
+        <h3 className={cn("mt-3 font-medium tracking-[-0.01em] transition-colors group-hover:text-accent", large ? "font-editorial text-[clamp(2.1rem,3.8vw,3.4rem)] leading-[1.02]" : "text-xl leading-snug")}>
           {post.title}
         </h3>
         <p className={cn("mt-3 leading-relaxed text-muted", large ? "text-lg" : "line-clamp-2 text-[0.95rem]")}>{post.description}</p>

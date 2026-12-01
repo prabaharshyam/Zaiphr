@@ -6,15 +6,15 @@ import { cn } from "@/lib/utils";
 
 function KeyTakeaways({ children }: { children: ReactNode }) {
   return (
-    <aside aria-label="Key takeaways" className="not-prose my-10 rounded-3xl border border-signature/30 bg-signature/[0.05] p-6 md:p-8 [&_ul]:mb-0">
-      <p className="label-mono mb-4 text-signature">Key takeaways</p>
+    <aside aria-label="Key takeaways" className="not-prose my-10 rounded-3xl border border-accent/30 bg-accent/[0.05] p-6 md:p-8 [&_ul]:mb-0">
+      <p className="label-mono mb-4 text-accent">Key takeaways</p>
       {children}
     </aside>
   );
 }
 
 const calloutStyle = {
-  tip: { label: "Tip", cls: "border-signature/40 bg-signature/[0.05]", accent: "text-signature" },
+  tip: { label: "Tip", cls: "border-accent/40 bg-accent/[0.05]", accent: "text-accent" },
   note: { label: "Note", cls: "border-line-strong bg-surface", accent: "text-text" },
   warning: { label: "Watch out", cls: "border-amber-300/40 bg-amber-300/[0.06]", accent: "text-amber-300" },
 };
@@ -31,9 +31,9 @@ function Callout({ type = "note", title, children }: { type?: keyof typeof callo
 
 function StackFinderCta({ problem }: { problem: string }) {
   return (
-    <div className="my-10 overflow-hidden rounded-3xl border border-line-strong bg-gradient-to-br from-signature/[0.08] to-transparent p-6 md:p-8">
-      <p className="label-mono text-signature">Free tool · AI Stack Finder</p>
-      <p className="font-display-tight mt-3 text-2xl leading-tight text-text md:text-3xl">Not sure which tools fit your business?</p>
+    <div className="my-10 overflow-hidden rounded-3xl border border-line-strong bg-gradient-to-br from-accent/[0.08] to-transparent p-6 md:p-8">
+      <p className="label-mono text-accent">Free tool · AI Stack Finder</p>
+      <p className="font-editorial mt-3 text-3xl leading-tight text-text md:text-4xl">Not sure which tools fit your business?</p>
       <p className="mt-3 mb-5 text-muted">Describe the problem in a sentence and get a recommended AI stack, how the tools connect and what it costs.</p>
       <p className="mb-6 rounded-xl border border-line bg-bg/60 px-4 py-3 text-[0.95rem] italic">&ldquo;{problem}&rdquo;</p>
       <Link
@@ -52,7 +52,7 @@ function ServiceCta({ service }: { service: string }) {
   return (
     <div className="my-12 rounded-3xl border border-line bg-surface p-6 md:p-8">
       <p className="label-mono text-muted">Work with us</p>
-      <p className="font-display-tight mt-3 text-2xl leading-tight text-text md:text-3xl">{s.title} by Zaiphr Labs</p>
+      <p className="font-editorial mt-3 text-3xl leading-tight text-text md:text-4xl">{s.title} by Zaiphr Labs</p>
       <p className="mt-3 mb-6 text-muted">
         {s.summary}
       </p>

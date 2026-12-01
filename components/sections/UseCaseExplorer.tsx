@@ -11,7 +11,7 @@ import { TransitionLink } from "@/components/ui/TransitionLink";
 const chip = (on: boolean) =>
   cn(
     "rounded-full border px-3.5 py-1.5 text-sm transition-colors",
-    on ? "border-signature bg-signature text-signature-ink" : "border-line-strong hover:border-text",
+    on ? "border-accent bg-signature text-signature-ink" : "border-line-strong hover:border-text",
   );
 
 function Flow({ steps }: { steps: string[] }) {
@@ -20,11 +20,11 @@ function Flow({ steps }: { steps: string[] }) {
       {steps.map((s, i) => (
         <li key={s} className="flex flex-col md:flex-1 md:flex-row md:items-center">
           <div className="relative flex-1 rounded-xl border border-line-strong bg-bg p-4">
-            <span className="label-mono text-[0.6rem] text-signature">Step {i + 1}</span>
+            <span className="label-mono text-[0.6rem] text-accent">Step {i + 1}</span>
             <p className="mt-1.5 text-sm leading-snug">{s}</p>
           </div>
           {i < steps.length - 1 && (
-            <span aria-hidden className="mx-auto my-1 text-signature md:mx-2 md:my-0">
+            <span aria-hidden className="mx-auto my-1 text-accent md:mx-2 md:my-0">
               <span className="md:hidden">↓</span>
               <span className="hidden md:inline">→</span>
             </span>
@@ -90,7 +90,7 @@ export function UseCaseExplorer({ items }: { items: UseCase[] }) {
                 transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
                 className={cn(
                   "glass overflow-hidden rounded-2xl",
-                  isOpen && "border-signature/50 md:col-span-2 xl:col-span-3",
+                  isOpen && "border-accent/50 md:col-span-2 xl:col-span-3",
                 )}
               >
                 <motion.button
@@ -104,7 +104,7 @@ export function UseCaseExplorer({ items }: { items: UseCase[] }) {
                   <span>
                     <span className="label-mono flex flex-wrap gap-x-3 text-[0.62rem] text-muted">
                       <span>{industries[u.industry]}</span>
-                      <span className="text-signature">{serviceName(u.service)}</span>
+                      <span className="text-accent">{serviceName(u.service)}</span>
                     </span>
                     <span className="mt-3 block text-lg leading-snug font-medium">{u.title}</span>
                   </span>
@@ -112,7 +112,7 @@ export function UseCaseExplorer({ items }: { items: UseCase[] }) {
                     aria-hidden
                     className={cn(
                       "grid h-8 w-8 shrink-0 place-items-center rounded-full border transition-all duration-300",
-                      isOpen ? "rotate-45 border-signature bg-signature text-signature-ink" : "border-line-strong",
+                      isOpen ? "rotate-45 border-accent bg-signature text-signature-ink" : "border-line-strong",
                     )}
                   >
                     +
@@ -132,7 +132,7 @@ export function UseCaseExplorer({ items }: { items: UseCase[] }) {
                           <p className="label-mono text-muted">The problem</p>
                           <p className="mt-2 leading-relaxed">{u.problem}</p>
                           <p className="label-mono mt-6 text-muted">Estimated time saved</p>
-                          <p className="font-display-tight mt-2 text-2xl text-signature">{u.timeSaved}</p>
+                          <p className="font-editorial mt-2 text-3xl text-accent">{u.timeSaved}</p>
                         </div>
                         <div className="lg:col-span-8">
                           <p className="label-mono mb-3 text-muted">How it works</p>
@@ -147,7 +147,7 @@ export function UseCaseExplorer({ items }: { items: UseCase[] }) {
                             </ul>
                             <TransitionLink
                               href={`/contact?service=${u.service}&usecase=${u.id}`}
-                              className="label-mono text-signature underline-offset-4 hover:underline"
+                              className="label-mono text-accent underline-offset-4 hover:underline"
                             >
                               Build this for me →
                             </TransitionLink>
@@ -165,7 +165,7 @@ export function UseCaseExplorer({ items }: { items: UseCase[] }) {
       {visible.length === 0 && (
         <p className="mt-10 text-muted">
           Nothing for that combination yet.{" "}
-          <TransitionLink href="/contact" className="text-signature underline">
+          <TransitionLink href="/contact" className="text-accent underline">
             Tell us your use case
           </TransitionLink>
           .

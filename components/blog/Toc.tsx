@@ -32,7 +32,7 @@ export function Toc({ headings }: { headings: { id: string; text: string; level:
               aria-current={active === h.id ? "location" : undefined}
               className={cn(
                 "-ml-px block border-l py-0.5 pl-4 text-sm leading-snug transition-colors",
-                active === h.id ? "border-signature text-text" : "border-transparent text-muted hover:text-text",
+                active === h.id ? "border-accent text-text" : "border-transparent text-muted hover:text-text",
               )}
             >
               {h.text}

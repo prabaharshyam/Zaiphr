@@ -70,7 +70,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
   ];
 
   return (
-    <article id="post" className="relative pb-24">
+    <article id="post" className="theme-light relative bg-bg pb-24">
       <ReadingProgress target="post-body" />
       <JsonLd data={schema} />
 
@@ -78,9 +78,9 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
         <nav aria-label="Breadcrumb" className="label-mono text-[0.65rem] text-muted">
           <TransitionLink href="/blog" className="hover:text-text">Blog</TransitionLink>
           <span className="mx-2">/</span>
-          <span className="text-signature">{post.category}</span>
+          <span className="text-accent">{post.category}</span>
         </nav>
-        <h1 className="font-display-tight mt-8 max-w-[22ch] text-[clamp(2.4rem,5.4vw,5rem)] leading-[1.02]">{post.title}</h1>
+        <h1 className="font-editorial mt-8 max-w-[22ch] text-[clamp(2.6rem,5.8vw,5.6rem)] leading-[1]">{post.title}</h1>
         <p className="mt-6 max-w-2xl text-xl leading-relaxed text-muted">{post.description}</p>
         <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-6">
           <p className="label-mono text-[0.65rem] text-muted">
@@ -111,7 +111,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
       {post.faq.length > 0 && (
         <section aria-labelledby="post-faq" className="container-x mt-16 grid grid-cols-1 gap-12 lg:grid-cols-12">
           <div className="lg:col-span-8 lg:col-start-5 xl:col-span-7">
-            <h2 id="post-faq" className="font-display-tight text-[clamp(1.8rem,3vw,2.6rem)]">Questions people ask</h2>
+            <h2 id="post-faq" className="font-editorial text-[clamp(2rem,3.4vw,3rem)]">Questions people ask</h2>
             <div className="mt-8">
               <Faq items={post.faq} />
             </div>
@@ -123,8 +123,8 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
         <section aria-labelledby="related" className="mt-28 border-t border-line pt-20">
           <div className="container-x">
             <div className="flex items-end justify-between gap-6">
-              <h2 id="related" className="font-display-tight text-[clamp(1.8rem,3vw,2.6rem)]">Keep reading</h2>
-              <TransitionLink href="/blog" className="label-mono text-muted hover:text-signature">All articles →</TransitionLink>
+              <h2 id="related" className="font-editorial text-[clamp(2rem,3.4vw,3rem)]">Keep reading</h2>
+              <TransitionLink href="/blog" className="label-mono text-muted hover:text-accent">All articles →</TransitionLink>
             </div>
             <ul className="mt-12 grid grid-cols-1 gap-x-6 gap-y-14 md:grid-cols-3">
               {related.map((r) => (
