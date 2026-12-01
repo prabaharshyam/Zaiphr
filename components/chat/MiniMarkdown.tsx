@@ -3,7 +3,7 @@ import Link from "next/link";
 
 /**
  * Tiny, safe renderer for assistant replies: paragraphs, bullet/numbered lists, **bold** and
- * [links](/path). Bare site paths (/work/fynly), zaiphr.in addresses and https URLs are linked
+ * [links](/path). Bare site paths (/work/fynly), zaiphrlabs.com / zaiphr.in addresses and https URLs are linked
  * too, since the model doesn't always use link syntax. Never renders raw HTML; only site paths
  * and https links are allowed.
  */
@@ -13,7 +13,7 @@ const TOKEN = new RegExp(
     String.raw`\*\*(.+?)\*\*`, // 1 bold
     String.raw`\[([^\]]+)\]\(([^)\s]+)\)`, // 2-3 [text](href)
     String.raw`\x60([^\x60\s]+)\x60`, // 4 inline code (linked only if it is a path or URL)
-    String.raw`(https?:\/\/[^\s<>()]+|(?:www\.)?zaiphr\.in(?:\/[^\s<>()]*)?)`, // 5 bare URL
+    String.raw`(https?:\/\/[^\s<>()]+|(?:www\.)?zaiphr(?:labs\.com|\.in)(?:\/[^\s<>()]*)?)`, // 5 bare URL
     String.raw`(?<=^|[\s(])(\/(?:${SECTIONS})(?:\/[\w-]+)*\/?)(?![\w/])`, // 6 bare site path
   ].join("|"),
   "g",
@@ -22,7 +22,7 @@ const TOKEN = new RegExp(
 /** Site-internal path, external https URL, or null if it isn't a link we allow. */
 function toHref(raw: string): { href: string; internal: boolean } | null {
   const url = raw.replace(/[.,;:!?'"]+$/, "");
-  const own = url.match(/^(?:https?:\/\/)?(?:www\.)?zaiphr\.in(\/[^\s]*)?$/i);
+  const own = url.match(/^(?:https?:\/\/)?(?:www\.)?zaiphr(?:labs\.com|\.in)(\/[^\s]*)?$/i);
   if (own) return { href: own[1] || "/", internal: true };
   if (url.startsWith("/") && !url.startsWith("//")) return { href: url, internal: true };
   if (url.startsWith("https://")) return { href: url, internal: false };

@@ -283,8 +283,10 @@ These need the founder:
 
 - **Client proof:** permissioned client case studies, logos for the credential slots and written testimonials. This is the
   biggest gap against the top 1%.
-- **Domain:** buy zaiphrlabs.com (available at last check; zaiphr.com and zaiphr.ai are taken), then connect it in Vercel
-  and update the site URL, `llms.txt`, the sitemap and this document.
+- **Domain:** zaiphrlabs.com was bought in December 2026. www.zaiphrlabs.com is the main address; zaiphrlabs.com,
+  zaiphr.in and www.zaiphr.in redirect to it permanently (308), keeping the page path. Keep renewing zaiphr.in so old
+  links never break. Email stays on shyam@zaiphr.in for now. The site URL comes from `NEXT_PUBLIC_SITE_URL` in Vercel
+  (fallback in `config/site.ts`).
 - **Trademark:** "Zaiphr" showed as available on India's register (Vakilsearch check, December 2026). File in India for
   the word mark and the name + logo, in Class 42 (AI and software services), Class 35 (branding, marketing and consulting)
   and Class 9 if shipping software. Then extend through the Madrid Protocol within six months to keep the India filing date,

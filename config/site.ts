@@ -4,7 +4,7 @@
 export const site = {
   name: "Zaiphr Labs",
   shortName: "Zaiphr",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.zaiphr.in",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.zaiphrlabs.com",
   tagline: "Applied AI for the Enterprise",
   /** The line under the logo lockup. */
   slogan: "Intelligence, encoded.",

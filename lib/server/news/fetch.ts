@@ -23,7 +23,7 @@ export interface SourceResult {
   error?: string;
 }
 
-const UA = "ZaiphrNewsBot/1.0 (+https://www.zaiphr.in/news)";
+const UA = "ZaiphrNewsBot/1.0 (+https://www.zaiphrlabs.com/news)";
 const TIMEOUT_MS = 10_000;
 
 const parser = new XMLParser({
