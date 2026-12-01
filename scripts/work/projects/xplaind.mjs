@@ -2,23 +2,24 @@
 import { stage, win, phone, backdrop } from "../kit.mjs";
 
 const URL = "https://www.xplaind.in";
-const V = { violet: "#6D28D9", deep: "#2E1065", lav: "#EDE7FF" };
-const at = (name, path, scroll = 0, mobile = false) => ({ name, url: URL + path, scroll, width: mobile ? 390 : 1440, height: mobile ? 790 : 900, settle: 3000 });
+/** The 2026 redesign: warm paper, deep teal, mint and sand. */
+const T = { ink: "#0B3B3D", teal: "#0F4C4F", mint: "#D7E9E4", paper: "#FAF8F4", sand: "#E9E1D3" };
+const at = (name, path, scroll = 0, mobile = false) => ({ name, url: URL + path, scroll, width: mobile ? 390 : 1440, height: mobile ? 790 : 900, settle: 3500 });
 
 export default async function xplaind() {
   return {
     screens: [
       at("home", "/"),
       at("roles", "/", 900),
-      at("lesson", "/", 2700),
-      at("inside", "/", 3600),
+      at("learn", "/", 2080),
+      at("lang", "/", 2750),
       at("paths", "/paths"),
-      at("topics", "/topics"),
-      at("interview", "/interview"),
+      at("library", "/library?view=topics"),
+      at("interview", "/interview/simulator"),
       at("m-home", "/", 0, true),
-      at("m-roles", "/", 1700, true),
-      at("m-ready", "/", 4400, true),
-      at("m-how", "/", 844, true),
+      at("m-roles", "/", 1500, true),
+      at("m-learn", "/", 2350, true),
+      at("m-lang", "/", 3300, true),
       at("m-paths", "/paths", 0, true),
     ],
     comps: [
@@ -30,7 +31,7 @@ export default async function xplaind() {
           stage({
             w: 2000,
             h: 1250,
-            body: `${backdrop(`radial-gradient(100% 90% at 80% 10%,#C4B5FD,#7C3AED 45%,${V.deep})`, "rgba(237,231,255,.3)")}
+            body: `${backdrop(`radial-gradient(110% 90% at 80% 0%,#2F7A76,${T.teal} 45%,${T.ink})`, "rgba(215,233,228,.28)")}
 ${win({ src: s.home, left: 100, top: 150, w: 1500, h: 937, url: "xplaind.in" })}
 ${phone({ src: s["m-home"], left: 1480, top: 290, w: 400 })}`,
           }),
@@ -43,8 +44,8 @@ ${phone({ src: s["m-home"], left: 1480, top: 290, w: 400 })}`,
           stage({
             w: 2000,
             h: 1250,
-            body: `${backdrop(`linear-gradient(160deg,#F3EFFF,#D6CBFA)`)}
-${win({ src: s.paths, left: 160, top: 130, w: 1680, h: 1050, url: "xplaind.in/paths" })}`,
+            body: `${backdrop(`linear-gradient(160deg,${T.paper},${T.mint})`)}
+${win({ src: s.roles, left: 160, top: 130, w: 1680, h: 1050, url: "xplaind.in" })}`,
           }),
       },
       {
@@ -55,10 +56,10 @@ ${win({ src: s.paths, left: 160, top: 130, w: 1680, h: 1050, url: "xplaind.in/pa
           stage({
             w: 2000,
             h: 1250,
-            body: `${backdrop(`linear-gradient(150deg,#4C1D95,${V.deep})`, "rgba(167,139,250,.45)")}
+            body: `${backdrop(`linear-gradient(150deg,#1F6461,${T.ink})`, "rgba(215,233,228,.4)")}
 ${phone({ src: s["m-home"], left: 300, top: 150, w: 430 })}
 ${phone({ src: s["m-roles"], left: 785, top: 90, w: 430 })}
-${phone({ src: s["m-ready"], left: 1270, top: 150, w: 430 })}`,
+${phone({ src: s["m-learn"], left: 1270, top: 150, w: 430 })}`,
           }),
       },
       {
@@ -69,8 +70,8 @@ ${phone({ src: s["m-ready"], left: 1270, top: 150, w: 430 })}`,
           stage({
             w: 2000,
             h: 1250,
-            body: `${backdrop(`linear-gradient(160deg,#EEF2FF,#C7D2FE)`)}
-${win({ src: s.lesson, left: 160, top: 130, w: 1680, h: 1050, url: "xplaind.in" })}`,
+            body: `${backdrop(`linear-gradient(160deg,${T.paper},${T.sand})`)}
+${win({ src: s.learn, left: 160, top: 130, w: 1680, h: 1050, url: "xplaind.in" })}`,
           }),
       },
       {
@@ -81,9 +82,9 @@ ${win({ src: s.lesson, left: 160, top: 130, w: 1680, h: 1050, url: "xplaind.in" 
           stage({
             w: 2000,
             h: 1250,
-            body: `${backdrop(`linear-gradient(160deg,#F5F3FF,#DDD6FE)`)}
-${win({ src: s.topics, left: 100, top: 110, w: 1200, h: 750, url: "xplaind.in/topics", extra: "z-index:1" })}
-${win({ src: s.interview, left: 700, top: 420, w: 1200, h: 750, url: "xplaind.in/interview", extra: "z-index:2" })}`,
+            body: `${backdrop(`linear-gradient(160deg,${T.mint},#B9D6CF)`)}
+${win({ src: s.library, left: 100, top: 110, w: 1200, h: 750, url: "xplaind.in/library", extra: "z-index:1" })}
+${win({ src: s.interview, left: 700, top: 420, w: 1200, h: 750, url: "xplaind.in/interview/simulator", extra: "z-index:2" })}`,
           }),
       },
       {
@@ -94,7 +95,7 @@ ${win({ src: s.interview, left: 700, top: 420, w: 1200, h: 750, url: "xplaind.in
           stage({
             w: 1000,
             h: 1250,
-            body: `${backdrop(`linear-gradient(170deg,#A78BFA,${V.violet})`, "rgba(255,255,255,.3)")}${phone({ src: s["m-paths"], left: 285, top: 220, w: 430 })}`,
+            body: `${backdrop(`linear-gradient(170deg,#2F7A76,${T.teal})`, "rgba(255,255,255,.25)")}${phone({ src: s["m-paths"], left: 285, top: 220, w: 430 })}`,
           }),
       },
       {
@@ -105,7 +106,7 @@ ${win({ src: s.interview, left: 700, top: 420, w: 1200, h: 750, url: "xplaind.in
           stage({
             w: 1000,
             h: 1250,
-            body: `${backdrop(V.lav, "rgba(255,255,255,.7)")}${phone({ src: s["m-how"], left: 285, top: 220, w: 430 })}`,
+            body: `${backdrop(T.sand, "rgba(255,255,255,.7)")}${phone({ src: s["m-lang"], left: 285, top: 220, w: 430 })}`,
           }),
       },
     ],
