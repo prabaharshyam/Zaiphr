@@ -6,16 +6,16 @@ import { PixelTwinkle } from "@/components/effects/PixelTwinkle";
 
 /** Credibility without client names: the founder's record, stated plainly. */
 const STATS = [
-  { value: "12", label: "Years in brand & growth leadership" },
-  { value: "350+", label: "Brands partnered with" },
-  { value: "Fortune 500", label: "Multinational, brand lead across 16 European markets" },
-  { value: "Global", label: "Brand & marketing at a world-leading luxury automaker" },
+  { value: "3 regions", label: "Brands built and scaled across India, the Gulf and Europe" },
+  { value: "Day 1", label: "The success metric is agreed before anything is built" },
+  { value: "0", label: "Hand-offs between strategy, engineering and growth: one senior team" },
+  { value: "100%", label: "Of the models, code and IP we build is owned by you" },
 ];
 
 export function FounderBand() {
   return (
     <section aria-labelledby="founder-heading" className="theme-light relative z-10 overflow-hidden border-t border-line bg-bg py-24 md:py-32">
-      <PixelTwinkle className="absolute right-0 bottom-0 h-[70%] w-[62%]" />
+      <PixelTwinkle className="absolute right-0 bottom-0 hidden h-[70%] w-[62%] lg:block" />
       <div className="container-x relative grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-5">
           <p className="label-mono text-muted">( Leadership )</p>
