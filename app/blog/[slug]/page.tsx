@@ -4,6 +4,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote-client/rsc";
 import { site } from "@/config/site";
+import { about } from "@/config/about";
 import { formatPostDate, getPost, getPosts, relatedPosts } from "@/lib/blog";
 import { mdxOptions } from "@/lib/mdx";
 import { blogComponents } from "@/components/blog/mdx";
@@ -39,6 +40,8 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
   if (!post) notFound();
   const url = `${site.url}/blog/${post.slug}`;
   const related = relatedPosts(post);
+  // Flagship Insights are authored by the founder; Labs field guides by the team.
+  const founder = post.collection === "insights" ? about.founder : null;
 
   const schema = [
     {
@@ -49,7 +52,9 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
       image: `${site.url}${post.cover}`,
       datePublished: post.date,
       dateModified: post.updated ?? post.date,
-      author: { "@type": "Organization", name: `${site.name} team`, url: site.url },
+      author: founder
+        ? { "@type": "Person", name: founder.name, jobTitle: founder.role, url: `${site.url}/about#founder`, image: `${site.url}${founder.photo}`, sameAs: [founder.linkedin] }
+        : { "@type": "Organization", name: `${site.name} team`, url: site.url },
       publisher: { "@type": "Organization", name: site.name, url: site.url, logo: { "@type": "ImageObject", url: `${site.url}/icon-512.png` } },
       mainEntityOfPage: url,
       keywords: post.tags.join(", "),
@@ -60,7 +65,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: site.url },
-        { "@type": "ListItem", position: 2, name: "Blog", item: `${site.url}/blog` },
+        post.collection === "labs" ? { "@type": "ListItem", position: 2, name: "Labs", item: `${site.url}/labs` } : { "@type": "ListItem", position: 2, name: "Insights", item: `${site.url}/blog` },
         { "@type": "ListItem", position: 3, name: post.title, item: url },
       ],
     },
@@ -88,7 +93,17 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
         <p className="mt-6 max-w-2xl text-xl leading-relaxed text-muted">{post.description}</p>
         <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-6">
           <p className="label-mono text-[0.65rem] text-muted">
-            {site.name} team · <time dateTime={post.date}>{formatPostDate(post.date)}</time> · {post.minutes} min read
+            {founder ? (
+              <TransitionLink href="/about#founder" className="inline-flex items-center gap-2 align-middle text-text hover:underline">
+                <span className="relative inline-block h-6 w-6 overflow-hidden rounded-full border border-line">
+                  <Image src={founder.photo} alt="" fill sizes="24px" className="object-cover object-top" />
+                </span>
+                {founder.name}
+              </TransitionLink>
+            ) : (
+              <>{site.name} team</>
+            )}{" "}
+            · <time dateTime={post.date}>{formatPostDate(post.date)}</time> · {post.minutes} min read
             {post.updated && <> · Updated <time dateTime={post.updated}>{formatPostDate(post.updated)}</time></>}
           </p>
           <Share url={url} title={post.title} />
@@ -111,6 +126,34 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
           <MDXRemote source={post.body} options={mdxOptions} components={blogComponents} />
         </div>
       </div>
+
+      {founder && (
+        <section aria-label="About the author" className="container-x mt-16 grid grid-cols-1 lg:grid-cols-12">
+          <div className="flex items-start gap-5 rounded-3xl border border-line bg-bg-2 p-6 md:p-8 lg:col-span-8 lg:col-start-5 xl:col-span-7">
+            <span className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full border border-line">
+              <Image src={founder.photo} alt={founder.name} fill sizes="64px" className="object-cover object-top" />
+            </span>
+            <div>
+              <p className="label-mono text-[0.6rem] text-muted">Written by</p>
+              <p className="mt-1 text-lg font-medium">
+                {founder.name} <span className="text-muted">· {founder.role}, {site.name}</span>
+              </p>
+              <p className="mt-2 text-sm leading-relaxed text-muted">
+                Twelve years in brand and growth leadership, including at a Fortune 500 multinational and a world-leading luxury
+                automaker, and 350+ brands since. Now building private models, agents and platforms companies own.
+              </p>
+              <p className="mt-4 flex gap-5">
+                <TransitionLink href="/about#founder" className="label-mono text-text underline-offset-4 hover:underline">
+                  About →
+                </TransitionLink>
+                <a href={founder.linkedin} target="_blank" rel="noopener noreferrer" className="label-mono text-muted underline-offset-4 hover:text-text hover:underline">
+                  LinkedIn ↗
+                </a>
+              </p>
+            </div>
+          </div>
+        </section>
+      )}
 
       {post.faq.length > 0 && (
         <section aria-labelledby="post-faq" className="container-x mt-16 grid grid-cols-1 gap-12 lg:grid-cols-12">
