@@ -11,7 +11,9 @@ export const mainNav: NavItem[] = [
 ];
 
 /** Routes drawn on the light editorial surface: the nav switches to match. */
-export const lightRoutes = ["/", "/services"];
+const LIGHT_EXACT = ["/", "/services", "/about"];
+const LIGHT_PREFIX = ["/services/"];
+export const isLightRoute = (path: string) => LIGHT_EXACT.includes(path) || LIGHT_PREFIX.some((p) => path.startsWith(p));
 
 export const footerNav: { title: string; items: NavItem[] }[] = [
   {

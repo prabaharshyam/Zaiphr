@@ -4,17 +4,15 @@ import { notFound } from "next/navigation";
 import { getService, services } from "@/config/services";
 import { serviceDetails } from "@/config/service-details";
 import { site } from "@/config/site";
-import { getProjects, toCard } from "@/lib/work";
-import { SceneLoader } from "@/components/three/SceneLoader";
-import { ServiceHero } from "@/components/sections/service/ServiceHero";
-import { ProblemSolution } from "@/components/sections/service/ProblemSolution";
-import { Deliverables } from "@/components/sections/service/Deliverables";
-import { IndustryUseCases } from "@/components/sections/service/IndustryUseCases";
-import { ServiceProcess } from "@/components/sections/service/ServiceProcess";
-import { Engagements } from "@/components/sections/service/Engagements";
+import { getProjects, isConcept, toCard } from "@/lib/work";
+import { CapabilityHero } from "@/components/sections/capability/CapabilityHero";
+import { Challenge, Delivers, Steps } from "@/components/sections/capability/CapabilityBody";
+import { Industries } from "@/components/sections/capability/Industries";
+import { Partner } from "@/components/sections/landing/Partner";
+import { Trust } from "@/components/sections/landing/Trust";
 import { Faq } from "@/components/sections/service/Faq";
 import { ProjectCard } from "@/components/work/ProjectCard";
-import { Eyebrow } from "@/components/ui/SectionHeading";
+import { EditorialHead } from "@/components/ui/EditorialHead";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 import { JsonLd } from "@/components/seo/JsonLd";
 
@@ -51,8 +49,9 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
 
   const i = services.findIndex((s) => s.slug === slug);
   const next = services[(i + 1) % services.length];
+  // Only shipped client work: concept builds are shown on /work, where they're labelled.
   const projects = getProjects()
-    .filter((p) => p.services.includes(slug))
+    .filter((p) => p.services.includes(slug) && !isConcept(p))
     .map(toCard);
 
   return (
@@ -90,23 +89,16 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
           },
         ]}
       />
-      {/* The core starts in this service's form (1–7). */}
-      <SceneLoader form={i + 1} />
-      <div id="scene-zone">
-        <ServiceHero service={service} detail={detail} />
-      </div>
-      <ProblemSolution detail={detail} />
-      <Deliverables detail={detail} />
-      <IndustryUseCases detail={detail} title={service.title} />
-      <ServiceProcess detail={detail} />
+      <CapabilityHero service={service} detail={detail} />
+      <Challenge detail={detail} />
+      <Delivers detail={detail} />
+      <Industries detail={detail} title={service.title} />
+      <Steps detail={detail} />
 
       {projects.length > 0 && (
-        <section aria-labelledby="sw-heading" className="relative z-10 border-t border-line bg-bg py-24 md:py-32">
+        <section aria-labelledby="sw-heading" className="theme-light relative z-10 border-t border-line bg-bg py-24 md:py-32">
           <div className="container-x">
-            <Eyebrow index="05">Showcase</Eyebrow>
-            <h2 id="sw-heading" className="font-display-tight mt-5 text-[clamp(2.2rem,4.6vw,4.4rem)]">
-              Related work.
-            </h2>
+            <EditorialHead id="sw-heading" label="Selected work" title="Shipped" tail="and in use." />
             <div className="mt-14 grid grid-cols-1 gap-x-6 gap-y-14 md:grid-cols-2">
               {projects.map((p) => (
                 <ProjectCard key={p.slug} p={p} />
@@ -116,14 +108,15 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
         </section>
       )}
 
-      <Engagements serviceSlug={service.slug} />
+      <Partner />
+      <Trust />
 
-      <section aria-labelledby="faq-heading" className="relative z-10 bg-bg py-24 md:py-32">
+      <section aria-labelledby="faq-heading" className="theme-light relative z-10 bg-bg py-24 md:py-32">
         <div className="container-x grid grid-cols-1 gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <Eyebrow index="07">FAQ</Eyebrow>
-            <h2 id="faq-heading" className="font-display-tight mt-5 text-[clamp(2.2rem,4vw,3.6rem)]">
-              Questions, answered.
+            <p className="label-mono text-muted">( FAQ )</p>
+            <h2 id="faq-heading" className="mt-6 font-editorial text-[clamp(2.4rem,4.4vw,4.4rem)] leading-[0.98]">
+              Questions, <span className="italic text-muted">answered.</span>
             </h2>
           </div>
           <div className="lg:col-span-8">
@@ -132,12 +125,13 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
         </div>
       </section>
 
-      <section className="relative z-10 border-t border-line bg-bg">
-        <TransitionLink href={`/services/${next.slug}`} data-cursor="Next" className="group container-x block py-20">
+      <section className="theme-light relative z-10 border-t border-line bg-bg-2">
+        <TransitionLink href={`/services/${next.slug}`} data-cursor="Next" className="group container-x block py-20 md:py-28">
           <p className="label-mono text-muted">Next capability · {next.index}</p>
-          <p className="font-display-wide mt-4 text-[clamp(1.8rem,8vw,7rem)] transition-colors group-hover:text-signature">
-            {next.title} →
+          <p className="mt-5 font-editorial text-[clamp(2.4rem,7vw,7rem)] leading-[0.95] transition-colors group-hover:text-accent">
+            {next.title} <span aria-hidden>→</span>
           </p>
+          <p className="mt-4 max-w-xl text-lg text-muted italic">{next.outcome}</p>
         </TransitionLink>
       </section>
     </>

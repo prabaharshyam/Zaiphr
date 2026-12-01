@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { lightRoutes, mainNav } from "@/config/navigation";
+import { isLightRoute, mainNav } from "@/config/navigation";
 import { pillars, services } from "@/config/services";
 import { gsap } from "@/lib/gsap";
 import { cn } from "@/lib/utils";
@@ -48,7 +48,7 @@ export function Nav() {
   }, [pathname]);
 
   const isActive = (href: string) => pathname === href || pathname.startsWith(href + "/");
-  const light = lightRoutes.includes(pathname);
+  const light = isLightRoute(pathname);
 
   return (
     <>

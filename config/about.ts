@@ -16,7 +16,7 @@ export const about = {
     ],
   },
   mission:
-    "AI is now cheap to try and hard to get right. Most organisations have more pilots than results. We exist to close that gap: to find where AI genuinely creates value, prove it quickly, and build systems that run reliably, so AI becomes part of how the business works rather than a series of experiments.",
+    "The companies that lead the next decade will own their intelligence: models trained on their own data, agents that run their operations, and platforms and brands their customers choose. We exist to build that for them, and to make sure it works in production, not just in a demo.",
   values: [
     { title: "Ship weekly", text: "Momentum beats perfect plans. You'll see something working every week, not a big reveal at the end." },
     { title: "Honest by default", text: "Clear scope, realistic timelines, labelled concept work, and a straight answer when something isn't worth building." },
@@ -82,10 +82,10 @@ export const about = {
     closing: "Everyone has the same tools now. What you do with them is the difference.",
   },
   stack: [
-    { group: "AI & agents", items: ["Claude", "OpenAI", "Whisper / STT", "Neural TTS voices", "Vector search"] },
-    { group: "Automation", items: ["n8n", "Make", "Zapier", "WhatsApp Business API", "Twilio"] },
-    { group: "Product", items: ["Next.js", "React Native", "TypeScript", "Supabase", "Postgres"] },
-    { group: "Commerce & growth", items: ["Shopify", "Razorpay", "Stripe", "Meta Ads", "Google Ads"] },
-    { group: "Design & media", items: ["Figma", "After Effects", "Premiere Pro", "CapCut", "Runway"] },
+    { group: "Models", items: ["Open-weight LLMs", "Claude", "OpenAI", "Gemini", "Speech & voice models"] },
+    { group: "Training & evaluation", items: ["PyTorch", "Hugging Face", "vLLM", "Custom eval harnesses", "Experiment tracking"] },
+    { group: "Retrieval & agents", items: ["Vector databases", "Hybrid search", "Agent frameworks", "Tool calling", "Observability"] },
+    { group: "Platforms & cloud", items: ["AWS · GCP · Azure", "Kubernetes", "Next.js", "React Native", "Postgres"] },
+    { group: "Brand & growth", items: ["Figma", "After Effects", "Analytics", "Performance media", "CRM & lifecycle"] },
   ],
 };
