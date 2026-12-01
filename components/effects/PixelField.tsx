@@ -60,6 +60,15 @@ export function PixelField({
 
       cols = Math.floor(w / cell);
       rows = Math.floor(h / cell);
+      // Hidden (e.g. display:none on phones) or too small: nothing to draw. getImageData on a
+      // zero-size canvas throws, which would take the whole page down.
+      if (cols < 2 || rows < 2) {
+        cells = [];
+        heat = new Float32Array(0);
+        index = new Int32Array(0);
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        return;
+      }
       // Rasterise the mark at grid resolution and keep the cells it covers.
       const off = document.createElement("canvas");
       off.width = cols;
@@ -120,7 +129,7 @@ export function PixelField({
       const rect = canvas.getBoundingClientRect();
       const px = e.clientX - rect.left;
       const py = e.clientY - rect.top;
-      if (px < -radius || py < -radius || px > rect.width + radius || py > rect.height + radius) return;
+      if (!cells.length || px < -radius || py < -radius || px > rect.width + radius || py > rect.height + radius) return;
       const ox = (w - cols * cell) / 2;
       const oy = (h - rows * cell) / 2;
       const span = Math.ceil(radius / cell);
@@ -139,8 +148,17 @@ export function PixelField({
       if (!raf) raf = requestAnimationFrame(loop);
     };
 
-    build();
-    const ro = new ResizeObserver(() => build());
+    const safeBuild = () => {
+      try {
+        build();
+      } catch {
+        // Decorative only: never let the effect break the page.
+        cells = [];
+        heat = new Float32Array(0);
+      }
+    };
+    safeBuild();
+    const ro = new ResizeObserver(() => safeBuild());
     ro.observe(canvas);
     if (interactive) window.addEventListener("pointermove", onMove, { passive: true });
     return () => {
