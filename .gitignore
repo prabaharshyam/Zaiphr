@@ -12,3 +12,5 @@ next-env.d.ts
 .mockup-tmp.html
 .blog-cover-tmp.html
 scripts/work/.cache
+scripts/labs/**/ckpt-*
+scripts/labs/**/venv

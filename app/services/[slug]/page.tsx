@@ -98,7 +98,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
       {projects.length > 0 && (
         <section aria-labelledby="sw-heading" className="theme-light relative z-10 border-t border-line bg-bg py-24 md:py-32">
           <div className="container-x">
-            <EditorialHead id="sw-heading" label="Selected work" title="Shipped" tail="and in use." />
+            <EditorialHead id="sw-heading" label="Proof" title="Shipped" tail="and measured." />
             <div className="mt-14 grid grid-cols-1 gap-x-6 gap-y-14 md:grid-cols-2">
               {projects.map((p) => (
                 <ProjectCard key={p.slug} p={p} />

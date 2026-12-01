@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
-import { getProjects, isConcept, toCard } from "@/lib/work";
+import { getProjects, isClientWork, isConcept, isLabsDemo, toCard } from "@/lib/work";
 import { EditorialHead } from "@/components/ui/EditorialHead";
 import { ProjectCard } from "@/components/work/ProjectCard";
 
@@ -13,7 +13,8 @@ export const metadata: Metadata = pageMeta({
 
 export default function WorkPage() {
   const all = getProjects();
-  const shipped = all.filter((p) => !isConcept(p)).map(toCard);
+  const shipped = all.filter((p) => isClientWork(p)).map(toCard);
+  const labs = all.filter((p) => isLabsDemo(p)).map(toCard);
   const studio = all.filter((p) => isConcept(p)).map(toCard);
   return (
     <div className="theme-light bg-bg">
@@ -35,6 +36,27 @@ export default function WorkPage() {
             <EditorialHead id="shipped-heading" label="Shipped" title="Live" tail="and in use." note="Platforms we've designed and engineered for clients. Each links to the live product." />
             <ul className="mt-14 grid grid-cols-1 gap-x-6 gap-y-14 md:grid-cols-2">
               {shipped.map((p) => (
+                <li key={p.slug}>
+                  <ProjectCard p={p} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      {labs.length > 0 && (
+        <section aria-labelledby="labs-heading" className="relative z-10 border-t border-line py-24 md:py-28">
+          <div className="container-x">
+            <EditorialHead
+              id="labs-heading"
+              label="Labs"
+              title="Measured,"
+              tail="not mocked up."
+              note="Real systems we build and benchmark in our labs on public data, with every number reproducible."
+            />
+            <ul className="mt-14 grid grid-cols-1 gap-x-6 gap-y-14 md:grid-cols-2">
+              {labs.map((p) => (
                 <li key={p.slug}>
                   <ProjectCard p={p} />
                 </li>

@@ -4,7 +4,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote-client/rsc";
 import { mdxOptions } from "@/lib/mdx";
-import { getProject, getProjects, isConcept } from "@/lib/work";
+import { getProject, getProjects, isConcept, isLabsDemo } from "@/lib/work";
 import { services } from "@/config/services";
 import { Button } from "@/components/ui/Button";
 import { TransitionLink } from "@/components/ui/TransitionLink";
@@ -33,6 +33,7 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
   const next = all[(all.findIndex((x) => x.slug === p.slug) + 1) % all.length];
   const serviceNames = p.services.map((s) => services.find((x) => x.slug === s)?.title ?? s);
   const concept = isConcept(p);
+  const labs = isLabsDemo(p);
   const facts = [
     ["Client", p.client],
     ["Industry", p.industry],
@@ -50,7 +51,11 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
           </TransitionLink>
           <span aria-hidden>/</span>
           <span>{p.client}</span>
-          {concept && <span className="rounded-full border border-line-strong px-2 py-0.5 text-[0.56rem]">{p.label === "Showcase Build" ? "Showcase build" : "Concept"}</span>}
+          {(concept || labs) && (
+            <span className="rounded-full border border-line-strong px-2 py-0.5 text-[0.56rem]">
+              {p.label === "Showcase Build" ? "Showcase build" : labs ? "Labs demo · public data" : "Concept"}
+            </span>
+          )}
         </nav>
         <h1 className="rise mt-8 max-w-[18ch] font-editorial text-[clamp(2.8rem,6.8vw,7rem)] leading-[0.95] tracking-[-0.03em]" style={{ animationDelay: "0.08s" }}>
           {p.title}
@@ -102,7 +107,9 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
         <p className="label-mono text-[0.62rem] text-muted md:col-span-3">
           {concept
             ? "* Concept project for a fictional brand. Figures are design targets and projections, not client results."
-            : `* Live at ${p.live?.replace(/^https?:\/\//, "") ?? "launch"}. Figures describe what shipped, not traffic or sales.`}
+            : labs
+              ? "* Zaiphr Labs demo on public data. Figures are measured results on the held-out test set, reproducible from the method described below."
+              : `* Live at ${p.live?.replace(/^https?:\/\//, "") ?? "launch"}. Figures describe what shipped, not traffic or sales.`}
         </p>
       </section>
 

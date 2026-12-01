@@ -1,4 +1,4 @@
-import { getProjects, isConcept, toCard } from "@/lib/work";
+import { getProjects, isClientWork, isLabsDemo, toCard } from "@/lib/work";
 import { ProjectCard } from "@/components/work/ProjectCard";
 import { Button } from "@/components/ui/Button";
 
@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/Button";
 export function SelectedWork() {
   // Shipped client work only: concept and showcase builds stay on /work, where they're labelled.
   const projects = getProjects()
-    .filter((p) => !isConcept(p))
+    .filter((p) => isClientWork(p) || isLabsDemo(p))
     .slice(0, 4)
     .map(toCard);
   if (!projects.length) return null;
@@ -17,7 +17,7 @@ export function SelectedWork() {
           <div>
             <p className="label-mono text-muted">( Selected work )</p>
             <h2 id="work-heading" className="mt-6 font-editorial text-[clamp(2.4rem,5vw,5rem)] leading-[0.98]">
-              Shipped, live <span className="italic text-muted">and in use.</span>
+              Shipped, live <span className="italic text-muted">and measured.</span>
             </h2>
           </div>
           <Button href="/work" variant="outline">

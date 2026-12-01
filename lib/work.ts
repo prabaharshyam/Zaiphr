@@ -13,8 +13,12 @@ export interface Project {
   slug: string;
   title: string;
   client: string;
-  /** Live Project / Client Project = real, shipped work. Concept Project / Showcase Build = fictional brands. */
-  label: "Concept Project" | "Showcase Build" | "Client Project" | "Live Project";
+  /**
+   * Live Project / Client Project = real, shipped client work.
+   * Labs Demo = real work by Zaiphr Labs on public data, with measured results (no client).
+   * Concept Project / Showcase Build = fictional brands.
+   */
+  label: "Concept Project" | "Showcase Build" | "Client Project" | "Live Project" | "Labs Demo";
   service: string;
   services: string[];
   industry: string;
@@ -57,6 +61,10 @@ export const getProject = (slug: string) => getProjects().find((p) => p.slug ===
 
 /** True for fictional-brand work, whose figures are design targets rather than results. */
 export const isConcept = (p: Pick<Project, "label">) => p.label === "Concept Project" || p.label === "Showcase Build";
+/** Real, measured work by Zaiphr Labs on public data (not client work). */
+export const isLabsDemo = (p: Pick<Project, "label">) => p.label === "Labs Demo";
+/** Shipped client work only. */
+export const isClientWork = (p: Pick<Project, "label">) => !isConcept(p) && !isLabsDemo(p);
 
 export const toCard = (p: Project): ProjectCardData => ({
   slug: p.slug,
