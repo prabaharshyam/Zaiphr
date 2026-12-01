@@ -1,6 +1,7 @@
 import { site } from "@/config/site";
 import { Button } from "@/components/ui/Button";
 import { SystemConsole } from "./SystemConsole";
+import { PixelField } from "@/components/effects/PixelField";
 
 /**
  * Light editorial hero. The h1 is plain text (no split-text duplication), so search engines
@@ -9,6 +10,8 @@ import { SystemConsole } from "./SystemConsole";
 export function LandingHero() {
   return (
     <section className="theme-light relative z-10 overflow-hidden bg-bg pt-[calc(var(--nav-h)+9vh)] pb-20 md:pb-28">
+      {/* The mark as a faint pixel grid; squares glow under the pointer. */}
+      <PixelField className="absolute top-[var(--nav-h)] right-0 hidden h-[min(66vh,640px)] w-[min(56vw,820px)] md:block" />
       <div className="container-x relative">
         <p className="rise label-mono flex items-center gap-3 text-muted">
           <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden />
