@@ -6,7 +6,7 @@ import { PixelTwinkle } from "@/components/effects/PixelTwinkle";
 
 /** Credibility without client names: the founder's record, stated plainly. */
 const STATS = [
-  { value: "3 regions", label: "Brands built and scaled across India, the Gulf and Europe" },
+  { value: "6", label: "Capabilities under one roof, from private models and AI agents to platforms and brand" },
   { value: "Day 1", label: "The success metric is agreed before anything is built" },
   { value: "0", label: "Hand-offs between strategy, engineering and growth: one senior team" },
   { value: "100%", label: "Of the models, code and IP we build is owned by you" },
