@@ -263,6 +263,13 @@ Run these from the repo root. They need Chromium; on the build machine it was `/
 - **Experience is described as "12 years building and scaling products"** (hero slot: "12 years · Building products &
   scaling"). The same wording is used on the homepage, `/about`, the FAQ, the Brand & Growth page, blog author cards and
   `llms.txt`. Don't reintroduce "brand and growth leadership".
+- **Name and markets: keep "Zaiphr", and don't target Canada.** A small AI consultancy in New Brunswick, Canada, trades as
+  "Zaiphr AI" and holds zaiphr.ai; zaiphr.com is also taken. The founder decided (December 2026) to keep the name, file the
+  trademark in India and extend it abroad, and stay out of the Canadian market. In practice:
+  - Never name Canada, Canadian cities or Canada-specific offers in copy, case studies, ads or sales outreach.
+  - Don't run paid campaigns targeted at Canada.
+  - Keep JSON-LD `areaServed` as "Worldwide" (no country list).
+  - Use "Zaiphr Labs" consistently, so searches find this company rather than the Canadian one.
 - **Credential row and leadership figures don't repeat each other.**
   - Credential slots: 12 years (building products & scaling), 350+ brands, Fortune 500, 16 European markets, luxury
     automaker, Labs 62% → 89.5%, your cloud.
@@ -276,7 +283,12 @@ These need the founder:
 
 - **Client proof:** permissioned client case studies, logos for the credential slots and written testimonials. This is the
   biggest gap against the top 1%.
-- **Domain:** a `.com` or `.ai` domain to match the global positioning.
+- **Domain:** buy zaiphrlabs.com (available at last check; zaiphr.com and zaiphr.ai are taken), then connect it in Vercel
+  and update the site URL, `llms.txt`, the sitemap and this document.
+- **Trademark:** "Zaiphr" showed as available on India's register (Vakilsearch check, December 2026). File in India for
+  the word mark and the name + logo, in Class 42 (AI and software services), Class 35 (branding, marketing and consulting)
+  and Class 9 if shipping software. Then extend through the Madrid Protocol within six months to keep the India filing date,
+  excluding Canada. Ask the attorney whether the Canadian firm's prior use affects anything outside Canada.
 - **Older pages not yet restyled** to the editorial system: `/news`, `/tools`, `/labs` sub-pages, `/admin` and `/legal`.
 - **Certifications:** add SOC 2, ISO or similar to Trust only once actually held.
 
