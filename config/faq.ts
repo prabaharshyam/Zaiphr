@@ -29,7 +29,7 @@ export const companyFaqs: { q: string; a: string }[] = [
   },
   {
     q: "Who leads Zaiphr Labs?",
-    a: "Zaiphr is led by a founder with 12 years in brand and growth leadership, including at a Fortune 500 multinational and a world-leading luxury automaker, who has partnered with more than 350 brands. Every engagement is run by senior people.",
+    a: "Zaiphr is led by a founder with 12 years building and scaling products, including at a Fortune 500 multinational and a world-leading luxury automaker, who has partnered with more than 350 brands. Every engagement is run by senior people.",
   },
   {
     q: "Who does Zaiphr Labs work with?",

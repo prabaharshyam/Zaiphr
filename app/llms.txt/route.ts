@@ -21,7 +21,7 @@ ${site.positioning}
 - Serves: companies worldwide (remote-first)
 - Founded: 2026
 - What we are: an applied AI company. Thesis: ${site.thesis.lead} ${site.thesis.follow}
-- Leadership: a founder with 12 years in brand and growth leadership (a Fortune 500 multinational across 16 European markets, and a world-leading luxury automaker) and 350+ brand partnerships
+- Leadership: a founder with 12 years building and scaling products (a Fortune 500 multinational across 16 European markets, and a world-leading luxury automaker) and 350+ brand partnerships
 - Email: ${site.email}
 - Phone / WhatsApp: ${site.phone}
 - Book a strategy call: ${u("/contact")}

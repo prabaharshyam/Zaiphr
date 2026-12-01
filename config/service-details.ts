@@ -272,7 +272,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
   "brand-growth": {
     headline: "Brands built for category leadership, and the engines that grow them.",
     intro:
-      "Great technology still has to win a market. Led by a founder with 12 years in brand and growth leadership and 350+ brand partnerships, we build the positioning, name and identity that make you the obvious choice, then the AI-assisted growth engine that scales it.",
+      "Great technology still has to win a market. Led by a founder with 12 years building and scaling products and 350+ brand partnerships, we build the positioning, name and identity that make you the obvious choice, then the AI-assisted growth engine that scales it.",
     problems: [
       "A product that's better than the competition, but doesn't look or sound it",
       "Positioning that tries to say everything and ends up saying nothing",

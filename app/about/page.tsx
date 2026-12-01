@@ -10,7 +10,7 @@ import { Testimonials } from "@/components/sections/Testimonials";
 export const metadata: Metadata = pageMeta({
   title: "About Zaiphr Labs: Applied AI, built on craft",
   description:
-    "Zaiphr Labs is an applied AI company led by a founder with 12 years in brand and growth leadership and 350+ brand partnerships. We build private models, agents and platforms companies own.",
+    "Zaiphr Labs is an applied AI company led by a founder with 12 years building and scaling products and 350+ brand partnerships. We build private models, agents and platforms companies own.",
   path: "/about",
   image: "/og/about.jpg",
 });

@@ -6,12 +6,12 @@ export const about = {
     photo: "/team/shyam-prabahar.jpg",
     linkedin: "https://www.linkedin.com/in/shyam-prabahar/",
     bio: [
-      "Twelve years building brands that lead their categories, now building the AI that runs them.",
+      "Twelve years building and scaling products that lead their categories, now building the AI that runs them.",
       "Before Zaiphr, Shyam led brand and marketing for a Fortune 500 multinational across 16 European markets, and for a world-leading luxury automaker. Since then, Shyam has partnered with more than 350 brands, from first-time founders to established enterprises across India, the Gulf, Europe and the US.",
       "Zaiphr exists because the companies that win the next decade will own their intelligence: models trained on their data, agents that run their operations and brands customers choose. Shyam leads every engagement personally.",
     ],
     stats: [
-      { value: "12", label: "Years in brand & growth leadership" },
+      { value: "12", label: "Years building products & scaling" },
       { value: "350+", label: "Brands partnered with" },
       { value: "F500", label: "Brand lead, 16 European markets" },
       { value: "Global", label: "Luxury automaker brand & marketing" },

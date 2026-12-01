@@ -23,7 +23,7 @@ export function FounderBand() {
             Led by an operator, <span className="text-muted italic">not an agency.</span>
           </h2>
           <p className="mt-8 max-w-md text-lg leading-relaxed text-muted">
-            Our founder has spent twelve years building and scaling brands, at a Fortune 500 multinational, at a world-leading
+            Our founder has spent twelve years building and scaling products, at a Fortune 500 multinational, at a world-leading
             luxury automaker and alongside more than 350 companies. Zaiphr pairs that market instinct with frontier AI
             engineering, so what we build gets adopted, not just deployed.
           </p>

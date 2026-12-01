@@ -260,6 +260,9 @@ Run these from the repo root. They need Chromium; on the build machine it was `/
   dark.
 - **Insights vs Labs.** Insights holds enterprise articles under the founder's byline. The older India and SMB guides stay in
   Labs (`collection: "labs"`).
+- **Experience is described as "12 years building and scaling products"** (hero slot: "12 years · Building products &
+  scaling"). The same wording is used on the homepage, `/about`, the FAQ, the Brand & Growth page, blog author cards and
+  `llms.txt`. Don't reintroduce "brand and growth leadership".
 - **Credential row and leadership figures don't repeat each other.**
   - Credential slots: 12 years (building products & scaling), 350+ brands, Fortune 500, 16 European markets, luxury
     automaker, Labs 62% → 89.5%, your cloud.
@@ -274,9 +277,6 @@ These need the founder:
 - **Client proof:** permissioned client case studies, logos for the credential slots and written testimonials. This is the
   biggest gap against the top 1%.
 - **Domain:** a `.com` or `.ai` domain to match the global positioning.
-- **Experience wording:** the hero says "12 years building products & scaling". Elsewhere it still reads "12 years in brand
-  and growth leadership": the leadership paragraph, `/about`, `config/faq.ts`, the Brand & Growth page and `llms.txt`.
-  Align these if wanted.
 - **Older pages not yet restyled** to the editorial system: `/news`, `/tools`, `/labs` sub-pages, `/admin` and `/legal`.
 - **Certifications:** add SOC 2, ISO or similar to Trust only once actually held.
 
