@@ -7,6 +7,8 @@ import { Eyebrow } from "@/components/ui/SectionHeading";
 import { RevealText } from "@/components/ui/RevealText";
 import { Button } from "@/components/ui/Button";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { formatPostDate, getPosts } from "@/lib/blog";
+import { PostCard } from "@/components/blog/PostCard";
 
 export const metadata: Metadata = pageMeta({
   title: "Zaiphr Labs: AI prototyping, research and products",
@@ -76,6 +78,7 @@ const principles = [
 ];
 
 export default function LabsPage() {
+  const guides = getPosts("labs");
   return (
     <>
       <JsonLd
@@ -183,6 +186,29 @@ export default function LabsPage() {
           </dl>
         </div>
       </section>
+
+      {guides.length > 0 && (
+        <section id="field-guides" aria-labelledby="labs-guides" className="scroll-mt-24 border-t border-line py-24 md:py-32">
+          <div className="container-x">
+            <Eyebrow index="05">Field guides</Eyebrow>
+            <h2 id="labs-guides" className="font-display-tight mt-5 max-w-3xl text-[clamp(2.2rem,4.6vw,4.4rem)]">
+              Practical playbooks for growing businesses.
+            </h2>
+            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">
+              Hands-on guides from the labs: automation, voice agents, websites and growth for founders and small teams.
+            </p>
+            <ul className="mt-14 grid grid-cols-1 gap-x-6 gap-y-14 md:grid-cols-2 lg:grid-cols-3">
+              {guides.map((p) => (
+                <li key={p.slug}>
+                  <PostCard
+                    post={{ slug: p.slug, title: p.title, description: p.description, category: p.category, date: p.date, dateLabel: formatPostDate(p.date), minutes: p.minutes, cover: p.cover }}
+                  />
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       <section className="border-t border-line py-24 md:py-32">
         <div className="container-x flex flex-col items-start justify-between gap-10 md:flex-row md:items-end">

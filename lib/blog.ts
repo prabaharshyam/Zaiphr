@@ -11,8 +11,15 @@ import { headingId } from "@/lib/blog-shared";
 export const BLOG_CATEGORIES = ["AI for Business", "Automation", "Websites & Apps", "Marketing & Growth"] as const;
 export type BlogCategory = (typeof BLOG_CATEGORIES)[number];
 
+/**
+ * "insights" = flagship enterprise articles shown on /blog.
+ * "labs" = practical field guides (mostly small-business), listed on /labs; URLs stay under /blog.
+ */
+export type Collection = "insights" | "labs";
+
 export interface Post {
   slug: string;
+  collection: Collection;
   title: string;
   description: string;
   date: string;
@@ -40,6 +47,7 @@ function readPost(file: string): Post {
   });
   return {
     slug,
+    collection: data.collection === "labs" ? "labs" : "insights",
     title: String(data.title),
     description: String(data.description),
     date: String(data.date),
@@ -56,24 +64,24 @@ function readPost(file: string): Post {
   };
 }
 
-/** Newest first. Posts dated in the future stay hidden until their day. */
-export function getPosts(): Post[] {
+/** Newest first. Posts dated in the future stay hidden until their day. Pass a collection to filter. */
+export function getPosts(collection?: Collection): Post[] {
   if (!fs.existsSync(DIR)) return [];
   const today = new Date().toISOString().slice(0, 10);
   return fs
     .readdirSync(DIR)
     .filter((f) => f.endsWith(".mdx"))
     .map(readPost)
-    .filter((p) => p.date <= today)
+    .filter((p) => p.date <= today && (!collection || p.collection === collection))
     .sort((a, b) => b.date.localeCompare(a.date));
 }
 
 export const getPost = (slug: string) => getPosts().find((p) => p.slug === slug);
 
-/** Same service first, then same category, then newest. */
+/** Same collection only; same service first, then same category, then newest. */
 export function relatedPosts(post: Post, n = 3) {
   const score = (p: Post) => (p.service === post.service ? 2 : 0) + (p.category === post.category ? 1 : 0);
-  return getPosts()
+  return getPosts(post.collection)
     .filter((p) => p.slug !== post.slug)
     .sort((a, b) => score(b) - score(a) || b.date.localeCompare(a.date))
     .slice(0, n);

@@ -76,7 +76,11 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
 
       <header className="container-x pt-[calc(var(--nav-h)+8vh)] pb-12">
         <nav aria-label="Breadcrumb" className="label-mono text-[0.65rem] text-muted">
-          <TransitionLink href="/blog" className="hover:text-text">Blog</TransitionLink>
+          {post.collection === "labs" ? (
+            <TransitionLink href="/labs#field-guides" className="hover:text-text">Labs · Field guides</TransitionLink>
+          ) : (
+            <TransitionLink href="/blog" className="hover:text-text">Insights</TransitionLink>
+          )}
           <span className="mx-2">/</span>
           <span className="text-accent">{post.category}</span>
         </nav>
@@ -124,7 +128,9 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
           <div className="container-x">
             <div className="flex items-end justify-between gap-6">
               <h2 id="related" className="font-editorial text-[clamp(2rem,3.4vw,3rem)]">Keep reading</h2>
-              <TransitionLink href="/blog" className="label-mono text-muted hover:text-accent">All articles →</TransitionLink>
+              <TransitionLink href={post.collection === "labs" ? "/labs#field-guides" : "/blog"} className="label-mono text-muted hover:text-accent">
+                {post.collection === "labs" ? "All field guides →" : "All insights →"}
+              </TransitionLink>
             </div>
             <ul className="mt-12 grid grid-cols-1 gap-x-6 gap-y-14 md:grid-cols-3">
               {related.map((r) => (

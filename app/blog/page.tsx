@@ -27,7 +27,7 @@ const toCard = (p: Post): PostCardData => ({
 });
 
 export default function BlogPage() {
-  const posts = getPosts();
+  const posts = getPosts("insights");
   const featured = posts.find((p) => p.featured) ?? posts[0];
   const rest = posts.filter((p) => p !== featured);
   const categories = BLOG_CATEGORIES.filter((c) => rest.some((p) => p.category === c));

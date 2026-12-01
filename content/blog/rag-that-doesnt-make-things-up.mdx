@@ -1,0 +1,101 @@
+---
+collection: "insights"
+title: "RAG that doesn't make things up: building enterprise knowledge AI people trust"
+description: "Why retrieval-augmented generation demos fail in production, the five layers that make enterprise knowledge AI accurate and permission-aware, and how to measure it before anyone relies on it."
+date: "2026-11-26"
+category: "AI for Business"
+tags: ["rag", "retrieval-augmented generation", "enterprise search", "knowledge management", "evaluation", "llm"]
+service: "enterprise-knowledge-ai"
+featured: false
+faq:
+  - q: "What is retrieval-augmented generation (RAG)?"
+    a: "RAG is a pattern where an AI system first retrieves relevant passages from your own documents and data, then writes an answer based on them, ideally with citations. It lets a general-purpose model answer questions about your business without being retrained."
+  - q: "Can RAG completely stop hallucinations?"
+    a: "No system eliminates them entirely, but good RAG reduces them sharply: the model is instructed to answer only from retrieved sources, shows those sources, and says so when the answer isn't in your content. Measuring faithfulness on a test set tells you how well it's working."
+  - q: "How do we stop people seeing documents they shouldn't?"
+    a: "Carry the access rules from your source systems into the search index, and filter retrieval by the user's permissions before anything reaches the model. Never rely on the model itself to withhold information."
+  - q: "How long does it take to build an enterprise RAG application?"
+    a: "A focused first version over a well-defined set of sources can be live with a pilot group in weeks. The work that takes time is understanding your content, permissions and the questions people really ask, not the model."
+---
+
+Retrieval-augmented generation is the most common way companies put their own knowledge into AI, and the most common source of disappointment. The demo answers ten questions beautifully. In production, it cites the wrong policy version, invents a clause, or shows someone a document they were never allowed to read.
+
+None of that is inevitable. It comes from treating RAG as a model problem when it is mostly an information problem.
+
+<KeyTakeaways>
+- Most RAG failures are retrieval failures: the right passage was never found, so the model improvised.
+- Five layers decide quality: ingestion, metadata and permissions, retrieval, grounded generation, and evaluation.
+- Permissions must be enforced at retrieval time, before anything reaches the model.
+- Build a test set from real questions and measure retrieval and faithfulness separately, before launch and continuously after.
+</KeyTakeaways>
+
+## Why RAG demos fail in production
+
+A demo uses a handful of clean documents and questions written by the people who built it. Production brings thousands of documents in mixed formats, several versions of the same policy, tables and scanned PDFs, and questions phrased the way busy people actually ask them.
+
+When retrieval doesn't surface the right passage, a model asked to be helpful will often fill the gap with something plausible. That's the hallucination users notice. The fix is rarely a better model; it's better retrieval and a model that is allowed to say "I don't know".
+
+## The five layers of trustworthy knowledge AI
+
+### 1. Ingestion and chunking
+
+Content has to arrive clean and in meaningful pieces. That means extracting text from PDFs, slides and scans properly, keeping tables intact, splitting documents along their real structure (sections, clauses, steps) rather than arbitrary lengths, and attaching the heading path so every chunk knows where it came from.
+
+### 2. Metadata and permissions
+
+Each chunk should carry its source, owner, version, date and, critically, who is allowed to see it. Stale and superseded content should be marked or removed, otherwise the system will happily quote last year's policy.
+
+<Callout type="warning" title="Permissions are not a prompt">
+Never ask the model to hide information from certain users. Filter retrieval by the user's access rights so restricted content never reaches the model in the first place.
+</Callout>
+
+### 3. Retrieval and ranking
+
+Pure vector search misses exact terms like product codes, clause numbers and names. Production systems usually combine keyword and semantic search (hybrid retrieval), then re-rank the top results with a model that judges relevance more carefully. Query rewriting helps when people ask vague or multi-part questions.
+
+### 4. Grounded generation
+
+The model is instructed to answer only from the retrieved passages, cite them, and refuse when the evidence isn't there. Answers should show their sources so users can check them in one click. For high-stakes domains, the system can quote the relevant text directly rather than paraphrase it.
+
+### 5. Evaluation
+
+You can't improve what you don't measure, and you shouldn't launch what you haven't measured.
+
+## How to measure a RAG system
+
+Build a test set of real questions from the people who will use the system, each with the source that contains the answer and what a correct answer looks like. Include questions whose answer is *not* in your content, so you can test refusal. Then measure four things separately:
+
+| Measure | Question it answers |
+|---|---|
+| Retrieval recall | Did the right passage appear in what was retrieved? |
+| Faithfulness | Is every claim in the answer supported by the retrieved text? |
+| Answer correctness | Is the answer actually right and complete? |
+| Appropriate refusal | When the answer isn't there, does the system say so? |
+
+Measuring retrieval and generation separately tells you where to fix things. If recall is low, no prompt will save you. If recall is high but faithfulness is low, the generation step needs work.
+
+<Callout type="tip" title="Keep a living test set">
+Every question users mark as wrong in production should be reviewed and, where useful, added to the test set. It becomes your regression suite for every future change.
+</Callout>
+
+## Keeping it fresh
+
+Knowledge changes daily. Ingestion should run continuously or on a schedule, detect updated and deleted documents, and re-index them. Each answer should be traceable to a specific document version, so when someone asks "why did it say that?", you can show exactly what it read.
+
+## RAG, fine-tuning, or both?
+
+RAG is the right tool for facts that change: policies, prices, product details, procedures. Fine-tuning is the right tool for behaviour: formats, terminology, tone and task skill. Many mature systems combine them, using a model fine-tuned on your domain that reads retrieved context at answer time.
+
+## A launch checklist
+
+- Sources, owners and access rules mapped and agreed
+- Clean ingestion with structure-aware chunking and version metadata
+- Permission filtering enforced at retrieval time
+- Hybrid retrieval with re-ranking
+- Answers grounded, cited and allowed to refuse
+- A test set of real questions, with retrieval and faithfulness measured
+- Feedback in the interface, logs for every answer, and an owner for quality
+
+Get those right and you have something people can rely on, which is the only kind of knowledge AI worth building.
+
+<ServiceCta service="enterprise-knowledge-ai" />

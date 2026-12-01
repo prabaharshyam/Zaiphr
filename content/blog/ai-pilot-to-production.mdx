@@ -1,0 +1,94 @@
+---
+collection: "insights"
+title: "Why most enterprise AI stalls after the pilot, and how to ship it"
+description: "The five reasons AI pilots never reach production, what changes when a system has to run every day, and a 90-day path from first use case to a measured, owned, production workflow."
+date: "2026-11-12"
+category: "Automation"
+tags: ["ai strategy", "ai in production", "agentic workflows", "automation", "evaluation", "mlops"]
+service: "autonomous-workflows"
+featured: false
+faq:
+  - q: "Why do so many AI pilots fail to reach production?"
+    a: "Usually not because the model can't do the task. Pilots stall because nobody agreed the business metric, nobody owns the system, the real data is messier than the demo data, the system was never integrated with daily tools, or there's no evaluation that proves it's safe to rely on."
+  - q: "How long should it take to get an AI workflow into production?"
+    a: "For one well-chosen workflow, a production release in around three months is realistic: a couple of weeks to define it, a few weeks to prove it on real data, and the rest to integrate, harden and launch it with monitoring."
+  - q: "Who should own an AI system once it is live?"
+    a: "A named business owner accountable for the outcome, supported by a technical owner accountable for reliability. Without both, quality drifts and nobody notices until it matters."
+  - q: "What should we measure for a production AI workflow?"
+    a: "The business metric it was built to move, plus quality on an evaluation set, the rate of human escalations and overrides, failures and their causes, latency, and cost per transaction."
+---
+
+Almost every large company now has AI pilots. Far fewer have AI running in production, every day, doing work the business depends on. The gap isn't model capability. It's everything around the model.
+
+<KeyTakeaways>
+- Pilots stall for organisational and engineering reasons far more often than model reasons.
+- Production needs a business metric, an owner, real-data evaluation, integration and monitoring.
+- Start with one workflow that's frequent, painful and measurable, and ship it properly.
+- A 90-day path is realistic: define, prove on real data, then integrate and launch.
+</KeyTakeaways>
+
+## The pilot trap
+
+Pilots are built to impress: a clean dataset, a scripted demo, a slide with a promising number. They're rarely built to answer the questions production asks: Does it work on our messiest cases? What happens when it's wrong? Who fixes it at 2 a.m.? How do we know it's still working next quarter?
+
+So the pilot gets a round of applause, a follow-up meeting, and then quietly stops.
+
+## Five reasons pilots never ship
+
+**1. No agreed metric.** "Explore AI for operations" can't succeed or fail. "Cut invoice processing time and exceptions, measured weekly" can.
+
+**2. No owner.** A pilot owned by an innovation team with no operational responsibility has nowhere to land.
+
+**3. Demo data, not real data.** Real inputs are incomplete, inconsistent and full of edge cases. A system that hasn't met them hasn't been tested.
+
+**4. No integration.** If people have to copy results from a separate tool into the system they actually use, adoption collapses within weeks.
+
+**5. No evidence it's safe.** Without an evaluation set and clear rules for when a person must check the output, risk and compliance teams are right to say no.
+
+## What changes in production
+
+Production AI is a software system first and a model second. It needs:
+
+- **Evaluation on real cases**, run before every change, so improvements are proven and regressions caught.
+- **Human-in-the-loop design**: confidence thresholds, approval steps for high-stakes actions, and an easy way to correct the system.
+- **Observability**: every run logged, with inputs, outputs, decisions, escalations and failures visible on a dashboard.
+- **Fallbacks**: what happens when a model times out, a system is down or the input is unreadable.
+- **Cost controls**: per-transaction cost tracked, with the right-sized model for each step.
+- **Security and access**: least-privilege access to systems and data, audit trails, and data kept where policy requires.
+
+<Callout type="note" title="Agentic doesn't mean unsupervised">
+Agentic workflows can read unstructured inputs, decide and act across systems. In production they act within boundaries you set, and escalate everything outside them.
+</Callout>
+
+## Choosing the first workflow
+
+The best first candidate is:
+
+- **Frequent**: it happens many times a day or week, so improvements add up.
+- **Painful**: skilled people spend real time on it, or errors are costly.
+- **Well-bounded**: clear inputs, clear outputs and clear rules for exceptions.
+- **Measurable**: you already know, or can easily find out, how long it takes and how often it goes wrong.
+
+Invoice and document processing, ticket triage, customer onboarding checks and claims intake are common examples.
+
+## A 90-day path to production
+
+| Weeks | Focus | Output |
+|---|---|---|
+| 1–2 | Define | One workflow, its baseline, the target metric, owner and guardrails |
+| 3–6 | Prove | Working system on real data, evaluated against the baseline, with a go or no-go |
+| 7–12 | Ship | Integrated with daily tools, monitored, documented and launched to users |
+
+After launch, the work shifts to improvement: reviewing exceptions, reducing escalations, and adding the next workflow on the same foundation.
+
+<Callout type="tip" title="Run in parallel first">
+For the first weeks in production, run the system alongside the existing process and compare results. It builds trust faster than any presentation.
+</Callout>
+
+## The organisational part
+
+Technology is half of it. The other half is a business owner who wants the outcome, a technical owner who keeps it reliable, people trained on the new way of working, and leadership that measures the result rather than the activity.
+
+Get those in place, ship one workflow properly, and the second one is much easier. That's how AI stops being a series of pilots and becomes part of how the business runs.
+
+<ServiceCta service="autonomous-workflows" />

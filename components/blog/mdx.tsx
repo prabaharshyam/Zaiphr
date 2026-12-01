@@ -16,7 +16,7 @@ function KeyTakeaways({ children }: { children: ReactNode }) {
 const calloutStyle = {
   tip: { label: "Tip", cls: "border-accent/40 bg-accent/[0.05]", accent: "text-accent" },
   note: { label: "Note", cls: "border-line-strong bg-surface", accent: "text-text" },
-  warning: { label: "Watch out", cls: "border-amber-300/40 bg-amber-300/[0.06]", accent: "text-amber-300" },
+  warning: { label: "Watch out", cls: "border-amber-500/40 bg-amber-500/[0.07]", accent: "text-amber-600" },
 };
 
 function Callout({ type = "note", title, children }: { type?: keyof typeof calloutStyle; title?: string; children: ReactNode }) {
@@ -58,10 +58,10 @@ function ServiceCta({ service }: { service: string }) {
       </p>
       <div className="flex flex-wrap gap-3">
         <Link href={`/services/${s.slug}`} className="inline-flex h-11 items-center rounded-full bg-signature px-5 text-sm font-medium text-signature-ink no-underline">
-          Explore the practice →
+          Explore the capability →
         </Link>
-        <Link href="/contact" className="inline-flex h-11 items-center rounded-full border border-line-strong px-5 text-sm text-text no-underline hover:border-text">
-          Talk to an expert
+        <Link href={`/contact?service=${s.slug}`} className="inline-flex h-11 items-center rounded-full border border-line-strong px-5 text-sm text-text no-underline hover:border-text">
+          Book a strategy call
         </Link>
       </div>
     </div>

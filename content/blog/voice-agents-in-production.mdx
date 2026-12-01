@@ -1,0 +1,90 @@
+---
+collection: "insights"
+title: "What it actually takes to put AI voice agents into production"
+description: "The gap between a voice-agent demo and one that handles real customers: latency, turn-taking, integrations, guardrails, escalation, compliance and the metrics that tell you it's working."
+date: "2026-11-19"
+category: "Automation"
+tags: ["voice agents", "conversational ai", "contact centre", "customer service", "ai callers", "automation"]
+service: "voice-conversational-agents"
+featured: false
+faq:
+  - q: "How fast does a voice agent need to respond?"
+    a: "Fast enough that the pause feels like a person thinking, not a broken line. That usually means keeping the gap between the caller finishing and the agent starting to speak under about a second, which requires streaming speech recognition, a fast model and streaming speech synthesis."
+  - q: "Should callers be told they are speaking to AI?"
+    a: "We recommend it, and in some places it is required. A short, natural disclosure at the start works well; what customers mostly care about is whether their problem gets solved quickly."
+  - q: "What happens when the voice agent can't help?"
+    a: "It should hand over to a person, by live transfer or scheduled callback, with a summary of the conversation so the customer doesn't have to repeat themselves. Escalation rules are designed before launch, not after the first complaint."
+  - q: "How do you measure whether a voice agent is working?"
+    a: "Track containment (calls resolved without a person), resolution quality, transfer rate and the quality of hand-offs, customer satisfaction and the outcomes that matter to the business, such as bookings made or payments taken."
+---
+
+A voice-agent demo takes an afternoon. A voice agent that answers real customers, at volume, without embarrassing your brand, takes engineering most demos skip. Here's what separates the two.
+
+<KeyTakeaways>
+- Latency and turn-taking decide whether a call feels natural; they need streaming at every stage.
+- Integrations are what make an agent useful: it must read and write to your calendar, CRM, orders or tickets.
+- Guardrails and escalation rules are designed up front, with a clear path to a person.
+- Launch in stages and measure containment, resolution and hand-off quality, not just call volume.
+</KeyTakeaways>
+
+## Demo versus production
+
+A demo has one happy path, a quiet room and a patient tester. Production has background noise, accents, people who interrupt, change their minds, ask two things at once or go silent. It also has your systems, your policies and your reputation on every call.
+
+The model is rarely the hard part. The hard parts are speed, conversation handling, integration and control.
+
+## 1. The latency budget
+
+A voice agent is a pipeline: speech recognition, reasoning, and speech synthesis, often with a system lookup in the middle. Every stage adds delay, and callers notice anything that feels like a dead line.
+
+Production agents stream at every step: transcribing while the caller speaks, starting to reason before the sentence is finished where safe, and speaking the first words of the reply while the rest is still being generated. Slow lookups get a natural filler ("Let me check that for you") rather than silence.
+
+## 2. Turn-taking and interruptions
+
+People don't wait politely for their turn. A production agent needs to detect when the caller has finished, handle being interrupted mid-sentence (barge-in) by stopping and listening, and recover gracefully from crosstalk and noise. Getting this wrong is what makes an agent feel robotic, even when its answers are right.
+
+## 3. Integrations do the real work
+
+Answering questions is the easy half. Customers call to *do* things: book, reschedule, check an order, make a payment, raise a complaint. That means secure, tested connections to your calendar, CRM, order system, payment provider or ticketing tool, with the agent allowed to take only the actions you've approved.
+
+<Callout type="tip" title="Start with read, then write">
+Many teams launch with the agent reading from systems (order status, availability) and add write actions (bookings, changes) once quality is proven on real calls.
+</Callout>
+
+## 4. Guardrails and escalation
+
+Before launch, decide what the agent may and may not do: topics it won't discuss, promises it can't make, amounts above which a person must approve, and phrases that always trigger a hand-off, such as complaints, distress or legal questions.
+
+Escalation should be a first-class feature: live transfer when a person is available, a booked callback when not, and a written summary passed to whoever picks it up, so the customer never starts from zero.
+
+## 5. Compliance and trust
+
+Rules differ by country and industry, so involve your legal team early. Common requirements include disclosing that the caller is speaking to an automated system, getting consent before recording, handling personal and payment data securely, keeping records for the required period, and respecting do-not-call rules for outbound calling.
+
+<Callout type="warning" title="Payments need extra care">
+Never let a model read out or store full card details. Use your payment provider's secure capture or a payment link sent by message.
+</Callout>
+
+## 6. Measuring what matters
+
+| Metric | What it tells you |
+|---|---|
+| Containment | Share of calls resolved without a person |
+| Resolution quality | Whether the customer's need was actually met |
+| Transfer rate and reasons | Where the agent falls short, and why |
+| Hand-off quality | Whether people receiving transfers have what they need |
+| Customer satisfaction | How the experience felt |
+| Business outcomes | Bookings, payments, leads qualified, revenue protected |
+
+Review real conversations weekly. Every failure is a specific fix: a missing integration, an unclear policy, a new phrasing to handle.
+
+## A staged rollout
+
+1. **Listen first.** Analyse recorded calls to find the high-volume, well-defined conversations worth automating.
+2. **Shadow mode.** Run the agent on real calls without it speaking, comparing its intended actions with what your team did.
+3. **Off-peak and overflow.** Let it take after-hours calls and overflow when queues are long.
+4. **Scale by intent.** Hand it more call types as each one meets the quality bar.
+
+Done this way, a voice agent becomes the most reliable member of your front line: available every hour, consistent on every call, and quick to hand over when a person is what the customer needs.
+
+<ServiceCta service="voice-conversational-agents" />
