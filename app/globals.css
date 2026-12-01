@@ -85,10 +85,10 @@
 
 /* Landing motion: CSS-only, so content is in the HTML and readable without JS. */
 @keyframes rise {
-  from { opacity: 0; transform: translateY(28px); }
+  from { opacity: 0; transform: translateY(10px); }
   to { opacity: 1; transform: none; }
 }
-.rise { animation: rise 1.1s var(--ease-out) both; }
+.rise { animation: rise 0.8s var(--ease-out) both; }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 @keyframes stage-on {
   0%, 100% { background: var(--surface-2); }

@@ -4,12 +4,8 @@ import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
 import { site } from "@/config/site";
 import { SmoothScroll } from "@/components/providers/SmoothScroll";
-import { TransitionProvider } from "@/components/providers/TransitionProvider";
 import { Nav } from "@/components/layout/Nav";
 import { Footer } from "@/components/layout/Footer";
-import { Cursor } from "@/components/effects/Cursor";
-import { Preloader } from "@/components/effects/Preloader";
-import { Grain } from "@/components/effects/Grain";
 import { SiteChrome } from "@/components/layout/SiteChrome";
 import { ChatWidget } from "@/components/chat/ChatWidget";
 import "./globals.css";
@@ -71,8 +67,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <SmoothScroll>
-          <TransitionProvider>
-            <Preloader />
             <Nav />
             <main id="main" className="relative">
               {children}
@@ -80,9 +74,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Footer />
             <SiteChrome />
             <ChatWidget />
-            <Cursor />
-            <Grain />
-          </TransitionProvider>
         </SmoothScroll>
       </body>
     </html>

@@ -8,7 +8,6 @@ import { gsap } from "@/lib/gsap";
 import { cn } from "@/lib/utils";
 import { Logo } from "@/components/ui/Logo";
 import { Button } from "@/components/ui/Button";
-import { ScrambleText } from "@/components/ui/ScrambleText";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 import { MobileMenu } from "./MobileMenu";
 
@@ -102,7 +101,7 @@ export function Nav() {
                     {isActive(item.href) && (
                       <span className="h-1 w-1 rounded-full bg-accent" aria-hidden />
                     )}
-                    <ScrambleText text={item.label} duration={450} />
+                    {item.label}
                     {isServices && (
                       <svg
                         viewBox="0 0 10 10"

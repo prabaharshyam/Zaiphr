@@ -22,7 +22,7 @@ export function ProjectCard({ p, className, sizes = "(min-width: 1024px) 45vw, 9
           alt={`${p.client}: ${p.title}${/Concept|Showcase/.test(p.label) ? " (concept design)" : ""}`}
           fill
           sizes={sizes}
-          className="object-cover transition-transform duration-[1.2s] ease-[var(--ease-out)] group-hover:scale-[1.04]"
+          className="object-cover transition-transform duration-700 ease-[var(--ease-out)] group-hover:scale-[1.015]"
         />
         {/Concept|Showcase/.test(p.label) && (
           <span className="label-mono absolute top-3 left-3 rounded-full bg-black/60 px-2.5 py-1 text-[0.56rem] text-white backdrop-blur">

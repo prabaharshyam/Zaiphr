@@ -26,7 +26,7 @@ interface Props {
 
 const variants: Record<Variant, string> = {
   primary:
-    "bg-signature text-signature-ink hover:shadow-[0_0_48px_-6px_var(--signature-glow)]",
+    "bg-signature text-signature-ink hover:brightness-95",
   ghost: "glass text-text hover:border-line-strong hover:bg-surface-2",
   outline: "border border-line-strong text-text hover:border-accent hover:text-accent",
 };
@@ -42,25 +42,13 @@ function Arrow({ size }: { size: Size }) {
     <span
       aria-hidden
       className={cn(
-        "relative grid shrink-0 place-items-center overflow-hidden rounded-full",
-        "[background:color-mix(in_oklab,currentColor_12%,transparent)]",
+        "grid shrink-0 place-items-center rounded-full [background:color-mix(in_oklab,currentColor_12%,transparent)]",
         dim,
       )}
     >
-      {[0, 1].map((n) => (
-        <svg
-          key={n}
-          viewBox="0 0 16 16"
-          className={cn(
-            "absolute h-3.5 w-3.5 transition-transform duration-500 ease-[var(--ease-out)]",
-            n === 0
-              ? "group-hover:translate-x-[180%] group-hover:-translate-y-[180%]"
-              : "-translate-x-[180%] translate-y-[180%] group-hover:translate-x-0 group-hover:translate-y-0",
-          )}
-        >
-          <path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" strokeWidth="1.6" />
-        </svg>
-      ))}
+      <svg viewBox="0 0 16 16" className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
+        <path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" strokeWidth="1.6" />
+      </svg>
     </span>
   );
 }
@@ -73,7 +61,7 @@ export function Button({
   type = "button",
   variant = "primary",
   size = "md",
-  magnetic = true,
+  magnetic = false,
   arrow = true,
   className,
   disabled,
@@ -90,17 +78,7 @@ export function Button({
   );
   const inner = (
     <>
-      <span className="relative block overflow-hidden">
-        <span className="block transition-transform duration-500 ease-[var(--ease-out)] group-hover:-translate-y-full">
-          {children}
-        </span>
-        <span
-          aria-hidden
-          className="absolute inset-0 block translate-y-full transition-transform duration-500 ease-[var(--ease-out)] group-hover:translate-y-0"
-        >
-          {children}
-        </span>
-      </span>
+      <span>{children}</span>
       {arrow && <Arrow size={size} />}
     </>
   );
