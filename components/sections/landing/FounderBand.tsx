@@ -1,6 +1,8 @@
 import Image from "next/image";
 import { about } from "@/config/about";
 import { TransitionLink } from "@/components/ui/TransitionLink";
+import { CountUp } from "@/components/ui/CountUp";
+import { PixelTwinkle } from "@/components/effects/PixelTwinkle";
 
 /** Credibility without client names: the founder's record, stated plainly. */
 const STATS = [
@@ -12,8 +14,9 @@ const STATS = [
 
 export function FounderBand() {
   return (
-    <section aria-labelledby="founder-heading" className="theme-light relative z-10 border-t border-line bg-bg py-24 md:py-32">
-      <div className="container-x grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-10">
+    <section aria-labelledby="founder-heading" className="theme-light relative z-10 overflow-hidden border-t border-line bg-bg py-24 md:py-32">
+      <PixelTwinkle className="absolute right-0 bottom-0 h-[70%] w-[62%]" />
+      <div className="container-x relative grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-5">
           <p className="label-mono text-muted">( Leadership )</p>
           <h2 id="founder-heading" className="mt-6 font-editorial text-[clamp(2.4rem,4.6vw,4.6rem)] leading-[0.98]">
@@ -42,11 +45,13 @@ export function FounderBand() {
             </div>
           </div>
         </div>
-        <dl className="grid grid-cols-2 gap-px self-end overflow-hidden rounded-3xl border border-line bg-line lg:col-span-7">
+        <dl data-rise-group className="grid grid-cols-2 gap-px self-end overflow-hidden rounded-3xl border border-line bg-line lg:col-span-7">
           {STATS.map((s) => (
             <div key={s.label} className="flex min-h-[9rem] flex-col justify-between bg-bg p-5 md:min-h-[12rem] md:p-8">
               <dt className="order-2 mt-4 max-w-[24ch] text-xs leading-relaxed text-muted md:mt-6 md:text-sm">{s.label}</dt>
-              <dd className="order-1 font-editorial text-[clamp(1.9rem,4.4vw,4.4rem)] leading-none">{s.value}</dd>
+              <dd className="order-1 font-editorial text-[clamp(1.9rem,4.4vw,4.4rem)] leading-none">
+                <CountUp value={s.value} />
+              </dd>
             </div>
           ))}
         </dl>

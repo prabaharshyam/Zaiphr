@@ -1,3 +1,5 @@
+import { PixelTwinkle } from "@/components/effects/PixelTwinkle";
+
 /**
  * Enterprise trust. Claims only what we actually do; no certification badges until they're held.
  */
@@ -10,8 +12,9 @@ const POINTS = [
 
 export function Trust() {
   return (
-    <section aria-labelledby="trust-heading" className="theme-dark relative z-10 bg-bg py-24 md:py-32">
-      <div className="container-x grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-10">
+    <section aria-labelledby="trust-heading" className="theme-dark relative z-10 overflow-hidden bg-bg py-24 md:py-32">
+      <PixelTwinkle tone="dark" density={0.007} className="absolute top-0 left-0 h-full w-[55%]" />
+      <div className="container-x relative grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-5">
           <p className="label-mono text-muted">( Trust )</p>
           <h2 id="trust-heading" className="mt-6 font-editorial text-[clamp(2.4rem,5vw,5rem)] leading-[0.98]">
@@ -22,7 +25,7 @@ export function Trust() {
           </p>
           <p className="label-mono mt-8 text-[0.62rem] text-muted">Security documentation available under NDA.</p>
         </div>
-        <ul className="grid grid-cols-1 gap-px overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-2 lg:col-span-7">
+        <ul data-rise-group className="grid grid-cols-1 gap-px overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-2 lg:col-span-7">
           {POINTS.map((p) => (
             <li key={p.title} className="bg-bg p-6 md:p-8">
               <span aria-hidden className="block h-px w-8 bg-accent" />

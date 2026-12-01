@@ -24,7 +24,7 @@ export function SelectedWork() {
             All work
           </Button>
         </div>
-        <div className="mt-14 grid grid-cols-1 gap-x-6 gap-y-14 md:grid-cols-2">
+        <div data-rise-group className="mt-14 grid grid-cols-1 gap-x-6 gap-y-14 md:grid-cols-2">
           {projects.map((p) => (
             <ProjectCard key={p.slug} p={p} />
           ))}

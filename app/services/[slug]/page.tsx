@@ -15,6 +15,8 @@ import { ProjectCard } from "@/components/work/ProjectCard";
 import { EditorialHead } from "@/components/ui/EditorialHead";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { Terminal } from "@/components/ui/Terminal";
+import { demoRunCommand, demoRunLines } from "@/lib/labs";
 
 /** Search-friendly titles: what people type, plus where we work. */
 const seoTitles: Record<string, string> = {
@@ -94,6 +96,29 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
       <Delivers detail={detail} />
       <Industries detail={detail} title={service.title} />
       <Steps detail={detail} />
+
+      {service.slug === "private-models" && (
+        <section aria-labelledby="run-heading" className="theme-light relative z-10 border-t border-line bg-bg-2 py-24 md:py-32">
+          <div className="container-x grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center">
+            <div className="lg:col-span-5">
+              <p className="label-mono text-muted">( Zaiphr Labs )</p>
+              <h2 id="run-heading" className="mt-6 font-editorial text-[clamp(2.4rem,4.4vw,4.4rem)] leading-[0.98]">
+                Measured, <span className="italic text-muted">not mocked up.</span>
+              </h2>
+              <p className="mt-6 max-w-md text-lg leading-relaxed text-muted">
+                The same small open model, before and after training on a bank&apos;s support queries. Four CPU cores, no data
+                leaving the machine, every figure reproducible.
+              </p>
+              <TransitionLink href="/work/private-model-demo" className="label-mono mt-8 inline-block text-text underline-offset-4 hover:underline">
+                Read the Labs demo →
+              </TransitionLink>
+            </div>
+            <div className="lg:col-span-7">
+              <Terminal title="labs / private-model-demo · measured run" lines={demoRunLines} copy={demoRunCommand} />
+            </div>
+          </div>
+        </section>
+      )}
 
       {projects.length > 0 && (
         <section aria-labelledby="sw-heading" className="theme-light relative z-10 border-t border-line bg-bg py-24 md:py-32">

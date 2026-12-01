@@ -21,16 +21,16 @@ export function Panel({ label, title, children, className = "" }: { label: strin
   );
 }
 
-const BARS = [0.4, 0.7, 0.5, 0.9, 0.6, 1, 0.55, 0.8, 0.45, 0.75, 0.5, 0.9, 0.6, 0.7, 0.4, 0.85, 0.5, 0.65];
+const BARS = [0.4, 0.7, 0.5, 0.9, 0.6, 1, 0.55, 0.8, 0.45, 0.75, 0.5, 0.9, 0.6, 0.7, 0.4, 0.85, 0.5, 0.65, 0.35, 0.8, 0.6, 0.95, 0.5, 0.7];
 
 export function VoiceBody() {
   return (
     <>
-      <div className="flex h-14 items-center gap-1" aria-hidden>
+      <div className="flex h-14 items-center justify-between gap-1" aria-hidden>
         {BARS.map((h, i) => (
           <span
             key={i}
-            className="block w-full rounded-full bg-accent"
+            className="block w-full max-w-[7px] rounded-full bg-accent"
             style={{ height: `${h * 100}%`, transformOrigin: "center", animation: `eq ${0.9 + (i % 5) * 0.15}s ${i * 0.05}s ease-in-out infinite` }}
           />
         ))}
@@ -61,7 +61,8 @@ export function KnowledgeBody() {
         <sup className="text-accent"> [1]</sup>. After that, unused months are credited pro rata
         <sup className="text-accent"> [2]</sup>.
       </p>
-      <ol className="mt-5 space-y-2 border-t border-line pt-4 text-[0.76rem] text-muted">
+      <DocScan />
+      <ol className="mt-4 space-y-2 text-[0.76rem] text-muted">
         <li>
           <span className="text-accent">[1]</span> Master services agreement · section 8.2
         </li>
@@ -71,6 +72,36 @@ export function KnowledgeBody() {
       </ol>
       <p className="label-mono mt-5 text-[0.56rem] text-muted">Answered only from approved sources · access-aware</p>
     </>
+  );
+}
+
+/** A source document being read: a scan line passes and the cited passages light up. */
+const DOC_LINES = [0.92, 0.78, 0.86, 0.64, 0.9, 0.72, 0.5];
+const CITED: Record<number, string> = { 2: "[1]", 4: "[2]" };
+
+function DocScan() {
+  return (
+    <div aria-hidden className="relative mt-5 overflow-hidden rounded-xl border border-line bg-bg px-3.5 py-3">
+      <p className="label-mono flex justify-between text-[0.52rem] text-muted">
+        <span>Reading sources</span>
+        <span className="shimmer">2 passages cited</span>
+      </p>
+      <div className="mt-2.5 space-y-[7px]">
+        {DOC_LINES.map((w, i) => (
+          <div key={i} className="flex items-center gap-2">
+            <span
+              className="block h-[5px] rounded-sm bg-white/12"
+              style={{ width: `${w * 88}%`, ...(CITED[i] ? { animation: `cite 4.2s ${i * 0.14}s ease-in-out infinite` } : {}) }}
+            />
+            {CITED[i] && <span className="text-[0.55rem] leading-none text-accent">{CITED[i]}</span>}
+          </div>
+        ))}
+      </div>
+      <span
+        className="absolute inset-x-0 top-0 block h-[18%] border-b border-accent/70 bg-gradient-to-b from-transparent to-[color-mix(in_oklab,var(--accent)_18%,transparent)]"
+        style={{ animation: "scan 4.2s ease-in-out infinite" }}
+      />
+    </div>
   );
 }
 

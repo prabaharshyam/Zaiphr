@@ -1,6 +1,8 @@
+import { StatusChip } from "@/components/ui/StatusChip";
+
 /**
  * The hero's "product as proof": an illustrative console for a private model built on a
- * client's data. Pure markup + CSS animation, so it renders server-side with no JS cost.
+ * client's data. Markup + CSS animation; only the status chip is a tiny client island.
  * Deliberately shows no result figures: it depicts how the system works, not invented outcomes.
  */
 const NAV = ["Data sources", "Datasets", "Training", "Evaluations", "Deployments", "Agents", "Monitoring"];
@@ -51,6 +53,12 @@ export function SystemConsole() {
         </aside>
 
         <div className="col-span-12 space-y-5 p-5 md:p-7 lg:col-span-9 xl:col-span-10">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <p className="text-sm text-text">
+              Run 14 <span className="text-muted">· support-intelligence</span>
+            </p>
+            <StatusChip steps={["Ingesting sources…", "Indexing with permissions…", "Fine-tuning…", "Evaluating on your benchmarks…", "Deploying to your cloud…"]} />
+          </div>
           {/* Pipeline */}
           <ol className="grid grid-cols-2 gap-2.5 sm:grid-cols-5">
             {STAGES.map((s, i) => (

@@ -2,6 +2,27 @@ import { site } from "@/config/site";
 import { Button } from "@/components/ui/Button";
 import { SystemConsole } from "./SystemConsole";
 import { PixelField } from "@/components/effects/PixelField";
+import { CredentialSlots } from "@/components/ui/CredentialSlots";
+
+/** Credentials without names. Each slot cycles; replace with permissioned client logos later. */
+const CREDENTIALS = [
+  [
+    { kicker: "Experience", value: "12 years" },
+    { kicker: "Partnered with", value: "350+ brands" },
+  ],
+  [
+    { kicker: "Leadership from", value: "A Fortune 500 multinational" },
+    { kicker: "Brand lead across", value: "16 European markets" },
+  ],
+  [
+    { kicker: "Leadership from", value: "A world-leading luxury automaker" },
+    { kicker: "Every engagement", value: "Senior-led, end to end" },
+  ],
+  [
+    { kicker: "Labs, measured", value: "62% → 89.5% accuracy" },
+    { kicker: "Deployed in", value: "Your cloud, your VPC" },
+  ],
+];
 
 /**
  * Light editorial hero. The h1 is plain text (no split-text duplication), so search engines
@@ -42,6 +63,10 @@ export function LandingHero() {
         <div className="rise mt-16 md:mt-20" style={{ animationDelay: "0.5s" }}>
           <SystemConsole />
           <p className="label-mono mt-4 text-[0.6rem] text-muted">Illustrative interface. Your data, your model, your cloud.</p>
+        </div>
+
+        <div className="rise mt-14 md:mt-20" style={{ animationDelay: "0.65s" }}>
+          <CredentialSlots slots={CREDENTIALS} />
         </div>
       </div>
     </section>

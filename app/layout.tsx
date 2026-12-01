@@ -10,6 +10,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Cursor } from "@/components/effects/Cursor";
 import { Preloader } from "@/components/effects/Preloader";
 import { Grain } from "@/components/effects/Grain";
+import { ScrollRise } from "@/components/effects/ScrollRise";
 import { SiteChrome } from "@/components/layout/SiteChrome";
 import { ChatWidget } from "@/components/chat/ChatWidget";
 import "./globals.css";
@@ -90,6 +91,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <ChatWidget />
             <Cursor />
             <Grain />
+            <ScrollRise />
           </TransitionProvider>
         </SmoothScroll>
       </body>

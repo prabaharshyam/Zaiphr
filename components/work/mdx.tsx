@@ -1,5 +1,7 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
+import { Terminal } from "@/components/ui/Terminal";
+import { demoRunCommand, demoRunLines } from "@/lib/labs";
 
 /**
  * Components available inside content/work/*.mdx. Figures break out of the text column to the
@@ -44,4 +46,14 @@ export function Insight({ children }: { children: ReactNode }) {
   return <p className="case-insight">{children}</p>;
 }
 
-export const workMdxComponents = { Figure, Duo, Insight };
+/** The private-model Labs demo's measured run, typed out. */
+export function DemoTerminal() {
+  return (
+    <figure className="case-fig">
+      <Terminal title="labs / private-model-demo · measured run" lines={demoRunLines} copy={demoRunCommand} />
+      <Caption>Figures from results.json, produced by the training and evaluation script.</Caption>
+    </figure>
+  );
+}
+
+export const workMdxComponents = { Figure, Duo, Insight, DemoTerminal };

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CountUp } from "@/components/ui/CountUp";
 import { pageMeta } from "@/lib/seo";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -99,7 +100,7 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
         {p.metrics.map((m) => (
           <div key={m.label} className="rounded-3xl border border-line bg-bg-2 p-7">
             <p className="font-editorial text-6xl leading-none">
-              {m.value}
+              <CountUp value={m.value} />
             </p>
             <p className="mt-3 text-sm text-muted">{m.label}</p>
           </div>

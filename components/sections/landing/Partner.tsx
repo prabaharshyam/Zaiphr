@@ -18,7 +18,7 @@ export function Partner() {
           </p>
         </div>
 
-        <ol className="mt-16 grid grid-cols-1 gap-4 md:grid-cols-3">
+        <ol data-rise-group className="mt-16 grid grid-cols-1 gap-4 md:grid-cols-3">
           {engagements.map((e, i) => (
             <li key={e.name} className="flex flex-col rounded-3xl border border-line bg-bg p-6 md:p-8">
               <p className="label-mono text-muted">

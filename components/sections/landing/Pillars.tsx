@@ -27,7 +27,7 @@ export function Pillars() {
                 <h3 className="mt-4 text-2xl font-medium tracking-[-0.02em]">{p.title}</h3>
                 <p className="mt-3 hidden max-w-sm leading-relaxed text-muted md:block">{p.summary}</p>
               </div>
-              <ul className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:col-span-8">
+              <ul data-rise-group className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:col-span-8">
                 {services
                   .filter((s) => s.pillar === p.id)
                   .map((s) => (
