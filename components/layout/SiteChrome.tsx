@@ -31,16 +31,16 @@ export function SiteChrome() {
     <div
       role="region"
       aria-label="Cookie notice"
-      className="glass fixed right-4 bottom-4 left-4 z-[85] flex flex-col gap-3 rounded-2xl p-4 text-sm shadow-2xl sm:left-auto sm:max-w-sm"
+      className="glass fixed bottom-[5.25rem] left-3 z-[85] md:bottom-6 md:left-6 flex max-w-[calc(100vw-1.5rem)] items-center gap-3 rounded-full py-1.5 pr-1.5 pl-4 text-xs shadow-2xl sm:bottom-4 sm:left-4"
     >
       <p className="text-muted">
-        No ad trackers here. Just cookieless analytics and a few preferences stored on your device.{" "}
+        No ad trackers, only cookieless analytics.{" "}
         <TransitionLink href="/legal/cookies" className="text-text underline underline-offset-4">
           Details
         </TransitionLink>
       </p>
-      <button type="button" onClick={dismiss} className="label-mono self-start rounded-full bg-signature px-4 py-2 text-signature-ink">
-        Got it
+      <button type="button" onClick={dismiss} className="label-mono shrink-0 rounded-full bg-signature px-3.5 py-1.5 text-[0.62rem] text-signature-ink">
+        OK
       </button>
     </div>
   );

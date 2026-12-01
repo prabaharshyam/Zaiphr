@@ -20,13 +20,12 @@ import { JsonLd } from "@/components/seo/JsonLd";
 
 /** Search-friendly titles: what people type, plus where we work. */
 const seoTitles: Record<string, string> = {
-  "ai-strategy": "AI Strategy & Consulting Services",
-  "ai-agents-automation": "AI Agent Development & Intelligent Automation",
-  "conversational-ai": "Conversational AI & Voice Agent Development",
-  "data-knowledge-ai": "Enterprise Knowledge AI, RAG & Data Foundations",
-  "ai-product-engineering": "AI Product Engineering: Web, Mobile & Platforms",
-  "ai-enablement": "AI Training, Adoption & Responsible AI Governance",
-  "brand-growth": "AI-Powered Brand, Content & Growth Marketing",
+  "private-models": "Custom AI Models Trained on Your Data: Private LLM Fine-Tuning",
+  "enterprise-knowledge-ai": "Enterprise RAG Applications & Knowledge AI",
+  "voice-conversational-agents": "AI Voice Agents, Callers & Chatbots",
+  "autonomous-workflows": "Agentic Workflow Automation & Process Optimisation",
+  "ai-native-platforms": "AI-Native Platforms: Commerce, Web & Mobile Products",
+  "brand-growth": "Brand Strategy, Naming & AI-Powered Growth",
 };
 
 export const generateStaticParams = () => services.map((s) => ({ slug: s.slug }));
@@ -68,8 +67,8 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
             serviceType: service.title,
             url: `${site.url}/services/${service.slug}`,
             provider: { "@type": "Organization", "@id": `${site.url}/#org`, name: site.name, url: site.url },
-            areaServed: ["IN", "Worldwide"],
-            category: "AI consulting",
+            areaServed: "Worldwide",
+            category: "Applied AI",
           },
           {
             "@context": "https://schema.org",
@@ -135,7 +134,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
 
       <section className="relative z-10 border-t border-line bg-bg">
         <TransitionLink href={`/services/${next.slug}`} data-cursor="Next" className="group container-x block py-20">
-          <p className="label-mono text-muted">Next service · {next.index}</p>
+          <p className="label-mono text-muted">Next capability · {next.index}</p>
           <p className="font-display-wide mt-4 text-[clamp(1.8rem,8vw,7rem)] transition-colors group-hover:text-signature">
             {next.title} →
           </p>

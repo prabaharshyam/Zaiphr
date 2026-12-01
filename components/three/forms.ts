@@ -529,7 +529,8 @@ function shuffle(points: Float32Array, seed: number) {
   return points;
 }
 
-export const FORM_COUNT = 9;
+/** Core + one form per service + closing core. */
+export const FORM_COUNT = services.length + 2;
 
 export interface FormLibrary {
   /** Form i (0 = core, 1–7 = services, 8 = core), built on first use and cached. */

@@ -5,20 +5,22 @@ export const site = {
   name: "Zaiphr Labs",
   shortName: "Zaiphr",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.zaiphr.in",
-  tagline: "AI Consulting & Labs",
+  tagline: "Applied AI for the Enterprise",
   /** The line under the logo lockup. */
   slogan: "Intelligence, encoded.",
   /** One sentence on what we do, in plain words. */
-  category: "AI consulting and engineering firm",
+  category: "applied AI company",
+  /** The thesis the whole site proves. */
+  thesis: { lead: "Your data is your edge.", follow: "We turn it into intelligence you own." },
   positioning:
-    "We help organisations find where AI creates real value, prove it quickly in our labs, and build production systems that run, scale and pay back.",
+    "Zaiphr designs, builds and runs private models, AI agents and the platforms they power, for companies that intend to lead their category.",
   description:
-    "Zaiphr Labs is an AI consulting and engineering firm in India. We shape AI strategy and build AI agents, automation and AI products that run in production.",
+    "Zaiphr Labs is an applied AI company. We build private models, enterprise knowledge (RAG) systems, voice and chat agents, autonomous workflows, AI-native platforms and brands, for companies worldwide.",
   email: "shyam@zaiphr.in",
   phone: "+91 86087 61359",
   whatsapp: "918608761359", // digits only, used for wa.me links
   calendlyUrl: "https://calendly.com/prabaharshyam/30min",
-  location: "India · Working globally",
+  location: "Global · Remote-first",
   currency: { default: "INR" as "INR" | "USD", usdToInr: 84 },
   socials: [
     { label: "Instagram", href: "https://www.instagram.com/zaiphr.ai/" },

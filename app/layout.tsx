@@ -14,6 +14,15 @@ import { SiteChrome } from "@/components/layout/SiteChrome";
 import { ChatWidget } from "@/components/chat/ChatWidget";
 import "./globals.css";
 
+const instrument = localFont({
+  src: [
+    { path: "./fonts/InstrumentSerif-Regular.ttf", weight: "400", style: "normal" },
+    { path: "./fonts/InstrumentSerif-Italic.ttf", weight: "400", style: "italic" },
+  ],
+  variable: "--font-instrument",
+  display: "swap",
+});
+
 const archivo = localFont({
   src: "./fonts/Archivo-Variable.woff2",
   variable: "--font-archivo",
@@ -52,7 +61,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${archivo.variable} ${GeistSans.variable} ${GeistMono.variable}`}
+      className={`${archivo.variable} ${instrument.variable} ${GeistSans.variable} ${GeistMono.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: bootScript }} />

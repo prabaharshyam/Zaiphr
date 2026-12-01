@@ -1,0 +1,46 @@
+import { site } from "@/config/site";
+import { Button } from "@/components/ui/Button";
+import { SystemConsole } from "./SystemConsole";
+
+/**
+ * Light editorial hero. The h1 is plain text (no split-text duplication), so search engines
+ * and screen readers read the thesis exactly once.
+ */
+export function LandingHero() {
+  return (
+    <section className="theme-light relative z-10 overflow-hidden bg-bg pt-[calc(var(--nav-h)+9vh)] pb-20 md:pb-28">
+      <div className="container-x relative">
+        <p className="rise label-mono flex items-center gap-3 text-muted">
+          <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden />
+          Zaiphr Labs · Applied AI
+        </p>
+
+        <h1 className="mt-8 font-editorial text-[clamp(3rem,8.4vw,9.25rem)] leading-[0.92] tracking-[-0.035em]">
+          <span className="rise block" style={{ animationDelay: "0.08s" }}>
+            {site.thesis.lead}
+          </span>
+          <span className="rise mt-4 block text-[0.5em] leading-[1.02] text-muted italic" style={{ animationDelay: "0.2s" }}>
+            {site.thesis.follow}
+          </span>
+        </h1>
+
+        <div className="rise mt-10 grid gap-8 md:grid-cols-12 md:items-end" style={{ animationDelay: "0.34s" }}>
+          <p className="max-w-xl text-lg leading-relaxed text-muted md:col-span-7 md:text-xl">{site.positioning}</p>
+          <div className="flex flex-wrap gap-3 md:col-span-5 md:justify-end">
+            <Button href="/contact" size="lg">
+              Book a strategy call
+            </Button>
+            <Button href="/services" size="lg" variant="outline">
+              Explore capabilities
+            </Button>
+          </div>
+        </div>
+
+        <div className="rise mt-16 md:mt-20" style={{ animationDelay: "0.5s" }}>
+          <SystemConsole />
+          <p className="label-mono mt-4 text-[0.6rem] text-muted">Illustrative interface. Your data, your model, your cloud.</p>
+        </div>
+      </div>
+    </section>
+  );
+}

@@ -2,8 +2,8 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { mainNav } from "@/config/navigation";
-import { services } from "@/config/services";
+import { lightRoutes, mainNav } from "@/config/navigation";
+import { pillars, services } from "@/config/services";
 import { gsap } from "@/lib/gsap";
 import { cn } from "@/lib/utils";
 import { Logo } from "@/components/ui/Logo";
@@ -49,6 +49,7 @@ export function Nav() {
   }, [pathname]);
 
   const isActive = (href: string) => pathname === href || pathname.startsWith(href + "/");
+  const light = lightRoutes.includes(pathname);
 
   return (
     <>
@@ -60,7 +61,7 @@ export function Nav() {
       </a>
       <header
         ref={bar}
-        className="fixed inset-x-0 top-0 z-[70]"
+        className={cn("fixed inset-x-0 top-0 z-[70]", light && "theme-light")}
         onPointerLeave={() => setMegaOpen(false)}
       >
         <div
@@ -100,7 +101,7 @@ export function Nav() {
                     )}
                   >
                     {isActive(item.href) && (
-                      <span className="h-1 w-1 rounded-full bg-signature" aria-hidden />
+                      <span className="h-1 w-1 rounded-full bg-accent" aria-hidden />
                     )}
                     <ScrambleText text={item.label} duration={450} />
                     {isServices && (
@@ -122,7 +123,7 @@ export function Nav() {
             <LocalTime className="hidden xl:flex" />
             <div className="hidden sm:block">
               <Button href="/contact" size="sm">
-                Talk to an expert
+                Book a strategy call
               </Button>
             </div>
             <button
@@ -162,36 +163,43 @@ export function Nav() {
         >
           <div className="container-x grid grid-cols-12 gap-8 py-10">
             <div className="col-span-3 flex flex-col justify-between gap-6">
-              <p className="label-mono text-muted">Practice areas / 07</p>
-              <p className="font-display-tight text-3xl">
-                From strategy
+              <p className="label-mono text-muted">Capabilities / 0{services.length}</p>
+              <p className="font-editorial text-4xl">
+                Your data is your edge.
                 <br />
-                <span className="text-muted">to production.</span>
+                <span className="text-muted italic">We make it intelligence.</span>
               </p>
               <TransitionLink
                 href="/services"
-                className="label-mono text-signature underline-offset-4 hover:underline"
+                className="label-mono text-accent underline-offset-4 hover:underline"
               >
-                All services →
+                All capabilities →
               </TransitionLink>
             </div>
-            <ul className="col-span-9 grid grid-cols-2 gap-x-8 xl:grid-cols-3">
-              {services.map((s) => (
-                <li key={s.slug}>
-                  <TransitionLink
-                    href={`/services/${s.slug}`}
-                    tabIndex={megaOpen ? 0 : -1}
-                    className="group flex items-start gap-4 border-t border-line py-4 transition-colors hover:border-signature/60"
-                  >
-                    <span className="label-mono pt-1 text-muted group-hover:text-signature">{s.index}</span>
-                    <span>
-                      <span className="block text-base font-medium">{s.title}</span>
-                      <span className="mt-1 line-clamp-2 block text-sm text-muted">{s.summary}</span>
-                    </span>
-                  </TransitionLink>
-                </li>
+            <div className="col-span-9 grid grid-cols-3 gap-x-8">
+              {pillars.map((p) => (
+                <div key={p.id}>
+                  <p className="label-mono pb-3 text-muted">{p.index} · {p.title}</p>
+                  <ul>
+                    {services.filter((s) => s.pillar === p.id).map((s) => (
+                      <li key={s.slug}>
+                        <TransitionLink
+                          href={`/services/${s.slug}`}
+                          tabIndex={megaOpen ? 0 : -1}
+                          className="group flex items-start gap-4 border-t border-line py-4 transition-colors hover:border-accent/60"
+                        >
+                          <span className="label-mono pt-1 text-muted group-hover:text-accent">{s.index}</span>
+                          <span>
+                            <span className="block text-base font-medium">{s.title}</span>
+                            <span className="mt-1 line-clamp-2 block text-sm text-muted">{s.outcome}</span>
+                          </span>
+                        </TransitionLink>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               ))}
-            </ul>
+            </div>
           </div>
         </div>
       </header>

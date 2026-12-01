@@ -1,8 +1,9 @@
+import { services } from "@/config/services";
 /**
  * Shared, mutable state for the home WebGL scene.
  * Scroll code writes, the render loop reads - no React re-renders involved.
  *
- * morph: 0 = core, 1..7 = the seven service forms, 8 = core again.
+ * morph: 0 = core, 1..N = the service forms, N+1 = core again.
  */
 export const sceneState = {
   morph: 0,
@@ -14,4 +15,5 @@ export const sceneState = {
   active: true,
 };
 
-export const FORM_COUNT = 9;
+/** Core + one form per service + closing core. */
+export const FORM_COUNT = services.length + 2;

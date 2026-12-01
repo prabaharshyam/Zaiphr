@@ -8,8 +8,8 @@ import { LogoMark } from "@/components/ui/Logo";
 import { Testimonials } from "@/components/sections/Testimonials";
 
 export const metadata: Metadata = pageMeta({
-  title: "About Zaiphr Labs: AI consulting built on craft",
-  description: "Zaiphr Labs is an AI consulting and engineering firm in India: a crew of tech nerds, creative heads and camera geeks who take AI from strategy to systems that run in production.",
+  title: "About Zaiphr Labs: Applied AI, built on craft",
+  description: "Zaiphr Labs is an applied AI company led by a founder with 12 years in brand and growth leadership and 350+ brand partnerships. We build private models, agents and platforms companies own.",
   path: "/about",
   image: "/og/about.jpg",
 });
@@ -33,7 +33,7 @@ export default function AboutPage() {
         <div className="container-x relative">
           <Eyebrow>About</Eyebrow>
           <RevealText as="h1" trigger="ready" className="font-display-wide mt-8 max-w-[12ch] text-[length:var(--text-giga)]">
-            AI consulting, built on craft.
+            Applied AI, built on craft.
           </RevealText>
         </div>
       </section>
@@ -44,6 +44,33 @@ export default function AboutPage() {
           <RevealText as="p" className="font-display-tight text-[clamp(1.8rem,3.6vw,3.4rem)] leading-[1.1] md:col-span-9">
             {about.mission}
           </RevealText>
+        </div>
+      </section>
+
+      <section id="founder" aria-labelledby="founder-heading" className="theme-light scroll-mt-20 border-t border-line bg-bg py-24 md:py-36">
+        <div className="container-x grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-10">
+          <div className="lg:col-span-5">
+            <p className="label-mono text-muted">( The founder )</p>
+            <h2 id="founder-heading" className="mt-6 font-editorial text-[clamp(2.6rem,5vw,5rem)] leading-[0.96]">
+              {about.founder.name}
+            </h2>
+            <p className="mt-3 text-lg text-muted">{about.founder.role}</p>
+          </div>
+          <div className="space-y-6 lg:col-span-7">
+            {about.founder.bio.map((para, i) => (
+              <p key={i} className={i === 0 ? "font-editorial text-[clamp(1.6rem,2.6vw,2.4rem)] leading-[1.15]" : "text-lg leading-relaxed text-muted"}>
+                {para}
+              </p>
+            ))}
+            <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-4">
+              {about.founder.stats.map((s) => (
+                <div key={s.label} className="flex flex-col bg-bg p-5">
+                  <dt className="order-2 mt-3 text-xs leading-snug text-muted">{s.label}</dt>
+                  <dd className="order-1 font-editorial text-3xl leading-none">{s.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
         </div>
       </section>
 

@@ -1,5 +1,4 @@
 import { companyFaqs } from "@/config/faq";
-import { Eyebrow } from "@/components/ui/SectionHeading";
 import { Faq } from "@/components/sections/service/Faq";
 import { JsonLd } from "@/components/seo/JsonLd";
 
@@ -16,9 +15,9 @@ export function CompanyFaq() {
       />
       <div className="container-x grid grid-cols-1 gap-12 lg:grid-cols-12">
         <div className="lg:col-span-4">
-          <Eyebrow>FAQ</Eyebrow>
-          <h2 id="company-faq-heading" className="font-display-tight mt-5 text-[clamp(2.2rem,4vw,3.6rem)]">
-            About Zaiphr Labs, in plain words.
+          <p className="label-mono text-muted">( FAQ )</p>
+          <h2 id="company-faq-heading" className="mt-6 font-editorial text-[clamp(2.4rem,4.4vw,4.4rem)] leading-[0.98]">
+            Straight answers, <span className="italic text-muted">plainly given.</span>
           </h2>
         </div>
         <div className="lg:col-span-8">

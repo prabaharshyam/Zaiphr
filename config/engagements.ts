@@ -1,9 +1,10 @@
 /**
- * How clients work with us. Replaces price lists: every engagement is scoped and priced
- * after a discovery conversation.
+ * How clients work with us. We don't publish prices: every engagement is scoped to the
+ * outcome and priced after a discovery conversation.
  */
 export interface Engagement {
   name: string;
+  /** Short descriptor shown as a label. */
   duration: string;
   summary: string;
   outcomes: string[];
@@ -11,27 +12,21 @@ export interface Engagement {
 
 export const engagements: Engagement[] = [
   {
-    name: "Opportunity Sprint",
-    duration: "2–3 weeks",
-    summary: "Find and size the AI opportunities worth pursuing, and leave with a costed roadmap.",
-    outcomes: ["Ranked use-case portfolio", "Business cases", "12-month roadmap"],
+    name: "Embedded",
+    duration: "Co-build",
+    summary: "Our engineers sit with yours, from the first evaluation to production, and leave your team stronger than we found it.",
+    outcomes: ["Joint roadmap & evals", "Shipped production system", "Knowledge transfer"],
   },
   {
-    name: "Labs Prototype",
-    duration: "4–6 weeks",
-    summary: "Prove one high-value use case on your own data, with clear go or no-go criteria.",
-    outcomes: ["Working prototype", "Evaluation results", "Production plan"],
+    name: "Managed",
+    duration: "End to end",
+    summary: "You set the outcome. We design, build, deploy and operate the system, and report against the metrics you care about.",
+    outcomes: ["Outcome-based scope", "Delivery & operations", "Monthly impact reporting"],
   },
   {
-    name: "Production Build",
-    duration: "8–16 weeks",
-    summary: "Engineer, secure and launch the system, integrated with the tools your teams use.",
-    outcomes: ["Production system", "Integrations", "Runbooks & training"],
-  },
-  {
-    name: "Run & Evolve",
+    name: "Partner",
     duration: "Ongoing",
-    summary: "Monitor, evaluate and improve what's live, and extend it as needs grow.",
-    outcomes: ["Monitoring & evaluation", "Monthly improvements", "Impact reporting"],
+    summary: "A senior AI, product and growth team on call, improving what's live and building what's next, quarter after quarter.",
+    outcomes: ["Continuous improvement", "Quarterly roadmap", "Priority capacity"],
   },
 ];

@@ -37,6 +37,14 @@ const fresh = (startPage: string): Saved => ({ conversationId: uid(), startPage,
 export function ChatWidget() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  // The launcher waits until the visitor has scrolled past the first screen, so it never covers the hero.
+  const [shown, setShown] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setShown((s) => s || window.scrollY > window.innerHeight * 0.6);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
   const [enabled, setEnabled] = useState<boolean | null>(null);
   const [chat, setChat] = useState<Saved>(() => fresh("/"));
   const [input, setInput] = useState("");
@@ -191,7 +199,7 @@ export function ChatWidget() {
         aria-controls="zl-chat"
         className={cn(
           "group fixed right-4 bottom-4 z-[80] flex h-14 items-center gap-2.5 rounded-full border border-signature/40 bg-bg-2/90 pr-5 pl-2 shadow-[0_20px_60px_-20px_rgba(200,255,46,0.45)] backdrop-blur-xl transition-[opacity,transform] duration-300 hover:border-signature md:right-6 md:bottom-6",
-          open && "pointer-events-none translate-y-4 opacity-0",
+          (open || !shown) && "pointer-events-none translate-y-4 opacity-0",
         )}
       >
         <span className="relative grid h-10 w-10 place-items-center rounded-full bg-signature text-signature-ink">

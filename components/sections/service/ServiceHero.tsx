@@ -1,4 +1,4 @@
-import type { Service } from "@/config/services";
+import { pillars, type Service } from "@/config/services";
 import type { ServiceDetail } from "@/config/service-details";
 import { Button } from "@/components/ui/Button";
 import { RevealText } from "@/components/ui/RevealText";
@@ -14,7 +14,7 @@ export function ServiceHero({ service, detail }: { service: Service; detail: Ser
       />
       <div className="container-x relative flex flex-1 flex-col justify-end pb-14 md:justify-center md:pb-0">
         <div className="max-w-3xl">
-          <Eyebrow index={service.index}>Practice area</Eyebrow>
+          <Eyebrow index={service.index}>{pillars.find((p) => p.id === service.pillar)?.title ?? "Capability"}</Eyebrow>
           <RevealText as="h1" trigger="ready" className="font-display-wide mt-6 text-[clamp(1.9rem,9.2vw,3rem)] md:text-[clamp(3rem,8vw,8.5rem)]">
             {service.title}
           </RevealText>
@@ -31,10 +31,10 @@ export function ServiceHero({ service, detail }: { service: Service; detail: Ser
           </RevealText>
           <div className="mt-10 flex flex-wrap gap-3">
             <Button href={`/contact?service=${service.slug}`} size="lg">
-              Talk to an expert
+              Book a strategy call
             </Button>
             <Button href="#engage" size="lg" variant="ghost">
-              How we engage
+              How we partner
             </Button>
           </div>
         </div>

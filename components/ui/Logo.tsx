@@ -15,12 +15,12 @@ export function LogoMark({ className, title, mono = false }: { className?: strin
       aria-label={title}
     >
       <path d={MARK_PATHS.brackets} fill="currentColor" />
-      <path d={MARK_PATHS.slash} fill={mono ? "currentColor" : "var(--signature)"} />
+      <path d={MARK_PATHS.slash} fill={mono ? "currentColor" : "var(--accent)"} />
     </svg>
   );
 }
 
-/** The ZAIPHR wordmark, with the signature "I". */
+/** The ZAIPHR wordmark, with "AI" in the signature colour. */
 export function Wordmark({ className, title }: { className?: string; title?: string }) {
   return (
     <svg
@@ -31,7 +31,8 @@ export function Wordmark({ className, title }: { className?: string; title?: str
       aria-label={title}
     >
       <path d={WORD_PATHS.letters} fill="currentColor" fillRule="evenodd" />
-      <path d={WORD_PATHS.i} fill="var(--signature)" />
+      <path d={WORD_PATHS.a} fill="var(--accent)" />
+      <path d={WORD_PATHS.i} fill="var(--accent)" />
     </svg>
   );
 }

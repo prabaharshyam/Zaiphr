@@ -4,13 +4,14 @@ export interface NavItem {
 }
 
 export const mainNav: NavItem[] = [
-  { label: "Services", href: "/services" },
-  { label: "Industries", href: "/use-cases" },
+  { label: "Capabilities", href: "/services" },
   { label: "Work", href: "/work" },
-  { label: "Labs", href: "/labs" },
-  { label: "Insights", href: "/blog" },
   { label: "About", href: "/about" },
+  { label: "Insights", href: "/blog" },
 ];
+
+/** Routes drawn on the light editorial surface: the nav switches to match. */
+export const lightRoutes = ["/", "/services"];
 
 export const footerNav: { title: string; items: NavItem[] }[] = [
   {
@@ -19,6 +20,7 @@ export const footerNav: { title: string; items: NavItem[] }[] = [
       { label: "About", href: "/about" },
       { label: "Work", href: "/work" },
       { label: "Industries", href: "/use-cases" },
+      { label: "Insights", href: "/blog" },
       { label: "Contact", href: "/contact" },
     ],
   },
@@ -29,7 +31,6 @@ export const footerNav: { title: string; items: NavItem[] }[] = [
       { label: "AI Stack Finder", href: "/tools/ai-stack-finder" },
       { label: "AI tools directory", href: "/ai-tools" },
       { label: "AI News", href: "/news" },
-      { label: "Insights", href: "/blog" },
     ],
   },
   {

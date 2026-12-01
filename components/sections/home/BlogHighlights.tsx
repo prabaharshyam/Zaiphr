@@ -1,5 +1,4 @@
 import Image from "next/image";
-import { Eyebrow } from "@/components/ui/SectionHeading";
 import { RevealText } from "@/components/ui/RevealText";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 
@@ -14,16 +13,16 @@ export interface HighlightPost {
 export function BlogHighlights({ posts }: { posts: HighlightPost[] }) {
   if (!posts.length) return null;
   return (
-    <section aria-labelledby="blog-heading" className="relative z-10 bg-bg py-28 md:py-40">
+    <section aria-labelledby="blog-heading" className="relative z-10 border-t border-line bg-bg py-24 md:py-32">
       <div className="container-x">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>
-            <Eyebrow index="06">Insights</Eyebrow>
-            <RevealText id="blog-heading" as="h2" className="font-display-tight mt-5 text-[length:var(--text-display)]">
-              Perspectives on applied AI.
-            </RevealText>
+            <p className="label-mono text-muted">( Insights )</p>
+            <h2 id="blog-heading" className="mt-6 font-editorial text-[clamp(2.4rem,5vw,5rem)] leading-[0.98]">
+              Perspectives on <span className="italic text-muted">applied AI.</span>
+            </h2>
           </div>
-          <TransitionLink href="/blog" className="label-mono text-muted transition-colors hover:text-signature">
+          <TransitionLink href="/blog" className="label-mono text-muted transition-colors hover:text-text">
             All articles →
           </TransitionLink>
         </div>

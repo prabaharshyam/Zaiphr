@@ -1,4 +1,20 @@
 export const about = {
+  /** No employer or client names: roles are described, not named. */
+  founder: {
+    name: "Shyam Prabahar",
+    role: "Founder & CEO",
+    bio: [
+      "Twelve years building brands that lead their categories, now building the AI that runs them.",
+      "Before Zaiphr, Shyam led brand and marketing for a Fortune 500 multinational across 16 European markets, and for a world-leading luxury automaker. Since then, Shyam has partnered with more than 350 brands, from first-time founders to established enterprises across India, the Gulf, Europe and the US.",
+      "Zaiphr exists because the companies that win the next decade will own their intelligence: models trained on their data, agents that run their operations and brands customers choose. Shyam leads every engagement personally.",
+    ],
+    stats: [
+      { value: "12", label: "Years in brand & growth leadership" },
+      { value: "350+", label: "Brands partnered with" },
+      { value: "F500", label: "Brand lead, 16 European markets" },
+      { value: "Global", label: "Luxury automaker brand & marketing" },
+    ],
+  },
   mission:
     "AI is now cheap to try and hard to get right. Most organisations have more pilots than results. We exist to close that gap: to find where AI genuinely creates value, prove it quickly, and build systems that run reliably, so AI becomes part of how the business works rather than a series of experiments.",
   values: [

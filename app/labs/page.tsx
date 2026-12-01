@@ -102,7 +102,7 @@ export default function LabsPage() {
               measure what works, and only then recommend building it at scale.
             </p>
             <div className="flex flex-wrap items-start gap-3 md:col-span-4 md:col-start-9 md:justify-end">
-              <Button href="/contact?service=ai-strategy">Start a Labs Prototype</Button>
+              <Button href="/contact?service=private-models">Start a Labs Prototype</Button>
             </div>
           </div>
         </div>
@@ -187,7 +187,7 @@ export default function LabsPage() {
       <section className="border-t border-line py-24 md:py-32">
         <div className="container-x flex flex-col items-start justify-between gap-10 md:flex-row md:items-end">
           <h2 className="font-display-tight max-w-2xl text-[clamp(2.2rem,4.6vw,4.4rem)]">Have an idea worth testing?</h2>
-          <Button href="/contact?service=ai-strategy" size="lg">
+          <Button href="/contact?service=private-models" size="lg">
             Talk to an expert
           </Button>
         </div>

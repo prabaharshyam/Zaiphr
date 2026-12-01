@@ -18,15 +18,16 @@ export function GET() {
 ${site.positioning}
 
 - Website: ${site.url}
-- Based in: India (working with clients in India and worldwide)
+- Serves: companies worldwide (remote-first)
 - Founded: 2026
-- What we are: an AI consulting and engineering firm (AI Consulting & Labs)
+- What we are: an applied AI company. Thesis: ${site.thesis.lead} ${site.thesis.follow}
+- Leadership: a founder with 12 years in brand and growth leadership (a Fortune 500 multinational across 16 European markets, and a world-leading luxury automaker) and 350+ brand partnerships
 - Email: ${site.email}
 - Phone / WhatsApp: ${site.phone}
-- Talk to an expert: ${u("/contact")}
+- Book a strategy call: ${u("/contact")}
 - Not affiliated with other companies that use the name "Zaiphr".
 
-## Practice areas
+## Capabilities
 
 ${services
   .map((s) => `- [${s.title}](${u(`/services/${s.slug}`)}): ${s.summary} ${serviceDetails[s.slug]?.intro ?? ""}`)

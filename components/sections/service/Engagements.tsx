@@ -11,15 +11,15 @@ export function Engagements({ serviceSlug }: { serviceSlug: string }) {
           <div>
             <Eyebrow index="06">How we engage</Eyebrow>
             <h2 id="engage-heading" className="font-display-tight mt-5 text-[clamp(2.2rem,4.6vw,4.4rem)]">
-              Start focused. Scale what works.
+              Three ways to work with us.
             </h2>
           </div>
           <p className="max-w-sm text-sm leading-relaxed text-muted">
-            Every engagement is scoped to your objectives and priced after a discovery conversation. Most clients start with
-            a sprint or a prototype.
+            Every engagement is scoped to an outcome. We agree what success looks like before we build, and report against it
+            after we ship.
           </p>
         </div>
-        <ol className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-3xl border border-line bg-line md:grid-cols-2 lg:grid-cols-4">
+        <ol className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-3xl border border-line bg-line md:grid-cols-2 lg:grid-cols-3">
           {engagements.map((e, i) => (
             <li key={e.name} className="flex flex-col bg-bg p-8">
               <p className="label-mono text-signature">
@@ -41,7 +41,7 @@ export function Engagements({ serviceSlug }: { serviceSlug: string }) {
           ))}
         </ol>
         <div className="mt-12">
-          <Button href={`/contact?service=${serviceSlug}`}>Talk to an expert</Button>
+          <Button href={`/contact?service=${serviceSlug}`}>Book a strategy call</Button>
         </div>
       </div>
     </section>
