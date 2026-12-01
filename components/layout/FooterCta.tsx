@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/Button";
 /** Footer CTA band - hidden on pages that end with their own closing CTA. */
 export function FooterCta() {
   const pathname = usePathname();
-  if (["/", "/services", "/about"].includes(pathname)) return null;
+  if (["/", "/services", "/about", "/contact"].includes(pathname)) return null;
   return (
       <div className="container-x relative grid gap-10 py-20 md:grid-cols-12 md:py-28">
         <div className="md:col-span-8">

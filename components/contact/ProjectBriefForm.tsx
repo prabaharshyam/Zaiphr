@@ -5,18 +5,14 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useRef, useState, type ReactNode } from "react";
 import { services } from "@/config/services";
-import { useCurrency } from "@/lib/currency";
 import { submitLead } from "@/lib/submit";
 import { cn } from "@/lib/utils";
-import { CurrencyToggle } from "@/components/ui/CurrencyToggle";
 import { Button } from "@/components/ui/Button";
 
-const budgets = {
-  INR: ["Under ₹5L", "₹5L – 15L", "₹15L – 50L", "₹50L – 1Cr", "₹1Cr+", "Not decided yet"],
-  USD: ["Under $6k", "$6k – 18k", "$18k – 60k", "$60k – 120k", "$120k+", "Not decided yet"],
-};
+/** Scope, not budget: we don't talk prices up front. Stored in the lead's `budget` field. */
+const scopes = ["A focused pilot", "A production system", "A multi-system programme", "An ongoing partnership", "Not sure yet"];
 const timelines = ["This quarter", "Next quarter", "Within 6 months", "Exploring options"];
-const steps = ["Service", "Budget", "Timeline", "Details", "Contact"] as const;
+const steps = ["Capability", "Scope", "Timeline", "Details", "Contact"] as const;
 
 interface Brief {
   services: string[];
@@ -34,10 +30,10 @@ interface Brief {
 const optionCls = (on: boolean) =>
   cn(
     "flex min-h-16 items-center justify-between gap-4 rounded-2xl border px-5 py-4 text-left transition-colors",
-    on ? "border-signature bg-signature/10" : "border-line-strong hover:border-text",
+    on ? "border-accent bg-accent/10" : "border-line-strong hover:border-text",
   );
 const inputCls =
-  "w-full rounded-xl border border-line-strong bg-surface px-4 py-3.5 text-base outline-none transition-colors placeholder:text-muted/60 focus:border-signature";
+  "w-full rounded-xl border border-line-strong bg-surface px-4 py-3.5 text-base outline-none transition-colors placeholder:text-muted/60 focus:border-accent";
 
 function Field({ label, htmlFor, children, hint }: { label: string; htmlFor: string; children: ReactNode; hint?: string }) {
   return (
@@ -62,7 +58,6 @@ export function ProjectBriefForm() {
   const [error, setError] = useState("");
   const [sent, setSent] = useState<null | "saved" | "mailto">(null);
   const [loading, setLoading] = useState(false);
-  const [currency, setCurrency] = useCurrency();
   const top = useRef<HTMLDivElement>(null);
   const [brief, setBrief] = useState<Brief>(() => ({
     services: preService && services.some((s) => s.slug === preService) ? [services.find((s) => s.slug === preService)!.title] : [],
@@ -83,7 +78,7 @@ export function ProjectBriefForm() {
 
   const validate = (i: number) => {
     if (i === 0 && !brief.services.length) return "Pick at least one service.";
-    if (i === 1 && !brief.budget) return "Choose a budget range. A rough guess is fine.";
+    if (i === 1 && !brief.budget) return "Choose the closest scope. A rough guess is fine.";
     if (i === 2 && !brief.timeline) return "When would you like to start?";
     if (i === 3 && brief.details.trim().length < 10) return "A sentence or two about the project helps us prepare.";
     if (i === 4) {
@@ -115,7 +110,7 @@ export function ProjectBriefForm() {
       `Company: ${brief.company || "-"}`,
       `Website: ${brief.website || "-"}`,
       `Services: ${brief.services.join(", ")}`,
-      `Budget: ${brief.budget}`,
+      `Scope: ${brief.budget}`,
       `Timeline: ${brief.timeline}`,
       "",
       brief.details,
@@ -145,8 +140,8 @@ export function ProjectBriefForm() {
 
   if (sent)
     return (
-      <div role="status" className="rounded-3xl border border-signature/40 bg-bg-2 p-8 md:p-12">
-        <p className="label-mono text-signature">{sent === "saved" ? "Brief received" : "Almost done"}</p>
+      <div role="status" className="rounded-3xl border border-accent/40 bg-bg-2 p-8 md:p-12">
+        <p className="label-mono text-accent">{sent === "saved" ? "Brief received" : "Almost done"}</p>
         <p className="font-display-tight mt-4 text-4xl">
           {sent === "saved" ? "Thank you. We'll be in touch within one business day." : "Your email app should be open. Hit send."}
         </p>
@@ -203,7 +198,7 @@ export function ProjectBriefForm() {
             >
               {step === 0 && (
                 <>
-                  <legend className="font-display-tight text-[clamp(1.8rem,3.4vw,3rem)]">What can we build for you?</legend>
+                  <legend className="font-editorial text-[clamp(2rem,3.6vw,3.2rem)] leading-[1.05]">Which capabilities are you exploring?</legend>
                   <p className="mt-2 text-muted">Pick all that apply.</p>
                   <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
                     {services.map((s) => {
@@ -237,16 +232,15 @@ export function ProjectBriefForm() {
                 <>
                   <div className="flex flex-wrap items-end justify-between gap-4">
                     <div>
-                      <legend className="font-display-tight text-[clamp(1.8rem,3.4vw,3rem)]">WhatWhat&apos;s your budget?apos;s the indicative budget?</legend>
-                      <p className="mt-2 text-muted">A rough range helps us suggest the right scope.</p>
+                      <legend className="font-editorial text-[clamp(2rem,3.6vw,3.2rem)] leading-[1.05]">What are you looking to build?</legend>
+                      <p className="mt-2 text-muted">The closest fit is fine. We&apos;ll shape the scope together.</p>
                     </div>
-                    <CurrencyToggle value={currency} onChange={setCurrency} />
                   </div>
                   <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
-                    {budgets[currency].map((b) => (
+                    {scopes.map((b) => (
                       <button key={b} type="button" role="radio" aria-checked={brief.budget === b} onClick={() => set("budget", b)} className={optionCls(brief.budget === b)}>
                         <span className="font-medium">{b}</span>
-                        <span aria-hidden className={cn("h-3 w-3 rounded-full border", brief.budget === b ? "border-signature bg-signature" : "border-line-strong")} />
+                        <span aria-hidden className={cn("h-3 w-3 rounded-full border", brief.budget === b ? "border-accent bg-accent" : "border-line-strong")} />
                       </button>
                     ))}
                   </div>
@@ -255,12 +249,12 @@ export function ProjectBriefForm() {
 
               {step === 2 && (
                 <>
-                  <legend className="font-display-tight text-[clamp(1.8rem,3.4vw,3rem)]">When do you want to start?</legend>
+                  <legend className="font-editorial text-[clamp(2rem,3.6vw,3.2rem)] leading-[1.05]">When do you want to start?</legend>
                   <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
                     {timelines.map((t) => (
                       <button key={t} type="button" role="radio" aria-checked={brief.timeline === t} onClick={() => set("timeline", t)} className={optionCls(brief.timeline === t)}>
                         <span className="font-medium">{t}</span>
-                        <span aria-hidden className={cn("h-3 w-3 rounded-full border", brief.timeline === t ? "border-signature bg-signature" : "border-line-strong")} />
+                        <span aria-hidden className={cn("h-3 w-3 rounded-full border", brief.timeline === t ? "border-accent bg-accent" : "border-line-strong")} />
                       </button>
                     ))}
                   </div>
@@ -269,11 +263,11 @@ export function ProjectBriefForm() {
 
               {step === 3 && (
                 <>
-                  <legend className="font-display-tight text-[clamp(1.8rem,3.4vw,3rem)]">Tell us about the project.</legend>
+                  <legend className="font-editorial text-[clamp(2rem,3.6vw,3.2rem)] leading-[1.05]">Tell us about the project.</legend>
                   <p className="mt-2 text-muted">Goals, current tools, what success looks like. Whatever you know so far.</p>
                   <div className="mt-8 space-y-5">
                     <Field label="Project details" htmlFor="b-details">
-                      <textarea id="b-details" rows={6} value={brief.details} onChange={(e) => set("details", e.target.value)} className={cn(inputCls, "resize-none")} placeholder="We want to stop missing calls at our 3 clinics and…" />
+                      <textarea id="b-details" rows={6} value={brief.details} onChange={(e) => set("details", e.target.value)} className={cn(inputCls, "resize-none")} placeholder="We want our support team to answer from our own documentation, with sources…" />
                     </Field>
                     <Field label="Current website (optional)" htmlFor="b-site">
                       <input id="b-site" value={brief.website} onChange={(e) => set("website", e.target.value)} inputMode="url" autoComplete="url" className={inputCls} placeholder="yourbrand.com" />
@@ -284,7 +278,7 @@ export function ProjectBriefForm() {
 
               {step === 4 && (
                 <>
-                  <legend className="font-display-tight text-[clamp(1.8rem,3.4vw,3rem)]">Where should we reply?</legend>
+                  <legend className="font-editorial text-[clamp(2rem,3.6vw,3.2rem)] leading-[1.05]">Where should we reply?</legend>
                   <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2">
                     <Field label="Name" htmlFor="b-name">
                       <input id="b-name" value={brief.name} onChange={(e) => set("name", e.target.value)} autoComplete="name" className={inputCls} />
@@ -293,14 +287,14 @@ export function ProjectBriefForm() {
                       <input id="b-email" type="email" value={brief.email} onChange={(e) => set("email", e.target.value)} autoComplete="email" className={inputCls} />
                     </Field>
                     <Field label="Phone / WhatsApp (optional)" htmlFor="b-phone">
-                      <input id="b-phone" type="tel" value={brief.phone} onChange={(e) => set("phone", e.target.value)} autoComplete="tel" className={inputCls} placeholder="+91" />
+                      <input id="b-phone" type="tel" value={brief.phone} onChange={(e) => set("phone", e.target.value)} autoComplete="tel" className={inputCls} placeholder="+ country code" />
                     </Field>
                     <Field label="Company (optional)" htmlFor="b-company">
                       <input id="b-company" value={brief.company} onChange={(e) => set("company", e.target.value)} autoComplete="organization" className={inputCls} />
                     </Field>
                   </div>
                   <label className="mt-6 flex cursor-pointer items-start gap-3 text-sm text-muted">
-                    <input type="checkbox" checked={brief.consent} onChange={(e) => set("consent", e.target.checked)} className="mt-0.5 h-4 w-4 accent-[var(--signature)]" />
+                    <input type="checkbox" checked={brief.consent} onChange={(e) => set("consent", e.target.checked)} className="mt-0.5 h-4 w-4 accent-[var(--accent)]" />
                     <span>
                       I agree that Zaiphr Labs may contact me about this enquiry. We use your details only to respond. See our{" "}
                       <Link href="/legal/privacy" target="_blank" className="text-text underline underline-offset-4">

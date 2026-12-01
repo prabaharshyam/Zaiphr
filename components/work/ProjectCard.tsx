@@ -24,6 +24,11 @@ export function ProjectCard({ p, className, sizes = "(min-width: 1024px) 45vw, 9
           sizes={sizes}
           className="object-cover transition-transform duration-[1.2s] ease-[var(--ease-out)] group-hover:scale-[1.04]"
         />
+        {/Concept|Showcase/.test(p.label) && (
+          <span className="label-mono absolute top-3 left-3 rounded-full bg-black/60 px-2.5 py-1 text-[0.56rem] text-white backdrop-blur">
+            {p.label === "Showcase Build" ? "Showcase build" : "Concept"}
+          </span>
+        )}
         <span
           aria-hidden
           className="absolute inset-x-0 bottom-0 h-1 origin-left scale-x-0 transition-transform duration-700 ease-[var(--ease-out)] group-hover:scale-x-100"
@@ -33,7 +38,7 @@ export function ProjectCard({ p, className, sizes = "(min-width: 1024px) 45vw, 9
       <div className="mt-5 flex items-start justify-between gap-6">
         <div>
           <p className="label-mono text-muted">{p.client}</p>
-          <h3 className="mt-2 text-xl font-medium tracking-[-0.01em] transition-colors group-hover:text-signature md:text-2xl">
+          <h3 className="mt-2 text-xl font-medium tracking-[-0.01em] transition-colors group-hover:text-accent md:text-2xl">
             {p.title}
           </h3>
         </div>

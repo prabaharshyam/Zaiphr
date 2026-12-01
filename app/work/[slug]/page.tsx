@@ -6,8 +6,6 @@ import { MDXRemote } from "next-mdx-remote-client/rsc";
 import { mdxOptions } from "@/lib/mdx";
 import { getProject, getProjects, isConcept } from "@/lib/work";
 import { services } from "@/config/services";
-import { Eyebrow } from "@/components/ui/SectionHeading";
-import { RevealText } from "@/components/ui/RevealText";
 import { Button } from "@/components/ui/Button";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 import { workMdxComponents } from "@/components/work/mdx";
@@ -44,12 +42,19 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
   ];
 
   return (
-    <article className="relative">
+    <article className="theme-light relative bg-bg">
       <header className="container-x pt-[calc(var(--nav-h)+10vh)] pb-14">
-        <Eyebrow>{p.client}</Eyebrow>
-        <RevealText as="h1" trigger="ready" className="font-display-wide mt-8 max-w-[16ch] text-[length:var(--text-giga)]">
+        <nav aria-label="Breadcrumb" className="rise label-mono flex flex-wrap items-center gap-2 text-muted">
+          <TransitionLink href="/work" className="hover:text-text">
+            Work
+          </TransitionLink>
+          <span aria-hidden>/</span>
+          <span>{p.client}</span>
+          {concept && <span className="rounded-full border border-line-strong px-2 py-0.5 text-[0.56rem]">{p.label === "Showcase Build" ? "Showcase build" : "Concept"}</span>}
+        </nav>
+        <h1 className="rise mt-8 max-w-[18ch] font-editorial text-[clamp(2.8rem,6.8vw,7rem)] leading-[0.95] tracking-[-0.03em]" style={{ animationDelay: "0.08s" }}>
           {p.title}
-        </RevealText>
+        </h1>
         <div className="mt-12 grid gap-10 border-t border-line pt-8 md:grid-cols-12">
           <div className="md:col-span-6">
             <p className="text-lg leading-relaxed text-muted">{p.summary}</p>
@@ -87,8 +92,8 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
 
       <section aria-label={concept ? "Design targets" : "At a glance"} className="container-x mt-20 grid gap-6 md:grid-cols-3">
         {p.metrics.map((m) => (
-          <div key={m.label} className="glass rounded-2xl p-6">
-            <p className="font-display-wide text-5xl" style={{ color: p.accent }}>
+          <div key={m.label} className="rounded-3xl border border-line bg-bg-2 p-7">
+            <p className="font-editorial text-6xl leading-none">
               {m.value}
             </p>
             <p className="mt-3 text-sm text-muted">{m.label}</p>
@@ -114,7 +119,7 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
             <ul className="mt-5 grid gap-x-8 gap-y-3 text-sm sm:grid-cols-2">
               {p.deliverables.map((d) => (
                 <li key={d} className="flex gap-3 border-b border-line pb-3">
-                  <span aria-hidden className="text-signature">
+                  <span aria-hidden className="text-accent">
                     ✓
                   </span>
                   {d}
@@ -139,7 +144,7 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
       <section className="container-x mt-24 border-t border-line py-20">
         <p className="label-mono text-muted">Next project</p>
         <TransitionLink href={`/work/${next.slug}`} className="group mt-4 block" data-cursor="Next">
-          <span className="font-display-wide block text-[clamp(2.4rem,7vw,6rem)] transition-colors group-hover:text-signature">
+          <span className="block font-editorial text-[clamp(2.6rem,7vw,6.5rem)] leading-[0.95] transition-colors group-hover:text-accent">
             {next.client}
           </span>
           <span className="mt-2 block text-muted">{next.title}</span>

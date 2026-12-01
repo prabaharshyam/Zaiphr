@@ -79,7 +79,7 @@ export async function notifyLead(lead: Lead, id: string, extra?: { confirmSubjec
         Company: lead.company,
         Website: lead.website,
         Services: lead.services,
-        Budget: lead.budget,
+        Scope: lead.budget,
         Timeline: lead.timeline,
         Message: lead.message,
         Source: [a.utm_source, a.utm_medium, a.utm_campaign].filter(Boolean).join(" / ") || a.referrer || "direct",
