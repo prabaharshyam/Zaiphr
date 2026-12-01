@@ -20,13 +20,13 @@ export function Partner() {
 
         <ol className="mt-16 grid grid-cols-1 gap-4 md:grid-cols-3">
           {engagements.map((e, i) => (
-            <li key={e.name} className="flex flex-col rounded-3xl border border-line bg-bg p-8">
+            <li key={e.name} className="flex flex-col rounded-3xl border border-line bg-bg p-6 md:p-8">
               <p className="label-mono text-muted">
                 0{i + 1} · {e.duration}
               </p>
-              <h3 className="mt-8 font-editorial text-4xl">{e.name}</h3>
+              <h3 className="mt-5 font-editorial text-3xl md:mt-8 md:text-4xl">{e.name}</h3>
               <p className="mt-4 flex-1 leading-relaxed text-muted">{e.summary}</p>
-              <ul className="mt-8 space-y-2.5 border-t border-line pt-6 text-sm">
+              <ul className="mt-8 hidden space-y-2.5 border-t border-line pt-6 text-sm md:block">
                 {e.outcomes.map((o) => (
                   <li key={o} className="flex gap-3">
                     <span aria-hidden className="text-accent">
@@ -40,16 +40,16 @@ export function Partner() {
           ))}
         </ol>
 
-        <div className="mt-20">
+        <div className="mt-14 md:mt-20">
           <p className="label-mono text-muted">The path every engagement follows</p>
-          <ol className="mt-6 grid grid-cols-1 gap-px overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-5">
+          <ol className="mt-6 grid grid-cols-2 gap-px overflow-hidden rounded-3xl border border-line bg-line lg:grid-cols-5">
             {processSteps.map((p) => (
-              <li key={p.title} className="bg-bg p-6">
+              <li key={p.title} className="bg-bg p-5 last:col-span-2 md:p-6 lg:last:col-span-1">
                 <p className="label-mono text-[0.62rem] text-muted">
                   {p.index} · {p.duration}
                 </p>
-                <p className="mt-4 text-lg font-medium">{p.title}</p>
-                <p className="mt-2 text-sm leading-relaxed text-muted">{p.summary}</p>
+                <p className="mt-2 text-lg font-medium md:mt-4">{p.title}</p>
+                <p className="mt-2 hidden text-sm leading-relaxed text-muted md:block">{p.summary}</p>
               </li>
             ))}
           </ol>

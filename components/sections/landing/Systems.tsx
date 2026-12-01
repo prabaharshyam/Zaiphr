@@ -18,7 +18,7 @@ export function Systems() {
           </p>
         </div>
 
-        <div className="mt-16 grid grid-cols-1 gap-5 lg:grid-cols-3">
+        <div className="-mx-[var(--gutter)] mt-12 flex snap-x snap-mandatory gap-4 overflow-x-auto px-[var(--gutter)] pb-2 md:mx-0 md:mt-16 md:grid md:snap-none md:grid-cols-1 md:gap-5 md:overflow-visible md:px-0 md:pb-0 lg:grid-cols-3 [&>*]:w-[84vw] [&>*]:shrink-0 [&>*]:snap-start md:[&>*]:w-auto">
           <Panel label="Voice agent · inbound call" title="Voice & conversational agents">
             <VoiceBody />
           </Panel>
@@ -31,7 +31,7 @@ export function Systems() {
             <WorkflowBody />
           </Panel>
         </div>
-        <p className="label-mono mt-5 text-[0.6rem] text-muted">Illustrative interfaces of the systems we build.</p>
+        <p className="label-mono mt-5 text-[0.6rem] text-muted">Illustrative interfaces of the systems we build.<span className="md:hidden"> Swipe for more →</span></p>
       </div>
     </section>
   );

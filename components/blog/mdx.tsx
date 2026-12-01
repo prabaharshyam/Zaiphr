@@ -16,7 +16,7 @@ function KeyTakeaways({ children }: { children: ReactNode }) {
 const calloutStyle = {
   tip: { label: "Tip", cls: "border-accent/40 bg-accent/[0.05]", accent: "text-accent" },
   note: { label: "Note", cls: "border-line-strong bg-surface", accent: "text-text" },
-  warning: { label: "Watch out", cls: "border-amber-500/40 bg-amber-500/[0.07]", accent: "text-amber-600" },
+  warning: { label: "Watch out", cls: "border-amber-500/40 bg-amber-500/[0.07]", accent: "text-amber-700" },
 };
 
 function Callout({ type = "note", title, children }: { type?: keyof typeof calloutStyle; title?: string; children: ReactNode }) {

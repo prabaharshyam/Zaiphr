@@ -162,6 +162,7 @@ export function ProjectBriefForm() {
               onClick={() => i < step && go(i)}
               disabled={i > step}
               aria-current={i === step ? "step" : undefined}
+              aria-label={`Step ${i + 1} of ${steps.length}: ${s}`}
               className="group w-full text-left disabled:cursor-default"
             >
               <span className="block h-0.5 overflow-hidden rounded-full bg-line">

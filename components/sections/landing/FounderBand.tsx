@@ -42,11 +42,11 @@ export function FounderBand() {
             </div>
           </div>
         </div>
-        <dl className="grid grid-cols-1 gap-px self-end overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-2 lg:col-span-7">
+        <dl className="grid grid-cols-2 gap-px self-end overflow-hidden rounded-3xl border border-line bg-line lg:col-span-7">
           {STATS.map((s) => (
-            <div key={s.label} className="flex min-h-[12rem] flex-col justify-between bg-bg p-8">
-              <dt className="order-2 mt-6 max-w-[24ch] text-sm leading-relaxed text-muted">{s.label}</dt>
-              <dd className="order-1 font-editorial text-[clamp(2.6rem,4.4vw,4.4rem)] leading-none">{s.value}</dd>
+            <div key={s.label} className="flex min-h-[9rem] flex-col justify-between bg-bg p-5 md:min-h-[12rem] md:p-8">
+              <dt className="order-2 mt-4 max-w-[24ch] text-xs leading-relaxed text-muted md:mt-6 md:text-sm">{s.label}</dt>
+              <dd className="order-1 font-editorial text-[clamp(1.9rem,4.4vw,4.4rem)] leading-none">{s.value}</dd>
             </div>
           ))}
         </dl>

@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import { site } from "@/config/site";
 import { EditorialHead } from "@/components/ui/EditorialHead";
 import { ProjectBriefForm } from "@/components/contact/ProjectBriefForm";
+import { CalendarEmbed } from "@/components/contact/CalendarEmbed";
 
 export const metadata: Metadata = pageMeta({
   title: "Contact Zaiphr Labs: book a strategy call",
@@ -77,7 +78,7 @@ export default function ContactPage() {
         <div className="container-x">
           <EditorialHead id="call-heading" label="Prefer to talk?" title="Book a 30-minute" tail="strategy call." />
           <div className="mt-12 overflow-hidden rounded-3xl border border-line bg-bg">
-            <iframe src={calendly} title="Book a call with Zaiphr Labs" loading="lazy" className="h-[760px] w-full" />
+            <CalendarEmbed src={calendly} title="Book a call with Zaiphr Labs" />
           </div>
           <p className="mt-4 text-sm text-muted">
             Calendar not loading?{" "}

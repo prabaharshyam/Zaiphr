@@ -24,7 +24,7 @@ export function Trust() {
         </div>
         <ul className="grid grid-cols-1 gap-px overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-2 lg:col-span-7">
           {POINTS.map((p) => (
-            <li key={p.title} className="bg-bg p-8">
+            <li key={p.title} className="bg-bg p-6 md:p-8">
               <span aria-hidden className="block h-px w-8 bg-accent" />
               <h3 className="mt-6 text-lg font-medium">{p.title}</h3>
               <p className="mt-3 text-sm leading-relaxed text-muted">{p.text}</p>

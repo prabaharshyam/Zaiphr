@@ -21,11 +21,11 @@ export function Pillars() {
 
         <div className="mt-16 space-y-6">
           {pillars.map((p) => (
-            <div key={p.id} className="grid grid-cols-1 gap-6 border-t border-line pt-8 lg:grid-cols-12 lg:gap-10">
+            <div key={p.id} className="grid grid-cols-1 gap-4 border-t border-line pt-6 md:gap-6 md:pt-8 lg:grid-cols-12 lg:gap-10">
               <div className="lg:col-span-4">
-                <p className="font-editorial text-5xl text-muted italic">{p.index}</p>
+                <p className="font-editorial text-3xl text-muted italic md:text-5xl">{p.index}</p>
                 <h3 className="mt-4 text-2xl font-medium tracking-[-0.02em]">{p.title}</h3>
-                <p className="mt-3 max-w-sm leading-relaxed text-muted">{p.summary}</p>
+                <p className="mt-3 hidden max-w-sm leading-relaxed text-muted md:block">{p.summary}</p>
               </div>
               <ul className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:col-span-8">
                 {services
@@ -35,20 +35,20 @@ export function Pillars() {
                       <TransitionLink
                         href={`/services/${s.slug}`}
                         data-cursor="Explore"
-                        className="group flex h-full flex-col rounded-3xl border border-line bg-bg p-7 transition-[border-color,box-shadow,transform] duration-500 hover:-translate-y-1 hover:border-line-strong hover:shadow-[0_30px_60px_-30px_rgba(10,12,16,0.25)] md:p-8"
+                        className="group flex h-full flex-col rounded-3xl border border-line bg-bg p-6 md:p-7 transition-[border-color,box-shadow,transform] duration-500 hover:-translate-y-1 hover:border-line-strong hover:shadow-[0_30px_60px_-30px_rgba(10,12,16,0.25)] md:p-8"
                       >
                         <p className="label-mono text-muted">{s.index}</p>
-                        <p className="mt-5 text-xl font-medium tracking-[-0.02em]">{s.title}</p>
+                        <p className="mt-3 text-xl font-medium tracking-[-0.02em] md:mt-5">{s.title}</p>
                         <p className="mt-3 font-editorial text-[1.7rem] leading-[1.1] italic">{s.outcome}</p>
-                        <p className="mt-4 flex-1 text-sm leading-relaxed text-muted">{s.summary}</p>
-                        <ul className="mt-6 flex flex-wrap gap-1.5">
+                        <p className="mt-4 hidden flex-1 text-sm leading-relaxed text-muted md:block">{s.summary}</p>
+                        <ul className="mt-6 hidden flex-wrap gap-1.5 md:flex">
                           {s.capabilities.map((c) => (
                             <li key={c} className="rounded-full border border-line px-2.5 py-1 text-[0.72rem] text-muted">
                               {c}
                             </li>
                           ))}
                         </ul>
-                        <span className="label-mono mt-7 inline-flex items-center gap-2 text-text">
+                        <span className="label-mono mt-5 inline-flex items-center gap-2 text-text md:mt-7">
                           Explore <span aria-hidden className="transition-transform duration-500 group-hover:translate-x-1">→</span>
                         </span>
                       </TransitionLink>
