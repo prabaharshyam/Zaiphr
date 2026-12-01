@@ -2,7 +2,9 @@
 
 The marketing site, free lead-gen tools, AI news hub and blog for **Zaiphr Labs**, an AI-native tech studio.
 
-**Stack:** Next.js 16 (App Router) · TypeScript · Tailwind CSS 4 · GSAP + ScrollTrigger + SplitText · Lenis · three.js / React Three Fiber · Framer Motion · Supabase · Resend · Claude API · Vercel.
+**Stack:** Next.js 16 (App Router) · TypeScript · Tailwind CSS 4 · GSAP + ScrollTrigger + SplitText · Lenis · Framer Motion · Supabase · Resend · Claude API · Vercel.
+
+**Handover:** see [`docs/HANDOVER.md`](docs/HANDOVER.md) for the full history, structure and decisions.
 
 ## Getting started
 
