@@ -7,7 +7,7 @@ import { CredentialSlots } from "@/components/ui/CredentialSlots";
 /** Credentials without names. Each slot cycles; replace with permissioned client logos later. */
 const CREDENTIALS = [
   [
-    { kicker: "Experience", value: "12 years" },
+    { kicker: "12 years", value: "Building products & scaling" },
     { kicker: "Partnered with", value: "350+ brands" },
   ],
   [
