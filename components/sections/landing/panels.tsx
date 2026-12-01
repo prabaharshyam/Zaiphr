@@ -11,7 +11,7 @@ export function Panel({ label, title, children, className = "" }: { label: strin
       <div className="flex items-center justify-between border-b border-line px-5 py-3.5">
         <p className="label-mono text-[0.6rem] text-muted">{label}</p>
         <p className="label-mono flex items-center gap-2 text-[0.58rem] text-accent">
-          <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden />
+          <span className="h-1.5 w-1.5 animate-[pulse-dot_1.6s_ease-in-out_infinite] rounded-full bg-accent" aria-hidden />
           Live
         </p>
       </div>
@@ -31,7 +31,7 @@ export function VoiceBody() {
           <span
             key={i}
             className="block w-full rounded-full bg-accent"
-            style={{ height: `${h * 100}%` }}
+            style={{ height: `${h * 100}%`, transformOrigin: "center", animation: `eq ${0.9 + (i % 5) * 0.15}s ${i * 0.05}s ease-in-out infinite` }}
           />
         ))}
       </div>

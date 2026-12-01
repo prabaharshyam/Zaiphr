@@ -29,7 +29,7 @@ export function SystemConsole() {
         </div>
         <p className="label-mono hidden text-[0.62rem] text-muted sm:block">your-company / support-intelligence / training</p>
         <p className="label-mono flex items-center gap-2 rounded-full border border-line-strong px-3 py-1 text-[0.6rem] text-accent">
-          <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+          <span className="h-1.5 w-1.5 animate-[pulse-dot_1.6s_ease-in-out_infinite] rounded-full bg-accent" />
           Private · your VPC
         </p>
       </div>
@@ -56,7 +56,8 @@ export function SystemConsole() {
             {STAGES.map((s, i) => (
               <li
                 key={s.name}
-                className={`rounded-2xl border p-4 ${i === 2 ? "border-accent/40 bg-accent/[0.08]" : "border-line bg-surface-2"}`}
+                className="rounded-2xl border border-line bg-surface-2 p-4"
+                style={{ animation: `stage-on 5s ${i * 0.9}s ease-in-out infinite` }}
               >
                 <p className="label-mono text-[0.58rem] text-muted">0{i + 1}</p>
                 <p className="mt-2 text-sm font-medium text-text">{s.name}</p>

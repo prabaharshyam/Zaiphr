@@ -35,7 +35,7 @@ export function Pillars() {
                       <TransitionLink
                         href={`/services/${s.slug}`}
                         data-cursor="Explore"
-                        className="group flex h-full flex-col rounded-3xl border border-line bg-bg p-7 transition-colors duration-300 hover:border-line-strong md:p-8"
+                        className="group flex h-full flex-col rounded-3xl border border-line bg-bg p-7 transition-[border-color,box-shadow,transform] duration-500 hover:-translate-y-1 hover:border-line-strong hover:shadow-[0_30px_60px_-30px_rgba(10,12,16,0.25)] md:p-8"
                       >
                         <p className="label-mono text-muted">{s.index}</p>
                         <p className="mt-5 text-xl font-medium tracking-[-0.02em]">{s.title}</p>
@@ -49,7 +49,7 @@ export function Pillars() {
                           ))}
                         </ul>
                         <span className="label-mono mt-7 inline-flex items-center gap-2 text-text">
-                          Explore <span aria-hidden className="transition-transform duration-300 group-hover:translate-x-0.5">→</span>
+                          Explore <span aria-hidden className="transition-transform duration-500 group-hover:translate-x-1">→</span>
                         </span>
                       </TransitionLink>
                     </li>

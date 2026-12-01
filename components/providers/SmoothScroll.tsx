@@ -12,9 +12,7 @@ export function SmoothScroll({ children }: { children: ReactNode }) {
   const [lenis, setLenis] = useState<Lenis | null>(null);
 
   useEffect(() => {
-    // Minimal-motion design: native scrolling everywhere. Flip SMOOTH to true to bring Lenis back.
-    const SMOOTH = false;
-    if (!SMOOTH || prefersReducedMotion()) return;
+    if (prefersReducedMotion()) return;
 
     const instance = new Lenis({ lerp: 0.1, wheelMultiplier: 1, smoothWheel: true });
     instance.on("scroll", ScrollTrigger.update);
