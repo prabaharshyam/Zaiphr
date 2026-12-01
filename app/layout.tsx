@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { GeistSans } from "geist/font/sans";
+import { Inter, Newsreader } from "next/font/google";
 import { GeistMono } from "geist/font/mono";
 import { site } from "@/config/site";
 import { SmoothScroll } from "@/components/providers/SmoothScroll";
@@ -14,12 +14,20 @@ import { SiteChrome } from "@/components/layout/SiteChrome";
 import { ChatWidget } from "@/components/chat/ChatWidget";
 import "./globals.css";
 
-const instrument = localFont({
-  src: [
-    { path: "./fonts/InstrumentSerif-Regular.ttf", weight: "400", style: "normal" },
-    { path: "./fonts/InstrumentSerif-Italic.ttf", weight: "400", style: "italic" },
-  ],
-  variable: "--font-instrument",
+/** Headlines: Newsreader, an open-source editorial serif in the Tiempos tradition. */
+const newsreader = Newsreader({
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  axes: ["opsz"],
+  variable: "--font-newsreader",
+  display: "swap",
+});
+
+/** Body and UI: Inter, a neutral grotesque in the Suisse / Söhne family of global AI brands. */
+const inter = Inter({
+  subsets: ["latin"],
+  axes: ["opsz"],
+  variable: "--font-inter",
   display: "swap",
 });
 
@@ -61,7 +69,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${archivo.variable} ${instrument.variable} ${GeistSans.variable} ${GeistMono.variable}`}
+      className={`${archivo.variable} ${newsreader.variable} ${inter.variable} ${GeistMono.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: bootScript }} />

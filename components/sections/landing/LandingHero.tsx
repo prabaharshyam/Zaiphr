@@ -22,7 +22,7 @@ export function LandingHero() {
           <span className="rise block" style={{ animationDelay: "0.08s" }}>
             {site.thesis.lead}
           </span>
-          <span className="rise mt-4 block text-[0.5em] leading-[1.02] text-muted italic" style={{ animationDelay: "0.2s" }}>
+          <span className="rise mt-4 block text-[0.5em] leading-[1.02] tracking-[-0.018em] text-muted italic" style={{ animationDelay: "0.2s" }}>
             {site.thesis.follow}
           </span>
         </h1>

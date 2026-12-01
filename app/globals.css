@@ -38,9 +38,9 @@
   --color-accent: var(--accent);
 
   --font-display: var(--font-archivo), "Archivo", system-ui, sans-serif;
-  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
-  --font-serif: var(--font-instrument), "Instrument Serif", Georgia, serif;
+  --font-serif: var(--font-newsreader), Georgia, "Times New Roman", serif;
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in-out-expo: cubic-bezier(0.76, 0, 0.24, 1);
@@ -169,15 +169,16 @@
 @utility font-editorial {
   font-family: var(--font-serif);
   font-weight: 400;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
   line-height: 1;
+  font-optical-sizing: auto;
 }
 
-/* Instrument Serif italic needs looser tracking than the roman. */
+/* Editorial tails ("…, the rest muted") are set roman, like the reference sites: the muted
+   colour carries the contrast. Italic stays available via <em>. */
 .font-editorial .italic,
-.font-editorial.italic,
-.font-editorial i {
-  letter-spacing: -0.005em;
+.font-editorial.italic {
+  font-style: normal;
 }
 
 @utility label-mono {
