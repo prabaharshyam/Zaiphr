@@ -59,9 +59,9 @@ export function SystemConsole() {
                 className="rounded-2xl border border-line bg-surface-2 p-4"
                 style={{ animation: `stage-on 5s ${i * 0.9}s ease-in-out infinite` }}
               >
-                <p className={`label-mono text-[0.58rem] ${i === 2 ? "text-text/80" : "text-muted"}`}>0{i + 1}</p>
+                <p className={`label-mono text-[0.58rem] text-text/75`}>0{i + 1}</p>
                 <p className="mt-2 text-sm font-medium text-text">{s.name}</p>
-                <p className={`mt-1 text-[0.72rem] leading-snug ${i === 2 ? "text-text/80" : "text-muted"}`}>{s.note}</p>
+                <p className={`mt-1 text-[0.72rem] leading-snug text-text/75`}>{s.note}</p>
               </li>
             ))}
           </ol>
