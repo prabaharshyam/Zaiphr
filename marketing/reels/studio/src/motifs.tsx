@@ -941,7 +941,7 @@ const End: React.FC<P> = ({ v }) => {
       <div style={{ ...display(70, 112), color: C.limeInk, background: C.lime, borderRadius: 20, padding: "22px 38px", textTransform: "uppercase", opacity: sp(6), transform: `translateY(${(1 - sp(6)) * 40}px)`, textAlign: "center" }}>
         {v.cta}
       </div>
-      <div style={{ ...label(28), color: C.text, opacity: sp(12) }}>@zaiphr.ai · zaiphr.in</div>
+      <div style={{ ...label(28), color: C.text, opacity: sp(12) }}>@zaiphr.ai · zaiphrlabs.com</div>
     </Center>
   );
 };

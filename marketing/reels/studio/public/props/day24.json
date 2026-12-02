@@ -347,7 +347,7 @@
     "m": "flow",
     "nodes": [
      "Brief",
-     "zaiphr.in/news",
+     "Website",
      "Inbox"
     ],
     "active": 2
@@ -492,6 +492,6 @@
   }
  ],
  "sources": [
-  "Zaiphr Labs' AI News pipeline on zaiphr.in/news (real system; source count from config/news-sources.ts)."
+  "Zaiphr Labs' AI News pipeline on zaiphrlabs.com/news (real system; source count from config/news-sources.ts)."
  ]
 }

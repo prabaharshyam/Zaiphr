@@ -1,7 +1,7 @@
 import { loadFont as loadLocal } from "@remotion/fonts";
 import { staticFile } from "remotion";
 
-/** Zaiphr Labs brand, matched to zaiphr.in. */
+/** Zaiphr Labs brand, matched to zaiphrlabs.com. */
 export const C = {
   bg: "#05060A",
   bg2: "#0B0D12",

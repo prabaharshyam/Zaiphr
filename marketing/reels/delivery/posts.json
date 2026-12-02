@@ -505,7 +505,7 @@
   "mb": 6.8,
   "caption": "Try it yourself: the assistant is on our website, link in bio.\n\nWe built the AI chatbot on our own site with three rules:\n1. It only answers from our own content\n2. It never invents a price, a client or a promise\n3. Serious enquiries go to a human, with the context attached\n\nAsk it something we never published and it tells you so. A chatbot that guesses costs you trust. One that knows its limits earns it.\n\n#AIAgents #GenerativeAI #AIAutomation #BuildWithAI #ZaiphrLabs",
   "sources": [
-   "Zaiphr Labs' own assistant on zaiphr.in (real system)."
+   "Zaiphr Labs' own assistant on zaiphrlabs.com (real system)."
   ],
   "files": {
    "video": "zaiphr-day22-reel.mp4",
@@ -553,7 +553,7 @@
   "mb": 6.0,
   "caption": "Read our daily AI brief free, link in bio.\n\nEvery morning at 6, a system our lab built reads the AI news so we don't have to. Nobody touches it.\n\nIt collects stories from more than a dozen trusted sources, removes duplicates, ranks what matters for business, writes a short summary with why it matters, then publishes the brief and emails subscribers.\n\nYou can build the same AI news automation for your own industry.\n\n#AIAgents #GenerativeAI #AIAutomation #BuildWithAI #ZaiphrLabs",
   "sources": [
-   "Zaiphr Labs' AI News pipeline on zaiphr.in/news (real system; source count from config/news-sources.ts)."
+   "Zaiphr Labs' AI News pipeline on zaiphrlabs.com/news (real system; source count from config/news-sources.ts)."
   ],
   "files": {
    "video": "zaiphr-day24-reel.mp4",

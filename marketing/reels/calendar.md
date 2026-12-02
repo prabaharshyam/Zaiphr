@@ -411,7 +411,7 @@ Sources: Gary Klein, "Performing a Project Premortem", Harvard Business Review, 
 | Time | Voiceover | On screen | Visual |
 |---|---|---|---|
 | 0:00 | Ask our website's AI something we never published. Watch it refuse to guess. | **WATCH IT REFUSE TO GUESS** | Hook card at frame 1 |
-| 0:04 | We built the assistant on zaiphr.in with three rules. | 3 RULES | Screen recording of the chat |
+| 0:04 | We built the assistant on our website with three rules. | 3 RULES | Screen recording of the chat |
 | 0:08 | Rule one: it only answers from our own content. | ONLY OUR CONTENT | Knowledge base highlights |
 | 0:11 | Ask it something we never published, and it says so. | IT SAYS I DON'T KNOW | Chat bubble: honest answer |
 | 0:15 | Rule two: it never invents a price, a client or a promise. | NO INVENTED FACTS | Crossed-out fake number |
@@ -419,7 +419,7 @@ Sources: Gary Klein, "Performing a Project Premortem", Harvard Business Review, 
 | 0:23 | A chatbot that guesses costs you trust. One that knows its limits earns it. | LIMITS EARN TRUST | Shield icon |
 | 0:28 | Try it on our site. Link in bio. | TRY IT. LINK IN BIO. | End card |
 
-Sources: Zaiphr Labs' own assistant on zaiphr.in (real system).
+Sources: Zaiphr Labs' own assistant on zaiphrlabs.com (real system).
 
 ### Day 23 · Tue 2026-12-29 · Why your chatbot makes things up
 
@@ -467,7 +467,7 @@ Sources: Zaiphr Labs' own assistant on zaiphr.in (real system).
 | 0:20 | You can build the same for your industry's news. | BUILD YOURS | Industry icons |
 | 0:24 | Read ours free. Link in bio. | FREE. LINK IN BIO. | End card |
 
-Sources: Zaiphr Labs' AI News pipeline on zaiphr.in/news (real system; source count from config/news-sources.ts).
+Sources: Zaiphr Labs' AI News pipeline on zaiphrlabs.com/news (real system; source count from config/news-sources.ts).
 
 ### Day 25 · Thu 2026-12-31 · AI agent or automation?
 

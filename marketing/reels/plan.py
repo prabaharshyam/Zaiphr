@@ -317,7 +317,7 @@ REELS = [
              (24, "This is how a business chatbot should behave.", "HOW A CHATBOT SHOULD ACT"),
          ],
          beats=[
-             ("We built the assistant on zaiphr.in with three rules.", "3 RULES", "Screen recording of the chat"),
+             ("We built the assistant on our website with three rules.", "3 RULES", "Screen recording of the chat"),
              ("Rule one: it only answers from our own content.", "ONLY OUR CONTENT", "Knowledge base highlights"),
              ("Ask it something we never published, and it says so.", "IT SAYS I DON'T KNOW", "Chat bubble: honest answer"),
              ("Rule two: it never invents a price, a client or a promise.", "NO INVENTED FACTS", "Crossed-out fake number"),
@@ -325,7 +325,7 @@ REELS = [
              ("A chatbot that guesses costs you trust. One that knows its limits earns it.", "LIMITS EARN TRUST", "Shield icon"),
              ("Try it on our site. Link in bio.", "TRY IT. LINK IN BIO.", "End card"),
          ],
-         cta="link", sources=["Zaiphr Labs' own assistant on zaiphr.in (real system)."]),
+         cta="link", sources=["Zaiphr Labs' own assistant on zaiphrlabs.com (real system)."]),
 
     dict(day=23, pillar="LABS", type="Teach", format="breakdown",
          title="Why your chatbot makes things up",
@@ -361,7 +361,7 @@ REELS = [
              ("You can build the same for your industry's news.", "BUILD YOURS", "Industry icons"),
              ("Read ours free. Link in bio.", "FREE. LINK IN BIO.", "End card"),
          ],
-         cta="link", sources=["Zaiphr Labs' AI News pipeline on zaiphr.in/news (real system; source count from config/news-sources.ts)."]),
+         cta="link", sources=["Zaiphr Labs' AI News pipeline on zaiphrlabs.com/news (real system; source count from config/news-sources.ts)."]),
 
     dict(day=25, pillar="LABS", type="Teach", format="framework",
          title="AI agent or automation?",

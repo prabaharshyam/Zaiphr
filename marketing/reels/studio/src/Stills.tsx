@@ -100,7 +100,7 @@ export const Slide: React.FC<SlideProps> = ({ slides, index }) => {
       {!last ? (
         <div style={{ position: "absolute", bottom: 70, right: 80, ...label(22), color: C.lime }}>Swipe →</div>
       ) : (
-        <div style={{ position: "absolute", bottom: 70, left: 80, ...label(22), color: C.muted }}>zaiphr.in · AI Consulting &amp; Labs</div>
+        <div style={{ position: "absolute", bottom: 70, left: 80, ...label(22), color: C.muted }}>zaiphrlabs.com · Applied AI</div>
       )}
     </AbsoluteFill>
   );

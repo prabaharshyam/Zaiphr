@@ -169,7 +169,7 @@ VIZ = {
         {"m": "stack", "items": ["AI labs", "Tech press", "Research", "Business media", "Policy"], "label": "12+ sources"},
         {"m": "flow", "nodes": ["Collect", "De-dupe", "Rank"], "active": 2},
         {"m": "doc", "title": "Today in AI", "lines": ["Story summary in 60 words", "Why it matters:", "a business takeaway"], "highlight": 1},
-        {"m": "flow", "nodes": ["Brief", "zaiphr.in/news", "Inbox"], "active": 2},
+        {"m": "flow", "nodes": ["Brief", "Website", "Inbox"], "active": 2},
         {"m": "list", "items": ["Healthcare", "Fintech", "Retail", "Real estate"], "active": -1},
         {"m": "end", "cta": "Free: link in bio"},
     ],

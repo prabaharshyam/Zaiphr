@@ -1596,7 +1596,7 @@
       "title": "The AI assistant on our own website",
       "cta": "link",
       "sources": [
-        "Zaiphr Labs' own assistant on zaiphr.in (real system)."
+        "Zaiphr Labs' own assistant on zaiphrlabs.com (real system)."
       ],
       "date": "2026-12-28",
       "weekday": "Mon",
@@ -1641,7 +1641,7 @@
       },
       "beats": [
         {
-          "vo": "We built the assistant on zaiphr.in with three rules.",
+          "vo": "We built the assistant on our website with three rules.",
           "onscreen": "3 RULES",
           "visual": "Screen recording of the chat",
           "start": 4.7
@@ -1804,7 +1804,7 @@
       "title": "Our 3-minute AI news brief",
       "cta": "link",
       "sources": [
-        "Zaiphr Labs' AI News pipeline on zaiphr.in/news (real system; source count from config/news-sources.ts)."
+        "Zaiphr Labs' AI News pipeline on zaiphrlabs.com/news (real system; source count from config/news-sources.ts)."
       ],
       "date": "2026-12-30",
       "weekday": "Wed",

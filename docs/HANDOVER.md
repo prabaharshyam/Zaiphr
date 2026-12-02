@@ -362,8 +362,10 @@ These need the founder:
   biggest gap against the top 1%.
 - **Search Console:** in the old zaiphr.in property, run Settings → Change of address to zaiphrlabs.com (if not done
   yet), and request indexing for the five new Insights articles.
-- **Old domain in marketing files:** the Instagram reel plans and two reel designs in `marketing/reels/` still show
-  "zaiphr.in". It redirects, so nothing breaks; update them before rendering new reels.
+- **Re-render the reels with the new domain.** The reel sources now say zaiphrlabs.com (end card "@zaiphr.ai ·
+  zaiphrlabs.com", carousel footer "zaiphrlabs.com · Applied AI", Day 22 and Day 24 scripts), but the videos already
+  rendered and hosted on the delivery page still show "zaiphr.in". Re-rendering needs the voice-over and music rebuilt
+  (`marketing/reels/README.md`), then the files re-uploaded to the delivery page. It redirects, so nothing breaks meanwhile.
 - **Email:** still shyam@zaiphr.in. Moving to an @zaiphrlabs.com address is optional; it needs mailbox setup and DNS (MX,
   SPF, DKIM) records in GoDaddy.
 - **Trademark:** "Zaiphr" showed as available on India's register (Vakilsearch check, December 2026). File in India for
