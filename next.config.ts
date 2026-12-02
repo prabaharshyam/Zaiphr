@@ -15,13 +15,22 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   images: { formats: ["image/avif", "image/webp"] },
-  // Old service pages (pre-repositioning) point to the practice area that replaced them.
   async redirects() {
-    return Object.entries(legacyServiceSlugs).map(([from, to]) => ({
-      source: `/services/${from}`,
-      destination: `/services/${to}`,
-      permanent: true,
-    }));
+    return [
+      // The old domain (zaiphr.in and www.zaiphr.in) moves permanently to www.zaiphrlabs.com, path and query kept.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "(www\\.)?zaiphr\\.in" }],
+        destination: "https://www.zaiphrlabs.com/:path*",
+        permanent: true,
+      },
+      // Old service pages (pre-repositioning) point to the practice area that replaced them.
+      ...Object.entries(legacyServiceSlugs).map(([from, to]) => ({
+        source: `/services/${from}`,
+        destination: `/services/${to}`,
+        permanent: true,
+      })),
+    ];
   },
   async headers() {
     return [

@@ -283,10 +283,22 @@ These need the founder:
 
 - **Client proof:** permissioned client case studies, logos for the credential slots and written testimonials. This is the
   biggest gap against the top 1%.
-- **Domain:** zaiphrlabs.com was bought in December 2026. www.zaiphrlabs.com is the main address; zaiphrlabs.com,
-  zaiphr.in and www.zaiphr.in redirect to it permanently (308), keeping the page path. Keep renewing zaiphr.in so old
-  links never break. Email stays on shyam@zaiphr.in for now. The site URL comes from `NEXT_PUBLIC_SITE_URL` in Vercel
-  (fallback in `config/site.ts`).
+- **Domain (live since December 2026):** www.zaiphrlabs.com is the main address. zaiphrlabs.com, zaiphr.in and
+  www.zaiphr.in redirect to it permanently (308), keeping the page path and query. Keep renewing zaiphr.in so old links
+  never break. Email stays on shyam@zaiphr.in for now. How it is wired:
+  - DNS for zaiphrlabs.com stays at GoDaddy (GoDaddy nameservers): `A @ → 216.150.1.1` and
+    `CNAME www → a6bc740e97a68362.vercel-dns-017.com`. Vercel's own DNS hosting was tried first and never activated, so
+    don't switch the nameservers to Vercel again. Don't add GoDaddy forwarding: it overrides these records.
+  - In the Vercel project, `www.zaiphrlabs.com` is the primary domain and `zaiphrlabs.com` is a 308 domain redirect to it.
+    The TLS certificate covers both and renews automatically.
+  - zaiphr.in → www.zaiphrlabs.com is a host-based redirect in `next.config.ts`, because the Vercel domain settings for
+    zaiphr.in couldn't be changed from the tools used. Optionally, set `zaiphr.in` and `www.zaiphr.in` to redirect to
+    www.zaiphrlabs.com in Vercel → Project → Settings → Domains; it saves one hop for `zaiphr.in`, which goes via
+    www.zaiphr.in today.
+  - The site URL (canonical, sitemap, Open Graph) comes from `NEXT_PUBLIC_SITE_URL` in Vercel, set to
+    `https://www.zaiphrlabs.com`, with the same fallback in `config/site.ts`.
+  - Still to do: add www.zaiphrlabs.com as a property in Google Search Console and submit `/sitemap.xml`. The 308s carry
+    the old domain's ranking across.
 - **Trademark:** "Zaiphr" showed as available on India's register (Vakilsearch check, December 2026). File in India for
   the word mark and the name + logo, in Class 42 (AI and software services), Class 35 (branding, marketing and consulting)
   and Class 9 if shipping software. Then extend through the Madrid Protocol within six months to keep the India filing date,
