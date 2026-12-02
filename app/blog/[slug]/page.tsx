@@ -139,7 +139,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
                 {founder.name} <span className="text-muted">· {founder.role}, {site.name}</span>
               </p>
               <p className="mt-2 text-sm leading-relaxed text-muted">
-                Twelve years building and scaling products, including at a FAANG company, a Fortune Global 100 luxury automaker and a
+                Twelve years building and scaling products, including at a FAANG company, a world-leading premium automaker and a
                 Fortune 500 multinational, and 350+ brands since. Now building private models, agents and platforms companies own.
               </p>
               <p className="mt-4 flex gap-5">

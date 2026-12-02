@@ -15,7 +15,7 @@ const CREDENTIALS = [
     { kicker: "Brand lead in Europe", value: "16 markets" },
   ],
   [
-    { kicker: "Luxury automaker", value: "Fortune Global 100" },
+    { kicker: "Premium automaker", value: "World-leading" },
     { kicker: "Multinational", value: "Fortune 500" },
   ],
   [

@@ -35,9 +35,9 @@ export function FounderBand() {
             Led by an operator, <span className="text-muted italic">not an agency.</span>
           </h2>
           <p className="mt-8 max-w-md text-lg leading-relaxed text-muted">
-            Our founder has spent twelve years building and scaling products: at a FAANG company, at a Fortune Global 100
-            luxury automaker, at a Fortune 500 multinational and alongside more than 350 companies. Zaiphr pairs that market instinct with frontier AI
-            engineering, so what we build gets adopted, not just deployed.
+            Our founder has spent twelve years building and scaling products: at a FAANG company, at a world-leading premium
+            automaker, at a Fortune 500 multinational and alongside more than 350 companies. Zaiphr pairs that market instinct
+            with frontier AI engineering, so what we build gets adopted, not just deployed.
           </p>
           <div className="mt-10 flex max-w-md flex-col gap-6 border-t border-line pt-8">
             <div className="flex items-center gap-4">

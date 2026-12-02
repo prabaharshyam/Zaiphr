@@ -7,14 +7,14 @@ export const about = {
     linkedin: "https://www.linkedin.com/in/shyam-prabahar/",
     bio: [
       "Twelve years building and scaling products that lead their categories, now building the AI that runs them.",
-      "Shyam has built products at a FAANG company, led brand and marketing for a Fortune Global 100 luxury automaker, and led brand for a Fortune 500 multinational across 16 European markets. Shyam has also partnered with more than 350 brands, from first-time founders to established enterprises across India, the Gulf, Europe and the US.",
+      "Shyam has built products at a FAANG company, led brand and marketing for a world-leading premium automaker, and led brand for a Fortune 500 multinational across 16 European markets. Shyam has also partnered with more than 350 brands, from first-time founders to established enterprises across India, the Gulf, Europe and the US.",
       "Zaiphr exists because the companies that win the next decade will own their intelligence: models trained on their data, agents that run their operations and brands customers choose. Shyam leads every engagement personally.",
     ],
     stats: [
       { value: "12", label: "Years building products & scaling" },
       { value: "350+", label: "Brands partnered with" },
       { value: "FAANG", label: "Building products at a FAANG company" },
-      { value: "Global 100", label: "Brand & marketing, Fortune Global 100 luxury automaker" },
+      { value: "Global", label: "Brand & marketing, world-leading premium automaker" },
     ],
   },
   mission:

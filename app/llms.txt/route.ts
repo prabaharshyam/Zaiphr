@@ -21,7 +21,7 @@ ${site.positioning}
 - Serves: companies worldwide (remote-first)
 - Founded: 2026
 - What we are: an applied AI company. Thesis: ${site.thesis.lead} ${site.thesis.follow}
-- Leadership: a founder with 12 years building and scaling products (a FAANG company, a Fortune Global 100 luxury automaker, and a Fortune 500 multinational across 16 European markets) and 350+ brand partnerships
+- Leadership: a founder with 12 years building and scaling products (a FAANG company, a world-leading premium automaker, and a Fortune 500 multinational across 16 European markets) and 350+ brand partnerships
 - Email: ${site.email}
 - Phone / WhatsApp: ${site.phone}
 - Book a strategy call: ${u("/contact")}
