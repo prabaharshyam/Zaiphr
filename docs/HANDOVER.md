@@ -245,8 +245,9 @@ Run these from the repo root. They need Chromium; on the build machine it was `/
 
 ## 9. Decisions to keep (and why)
 
-- **Former employers and clients are never named on the site.** Use "Fortune 500 multinational" and "world-leading luxury
-  automaker". The founder chose this.
+- **Former employers and clients are never named on the site.** Use "a FAANG company", "a Fortune Global 100 luxury
+  automaker" and "a Fortune 500 multinational". The founder chose this (December 2026). Say "Fortune Global 100", not
+  "Fortune 100" (that list is US-only), and don't call the automaker "the world's number one".
 - **No prices or currency anywhere on the site.** The audience is global and enterprise.
 - **Never say the studio built brands "from scratch".**
 - **Show no invented results.**
@@ -271,8 +272,8 @@ Run these from the repo root. They need Chromium; on the build machine it was `/
   - Keep JSON-LD `areaServed` as "Worldwide" (no country list).
   - Use "Zaiphr Labs" consistently, so searches find this company rather than the Canadian one.
 - **Credential row and leadership figures don't repeat each other.**
-  - Credential slots: 12 years (building products & scaling), 350+ brands, Fortune 500, 16 European markets, luxury
-    automaker, Labs 62% → 89.5%, your cloud.
+  - Credential slots: 12 years (building products & scaling), 350+ brands, FAANG company, 16 European markets,
+    Fortune Global 100 luxury automaker, Fortune 500 multinational, senior-led, Labs 62% → 89.5%, your cloud.
   - Leadership figures: 6 capabilities, Day 1, 0 hand-offs, 100% yours.
 
 ---

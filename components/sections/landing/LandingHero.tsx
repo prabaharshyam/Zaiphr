@@ -11,15 +11,16 @@ const CREDENTIALS = [
     { kicker: "Partnered with", value: "350+ brands" },
   ],
   [
-    { kicker: "Leadership from", value: "A Fortune 500 multinational" },
-    { kicker: "Brand lead across", value: "16 European markets" },
+    { kicker: "Built products at", value: "A FAANG company" },
+    { kicker: "Brand lead in Europe", value: "16 markets" },
   ],
   [
-    { kicker: "Leadership from", value: "A world-leading luxury automaker" },
+    { kicker: "Luxury automaker", value: "Fortune Global 100" },
+    { kicker: "Multinational", value: "Fortune 500" },
+  ],
+  [
     { kicker: "Every engagement", value: "Senior-led, end to end" },
-  ],
-  [
-    { kicker: "Labs, measured", value: "62% → 89.5% accuracy" },
+    { kicker: "Labs accuracy", value: "62% → 89.5%" },
     { kicker: "Deployed in", value: "Your cloud, your VPC" },
   ],
 ];

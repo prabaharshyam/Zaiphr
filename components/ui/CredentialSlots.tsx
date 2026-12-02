@@ -23,7 +23,7 @@ export function CredentialSlots({ slots, interval = 2600 }: { slots: { kicker: s
         const turns = Math.floor((tick + slots.length - 1 - s) / slots.length);
         const item = items[turns % items.length];
         return (
-          <li key={s} className="relative h-[6.5rem] overflow-hidden bg-bg px-5 py-5 md:h-[7.5rem] md:px-7 md:py-6">
+          <li key={s} className="relative h-[8.25rem] overflow-hidden bg-bg px-5 py-5 sm:h-[7rem] md:h-[7.5rem] md:px-7 md:py-6">
             <div key={turns} className="swap-in">
               <p className="label-mono text-[0.6rem] text-muted">{item.kicker}</p>
               <p className="mt-2.5 font-editorial text-[1.35rem] leading-[1.1] md:mt-3 md:text-[1.7rem]">{item.value}</p>
