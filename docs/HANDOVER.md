@@ -4,7 +4,7 @@ Everything built for Zaiphr Labs in this workstream: the website rebuild, the co
 the brand and sales deliverables. Read this before changing the site. Section 9 lists the decisions that are easy to undo by
 accident.
 
-Last updated: 1 December 2026.
+Last updated: 2 December 2026.
 
 ---
 
@@ -16,6 +16,7 @@ Last updated: 1 December 2026.
 | **Positioning** | "Applied AI for the Enterprise." Thesis: *Your data is your edge. We turn it into intelligence you own.* |
 | **Audience** | Enterprises and ambitious mid-market companies, worldwide. No prices on the site. |
 | **Benchmark** | appliedcompute.com for tone and design, reducto.ai for motion |
+| **Live site** | https://www.zaiphrlabs.com (zaiphrlabs.com, zaiphr.in and www.zaiphr.in redirect to it). Email stays shyam@zaiphr.in. |
 | **Repository** | `prabaharshyam/Zaiphr`, deployed on Vercel (team `zaiphr`, project `zaiphr`). `main` is the live site. |
 | **Stack** | Next.js 16.4.6 (App Router), React 19, TypeScript, Tailwind CSS 4, GSAP + SplitText, Lenis, Framer Motion, Supabase, Resend, Claude API |
 | **Fonts** | Newsreader (editorial serif), Inter (UI), Archivo (wordmark, local), Geist Mono (labels) |
@@ -52,6 +53,29 @@ Last updated: 1 December 2026.
 8. **Reducto-inspired motion:** eight minimal animations, all additions (none removed). Then the leadership figures and the
    credential row were reworded.
 9. **Merged to live** together with the separate Instagram reels work that was already on `main` (see section 8).
+10. **This handover document** was written and the experience wording was aligned everywhere to "12 years building and
+    scaling products" (1 December 2026).
+11. **Naming decision:** keep "Zaiphr", file the trademark in India, and don't target Canada (see section 9).
+12. **New domain (2 December 2026):** zaiphrlabs.com bought at GoDaddy and made the main address, www.zaiphrlabs.com.
+    zaiphr.in and the bare zaiphrlabs.com redirect to it. The setup and its pitfalls are in section 3, "Domain and DNS".
+    The founder then added the new site to Google Search Console and submitted the sitemap.
+13. **Five new Insights articles** (2 December 2026), covering the capabilities the first four didn't. All five list the
+    founder as author and link to their capability page:
+    - `evaluating-ai-systems`: how to evaluate an AI system before the business relies on it (Private Models)
+    - `ai-agents-guardrails`: permissions, guardrails and human approval for agents (Autonomous Workflows)
+    - `choosing-ai-use-cases`: a scorecard for picking the first AI use case (Autonomous Workflows)
+    - `ai-native-products`: designing products around the model, not a chat box (AI-Native Platforms)
+    - `brand-visibility-ai-answers`: keeping a brand visible in AI search (Brand & Growth)
+
+    The blog-cover generator now prints "zaiphrlabs.com/blog", and all 19 covers were re-rendered.
+14. **Leadership section, mobile fix.**
+    - The founder links are now two equal buttons, "Meet the founder" (solid) and "LinkedIn" (outline), with drawn arrow
+      icons level with the text.
+    - The four figures' descriptions start at the same height in every card.
+    - The hero credential boxes are taller on phones, and every credential was checked to fit at iPhone SE, iPhone 14 Pro,
+      tablet and desktop widths.
+15. **Founder background wording** (2 December 2026): "a FAANG company", "a world-leading premium automaker" and "a
+    Fortune 500 multinational", everywhere the founder is described. See section 9 for why these exact words.
 
 ---
 
@@ -78,6 +102,41 @@ npm run lint && npm run typecheck
 | `ADMIN_PASSWORD` | `/admin` |
 | `CRON_SECRET` | `/api/cron/news` (scheduled in `vercel.json` for 00:30 UTC daily) |
 | `IP_HASH_SALT` | Rate limiting and analytics hashing |
+
+### Domain and DNS
+
+www.zaiphrlabs.com is the main address. zaiphrlabs.com, zaiphr.in and www.zaiphr.in redirect to it permanently (308),
+keeping the page path and query (zaiphr.in/about → www.zaiphrlabs.com/about). Keep renewing zaiphr.in so old links never
+break. Email stays on shyam@zaiphr.in.
+
+| Piece | Where | Setting |
+| --- | --- | --- |
+| zaiphrlabs.com DNS | GoDaddy, with GoDaddy's own nameservers | `A @ → 216.150.1.1` and `CNAME www → a6bc740e97a68362.vercel-dns-017.com` |
+| zaiphrlabs.com → www | Vercel → Project → Settings → Domains | 308 domain redirect; `www.zaiphrlabs.com` is the primary domain |
+| zaiphr.in and www.zaiphr.in → www.zaiphrlabs.com | `next.config.ts` (`redirects()`, host match) | 308, path and query kept. `zaiphr.in` goes via `www.zaiphr.in` first (one extra hop). |
+| TLS certificate | Vercel | Covers zaiphrlabs.com and www.zaiphrlabs.com, renews automatically |
+| Site URL (canonical, sitemap, Open Graph, `robots.txt`) | Vercel env `NEXT_PUBLIC_SITE_URL` | `https://www.zaiphrlabs.com`, with the same fallback in `config/site.ts` |
+| Google Search Console | Founder's account | www.zaiphrlabs.com added; `https://www.zaiphrlabs.com/sitemap.xml` submitted |
+
+Pitfalls found on the way:
+
+- **Don't switch the nameservers to Vercel.** It was tried first: Vercel confirmed the nameservers but never activated
+  its DNS hosting for the domain, so the domain stopped resolving. GoDaddy DNS with the two records above works.
+- **Don't add forwarding in GoDaddy.** GoDaddy's "connect domain" prompt sets up forwarding, which overrides the records.
+- **Search Console needs the full URL** (`https://www.zaiphrlabs.com/sitemap.xml`), inside the zaiphrlabs.com property.
+  Submitting it in the old zaiphr.in property fails.
+- Optional: set `zaiphr.in` and `www.zaiphr.in` to redirect to www.zaiphrlabs.com in Vercel → Settings → Domains. It saves
+  the extra hop and would let the `next.config.ts` rule be removed.
+
+### When a push doesn't deploy
+
+On 2 December 2026, Vercel missed two pushes (one to the preview branch, one to `main`) and no build started. If a change
+doesn't appear within about five minutes:
+
+1. Check Vercel → Deployments for a build of that commit.
+2. If there's none, start one from the dashboard: Deployments → Create Deployment, pick the branch and commit. The Vercel
+   MCP `create_deployment` tool does the same with a `gitSource` for the commit, and `target: "production"` for `main`.
+3. If it keeps happening, reconnect the GitHub repository in Vercel → Project → Settings → Git.
 
 ### Previews
 
@@ -107,7 +166,8 @@ npm run lint && npm run typecheck
 ### Homepage section order
 
 1. `LandingHero`: thesis, positioning, the `SystemConsole` illustration and the `CredentialSlots` row
-2. `FounderBand`: "Led by an operator, not an agency." with the founder card and four figures
+2. `FounderBand`: "Led by an operator, not an agency." with the founder card (photo, name, and "Meet the founder" and
+   "LinkedIn" buttons) and four figures
 3. `Pillars`: three pillars × two capabilities, each leading with its outcome
 4. `Systems`: "Built to run, not to demo." with the auto-advancing `SystemsTabs`
 5. `SelectedWork`: client work plus the Labs demo
@@ -138,6 +198,21 @@ npm run lint && npm run typecheck
 | Intelligence you own | `private-models`, `enterprise-knowledge-ai` |
 | Operations that run themselves | `voice-conversational-agents`, `autonomous-workflows` |
 | Experiences customers choose | `ai-native-platforms`, `brand-growth` |
+
+### Adding an Insights article
+
+1. Add `content/blog/<slug>.mdx`. Copy the frontmatter from an existing Insights post: `collection: "insights"`, title,
+   description, date, one of the four categories, tags, the capability slug in `service`, and three or four FAQs (they
+   appear in Google results).
+2. In the body, use `<KeyTakeaways>`, `<Callout type="note|tip|warning">` and end with `<ServiceCta service="..." />`.
+   Tables and checklists are plain Markdown.
+3. Render the cover: `CHROMIUM_PATH=/opt/pw-browsers/chromium node scripts/blog-covers/render.mjs <slug>`.
+4. Keep to the house style: no em dashes, no prices, no client or employer names, no invented statistics.
+5. Posts dated in the future stay hidden, but the site is built ahead of time, so they only appear after the next deploy on
+   or after that date. To release posts weekly, push (or redeploy) each week.
+
+The Insights page features the post marked `featured: true` (currently "Private model or API?"), or the newest otherwise.
+Insights now has nine articles; Labs keeps the ten older India and SMB guides.
 
 ---
 
@@ -238,7 +313,7 @@ Run these from the repo root. They need Chromium; on the build machine it was `/
 | --- | --- | --- |
 | Case-study images | `node scripts/work/render.mjs <slug> [--fresh]` (definitions in `scripts/work/projects/`) | `public/work/<slug>/` |
 | Open Graph images | Start the site on port 3100, then `CHROMIUM_PATH=... node scripts/og/render.mjs http://localhost:3100 <keys>` | `public/og/` |
-| Blog covers | `node scripts/blog-covers/render.mjs` | `public/blog/` |
+| Blog covers | `CHROMIUM_PATH=... node scripts/blog-covers/render.mjs [slug ...]`. Covers carry the category motif and print "zaiphrlabs.com/blog". | `public/blog/<slug>/cover.jpg` |
 | Instagram reels (separate workstream, already on `main`) | See `marketing/reels/README.md` | `marketing/reels/` |
 
 ---
@@ -272,8 +347,9 @@ Run these from the repo root. They need Chromium; on the build machine it was `/
   - Keep JSON-LD `areaServed` as "Worldwide" (no country list).
   - Use "Zaiphr Labs" consistently, so searches find this company rather than the Canadian one.
 - **Credential row and leadership figures don't repeat each other.**
-  - Credential slots: 12 years (building products & scaling), 350+ brands, FAANG company, 16 European markets,
-    world-leading premium automaker, Fortune 500 multinational, senior-led, Labs 62% → 89.5%, your cloud.
+  - Credential slots (`LandingHero.tsx`, four boxes, each rotating): 12 years / 350+ brands; a FAANG company / 16
+    markets in Europe; world-leading premium automaker / Fortune 500 multinational; senior-led / Labs 62% → 89.5% / your
+    cloud. Keep values short: every slot must fit an iPhone SE-width box.
   - Leadership figures: 6 capabilities, Day 1, 0 hand-offs, 100% yours.
 
 ---
@@ -284,22 +360,12 @@ These need the founder:
 
 - **Client proof:** permissioned client case studies, logos for the credential slots and written testimonials. This is the
   biggest gap against the top 1%.
-- **Domain (live since December 2026):** www.zaiphrlabs.com is the main address. zaiphrlabs.com, zaiphr.in and
-  www.zaiphr.in redirect to it permanently (308), keeping the page path and query. Keep renewing zaiphr.in so old links
-  never break. Email stays on shyam@zaiphr.in for now. How it is wired:
-  - DNS for zaiphrlabs.com stays at GoDaddy (GoDaddy nameservers): `A @ → 216.150.1.1` and
-    `CNAME www → a6bc740e97a68362.vercel-dns-017.com`. Vercel's own DNS hosting was tried first and never activated, so
-    don't switch the nameservers to Vercel again. Don't add GoDaddy forwarding: it overrides these records.
-  - In the Vercel project, `www.zaiphrlabs.com` is the primary domain and `zaiphrlabs.com` is a 308 domain redirect to it.
-    The TLS certificate covers both and renews automatically.
-  - zaiphr.in → www.zaiphrlabs.com is a host-based redirect in `next.config.ts`, because the Vercel domain settings for
-    zaiphr.in couldn't be changed from the tools used. Optionally, set `zaiphr.in` and `www.zaiphr.in` to redirect to
-    www.zaiphrlabs.com in Vercel → Project → Settings → Domains; it saves one hop for `zaiphr.in`, which goes via
-    www.zaiphr.in today.
-  - The site URL (canonical, sitemap, Open Graph) comes from `NEXT_PUBLIC_SITE_URL` in Vercel, set to
-    `https://www.zaiphrlabs.com`, with the same fallback in `config/site.ts`.
-  - Still to do: add www.zaiphrlabs.com as a property in Google Search Console and submit `/sitemap.xml`. The 308s carry
-    the old domain's ranking across.
+- **Search Console:** in the old zaiphr.in property, run Settings → Change of address to zaiphrlabs.com (if not done
+  yet), and request indexing for the five new Insights articles.
+- **Old domain in marketing files:** the Instagram reel plans and two reel designs in `marketing/reels/` still show
+  "zaiphr.in". It redirects, so nothing breaks; update them before rendering new reels.
+- **Email:** still shyam@zaiphr.in. Moving to an @zaiphrlabs.com address is optional; it needs mailbox setup and DNS (MX,
+  SPF, DKIM) records in GoDaddy.
 - **Trademark:** "Zaiphr" showed as available on India's register (Vakilsearch check, December 2026). File in India for
   the word mark and the name + logo, in Class 42 (AI and software services), Class 35 (branding, marketing and consulting)
   and Class 9 if shipping software. Then extend through the Madrid Protocol within six months to keep the India filing date,
