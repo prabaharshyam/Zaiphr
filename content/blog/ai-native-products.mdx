@@ -1,0 +1,105 @@
+---
+collection: "insights"
+title: "Designing AI-native products: build around the model, not a chat box"
+description: "What separates AI-native software from products with a chatbot attached: designing for uncertainty, putting AI inside the workflow, keeping people in control, and the architecture and metrics behind it."
+date: "2026-12-02"
+category: "Websites & Apps"
+tags: ["ai-native", "product design", "ux", "software architecture", "llm applications", "product strategy"]
+service: "ai-native-platforms"
+featured: false
+faq:
+  - q: "What does AI-native mean?"
+    a: "An AI-native product is designed from the start around what models can do: understanding unstructured input, generating drafts, making suggestions and taking actions. AI shapes the core workflow, rather than sitting in a side panel of software designed without it."
+  - q: "Is a chat interface the best way to add AI to a product?"
+    a: "Sometimes, but often not. Chat suits open-ended questions. For most work, AI is more useful built into the screens people already use: pre-filled fields, suggested next steps, drafts ready to edit and summaries where decisions are made."
+  - q: "How do you design for AI that is sometimes wrong?"
+    a: "Show confidence and sources, make outputs easy to check and edit, keep high-impact actions behind confirmation, and give people an easy way to undo. Design the experience so a wrong suggestion costs seconds, not hours."
+  - q: "Which model should an AI-native product use?"
+    a: "Design so the answer can change. Put a thin layer between your product and the model providers, keep an evaluation set for each AI feature, and you can move to a better or cheaper model when one appears without rebuilding the product."
+---
+
+Many products added AI the same way: a chat icon in the corner, connected to a model, able to answer questions about the screen behind it. It demos well and is rarely used after the first week, because it sits beside the work instead of inside it.
+
+AI-native products start somewhere else. They ask what the job would look like if the software could read anything, draft anything and suggest the next step, then design the workflow around that.
+
+<KeyTakeaways>
+- AI-native means the workflow itself is redesigned around what models can do, not a chat window added on top.
+- Put AI where the work happens: pre-filled, suggested and drafted, ready for a person to confirm.
+- Design for uncertainty, with sources, confidence, easy edits and undo.
+- Architect for change: models improve fast, so the product shouldn't be tied to one.
+</KeyTakeaways>
+
+## Start from the job, not the model
+
+Map the job your users do today, step by step. Mark where they read, search, copy, type, compare and decide. Those are the places AI changes the shape of the work.
+
+Take an insurance claims handler. Today they read a claim form, open several documents, check the policy, type notes and choose an outcome. An AI-native version opens the claim with the documents already read, the key facts extracted and checked against the policy, the gaps flagged and a recommended next step drafted. The handler spends their time on judgement, not assembly.
+
+Notice there's no chat in that description. The AI is everywhere, and the interface is still a claims screen.
+
+## Patterns that work
+
+**Pre-filled, not blank.** Forms arrive completed from the documents and messages the system has read, with each field traceable to its source. People confirm and correct instead of typing.
+
+**Suggested next steps.** At decision points the product proposes the likely action, with the reasoning, and makes it one click to accept.
+
+**Drafts in place.** Replies, reports and summaries appear as editable drafts in the place they'll be used, in the right format and voice.
+
+**Summaries where decisions happen.** Long histories, threads and files are condensed at the top of the record, linked to the detail.
+
+**Natural language as a shortcut.** A command bar that understands "show unpaid invoices over 60 days from the northern region" is often more useful than a chat assistant, because it drives the product's own views.
+
+## Designing for uncertainty
+
+Models are sometimes wrong, and the interface has to make that cheap. Good AI-native design:
+
+- Shows where an output came from, linked to the source
+- Signals confidence, and treats low-confidence outputs differently, for example by highlighting them for review
+- Makes every AI output editable, and remembers the edits as feedback
+- Keeps high-impact actions behind a clear confirmation
+- Lets people undo, and keeps a history of what the AI changed
+
+<Callout type="note" title="Design the failure path first">
+For each AI feature, sketch what the user sees when the model is wrong or unsure. If that path is clumsy, the feature will lose trust the first time it happens.
+</Callout>
+
+## Speed shapes the experience
+
+Model calls take time, and waiting kills flow. AI-native products hide latency: they process documents in the background as they arrive, stream long outputs so people can start reading, use smaller and faster models for quick suggestions and larger ones for heavy reasoning, and cache what doesn't change.
+
+A suggestion that appears instantly gets used. One that arrives after the person has moved on doesn't.
+
+## Architecture for a moving target
+
+Models are improving and prices are falling quickly, so the product shouldn't depend on one provider's behaviour. A sound architecture keeps:
+
+- **A model layer** between product and providers, so models can be swapped per feature
+- **An evaluation set per AI feature**, so any change can be tested before release
+- **Context and retrieval services** that pull the right data for each request, with permissions enforced
+- **Structured outputs**, validated before the product uses them
+- **Logging and feedback** on every AI interaction, within your data rules
+- **Cost controls**: budgets per feature and per customer, with alerts
+
+This is what lets a team ship AI features weekly with confidence, and move to a better model in days rather than months.
+
+## Measuring an AI-native product
+
+Usage alone is misleading. Track whether the AI is actually doing the work:
+
+| Metric | Why it matters |
+|---|---|
+| Acceptance rate | How often suggestions and drafts are accepted, and how much they're edited |
+| Time to complete the job | The end-to-end effect on the workflow, not single clicks |
+| Correction and undo rate | Where the AI is wrong, and how costly that is |
+| Coverage | The share of cases the AI handles well enough to help |
+| Cost per completed job | Whether the economics hold at scale |
+
+Low acceptance on a feature is a signal to improve it or remove it. AI that people ignore still costs money to run.
+
+## Where to begin
+
+Pick one high-volume job in your product. Map it, find the steps where people read, type and assemble, and redesign those steps so the software does the first draft. Build it with evaluation and feedback from the start, then expand to the next job.
+
+The products that win won't be the ones with the most AI features. They'll be the ones where the work simply takes less effort.
+
+<ServiceCta service="ai-native-platforms" />

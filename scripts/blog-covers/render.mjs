@@ -137,7 +137,7 @@ h1{font-weight:800;font-stretch:100%;font-size:${size}px;line-height:1.02;letter
   <p class="mono">Zaiphr Labs · Field notes</p>
   <span class="chip">${category}</span>
   <h1>${title.replace(/&/g, "&amp;").replace(/</g, "&lt;")}</h1>
-  <div class="foot"><span class="brand">ZAIPHR</span><span class="dot"></span><span class="mono" style="font-size:17px">zaiphr.in/blog</span></div>
+  <div class="foot"><span class="brand">ZAIPHR</span><span class="dot"></span><span class="mono" style="font-size:17px">zaiphrlabs.com/blog</span></div>
 </div>
 </div></body></html>`;
 }
