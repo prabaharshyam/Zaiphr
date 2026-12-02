@@ -368,7 +368,7 @@ These need the founder:
   (`marketing/reels/README.md`), then the files re-uploaded to the delivery page. It redirects, so nothing breaks meanwhile.
   Done so far (2 December 2026): Season 1 week 1, i.e. the Day 1–5 reels and slide 7 of the Day 6 carousel. The rebuild
   matched the originals exactly (same durations and caption timings, -14 LUFS), so the props in the repo are unchanged.
-  Covers carry no domain and don't need re-rendering. Left: Season 1 Days 8–30 (reels 8–12, 14–19, 21–22, 24–26, 28–30,
+  Covers carry no domain and don't need re-rendering. Left: Season 1 Days 8–30 (reels 8–12, 15–19, 22–26, 29 and 30,
   and the last slides of carousels 13, 20 and 27) and all 30 Season 2 reels.
 - **Email:** still shyam@zaiphr.in. Moving to an @zaiphrlabs.com address is optional; it needs mailbox setup and DNS (MX,
   SPF, DKIM) records in GoDaddy.
