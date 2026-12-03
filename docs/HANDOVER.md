@@ -362,13 +362,15 @@ These need the founder:
   biggest gap against the top 1%.
 - **Search Console:** in the old zaiphr.in property, run Settings → Change of address to zaiphrlabs.com (if not done
   yet), and request indexing for the five new Insights articles.
-- **Upload the re-rendered reels.** Every reel and carousel slide that showed "zaiphr.in" was re-rendered with
-  zaiphrlabs.com on 2–3 December 2026: all 22 Season 1 reels, the last slide of the four carousels (Days 6, 13, 20, 27)
-  and all 30 Season 2 reels. Lengths, caption timing and loudness (-14 LUFS) match the originals; only Day 22's caption
-  timing changed, because its voice-over now says "our website". The files were sent in chat; the delivery page still
-  hosts the old versions, so upload the new files to Instagram directly or replace them on that page. Covers carry no
-  domain. To rebuild: `marketing/reels/README.md`; Season 2 reels take about 5–7 minutes each to render, so run long
-  batches as several background jobs (each job is capped at 2 hours).
+- **Reels are re-rendered and hosted.** Every reel, cover and carousel slide was rebuilt with zaiphrlabs.com on
+  2–3 December 2026 (all 22 Season 1 reels and 4 carousels, all 30 Season 2 reels). Lengths, caption timing and loudness
+  (-14 LUFS) match the originals; only Day 22's caption timing changed, because its voice-over now says "our website".
+  Post from the two kit pages, which hold each video, cover and caption with a copy button and a Posted tick-box:
+  Season 1 (7 Dec – 5 Jan) https://claude.ai/artifact/QyDVLmdrpaoD4Z7ptfJ6Zu and Season 2 (6 Jan – 4 Feb)
+  https://claude.ai/artifact/EDqYipjjAdg5cWRNyV2q2P. They are private to the account owner. Their data is
+  `marketing/reels/delivery/posts.json` and `marketing/reels/s2/delivery/posts.json`. To rebuild:
+  `marketing/reels/README.md`; Season 2 reels take 5–7 minutes each to render, so run long batches as several background
+  jobs (each is capped at 2 hours). Asset uploads are capped at 20 MiB per file, so re-encode any larger reel first.
 - **Email:** still shyam@zaiphr.in. Moving to an @zaiphrlabs.com address is optional; it needs mailbox setup and DNS (MX,
   SPF, DKIM) records in GoDaddy.
 - **Trademark:** "Zaiphr" showed as available on India's register (Vakilsearch check, December 2026). File in India for
