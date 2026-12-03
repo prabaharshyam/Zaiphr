@@ -362,14 +362,13 @@ These need the founder:
   biggest gap against the top 1%.
 - **Search Console:** in the old zaiphr.in property, run Settings → Change of address to zaiphrlabs.com (if not done
   yet), and request indexing for the five new Insights articles.
-- **Re-render the reels with the new domain.** The reel sources now say zaiphrlabs.com (end card "@zaiphr.ai ·
-  zaiphrlabs.com", carousel footer "zaiphrlabs.com · Applied AI", Day 22 and Day 24 scripts), but the videos already
-  rendered and hosted on the delivery page still show "zaiphr.in". Re-rendering needs the voice-over and music rebuilt
-  (`marketing/reels/README.md`), then the files re-uploaded to the delivery page. It redirects, so nothing breaks meanwhile.
-  Done so far (2 December 2026): Season 1 week 1, i.e. the Day 1–5 reels and slide 7 of the Day 6 carousel. The rebuild
-  matched the originals exactly (same durations and caption timings, -14 LUFS), so the props in the repo are unchanged.
-  Covers carry no domain and don't need re-rendering. Left: Season 1 Days 8–30 (reels 8–12, 15–19, 22–26, 29 and 30,
-  and the last slides of carousels 13, 20 and 27) and all 30 Season 2 reels.
+- **Upload the re-rendered reels.** Every reel and carousel slide that showed "zaiphr.in" was re-rendered with
+  zaiphrlabs.com on 2–3 December 2026: all 22 Season 1 reels, the last slide of the four carousels (Days 6, 13, 20, 27)
+  and all 30 Season 2 reels. Lengths, caption timing and loudness (-14 LUFS) match the originals; only Day 22's caption
+  timing changed, because its voice-over now says "our website". The files were sent in chat; the delivery page still
+  hosts the old versions, so upload the new files to Instagram directly or replace them on that page. Covers carry no
+  domain. To rebuild: `marketing/reels/README.md`; Season 2 reels take about 5–7 minutes each to render, so run long
+  batches as several background jobs (each job is capped at 2 hours).
 - **Email:** still shyam@zaiphr.in. Moving to an @zaiphrlabs.com address is optional; it needs mailbox setup and DNS (MX,
   SPF, DKIM) records in GoDaddy.
 - **Trademark:** "Zaiphr" showed as available on India's register (Vakilsearch check, December 2026). File in India for
