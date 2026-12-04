@@ -7,13 +7,14 @@ import { Eyebrow } from "@/components/ui/SectionHeading";
 import { RevealText } from "@/components/ui/RevealText";
 import { Button } from "@/components/ui/Button";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbSchema, ids, webPageSchema } from "@/lib/schema";
 import { formatPostDate, getPosts } from "@/lib/blog";
 import { PostCard } from "@/components/blog/PostCard";
 
 export const metadata: Metadata = pageMeta({
-  title: "Zaiphr Labs: AI prototyping, research and products",
+  title: "Labs: AI prototypes, research and products",
   description:
-    "Zaiphr Labs is where AI ideas are proven before they're scaled: 4 to 6 week prototypes on your own data, hands-on evaluation of models and tools, and AI products we build and run ourselves.",
+    "Where AI ideas are proven before they scale: 4 to 6 week prototypes on your own data, hands-on evaluation of models and tools, and AI products we run ourselves.",
   path: "/labs",
   image: "/og/labs.jpg",
 });
@@ -82,15 +83,18 @@ export default function LabsPage() {
   return (
     <>
       <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "WebPage",
-          name: "Zaiphr Labs",
-          url: `${site.url}/labs`,
-          description: "AI prototyping, research and products from Zaiphr Labs.",
-          isPartOf: { "@id": `${site.url}/#website` },
-          about: { "@id": `${site.url}/#org` },
-        }}
+        data={[
+          webPageSchema({
+            path: "/labs",
+            name: "Zaiphr Labs: AI prototypes, research and products",
+            description: "AI prototyping, research and products from Zaiphr Labs.",
+            extra: {
+              about: { "@id": ids.org },
+              hasPart: guides.map((g) => ({ "@type": "BlogPosting", "@id": `${site.url}/blog/${g.slug}#article`, headline: g.title, url: `${site.url}/blog/${g.slug}` })),
+            },
+          }),
+          breadcrumbSchema([["Labs", "/labs"]]),
+        ]}
       />
       <section className="relative overflow-hidden pt-[calc(var(--nav-h)+12vh)] pb-24">
         <div className="bg-grid pointer-events-none absolute inset-x-0 top-0 h-[80vh] opacity-70" aria-hidden />

@@ -21,6 +21,8 @@ export interface Post {
   slug: string;
   collection: Collection;
   title: string;
+  /** Optional shorter title for search results (frontmatter `seoTitle`). */
+  seoTitle?: string;
   description: string;
   date: string;
   updated?: string;
@@ -30,6 +32,7 @@ export interface Post {
   featured: boolean;
   faq: { q: string; a: string }[];
   minutes: number;
+  words: number;
   cover: string;
   headings: { id: string; text: string; level: 2 | 3 }[];
   body: string;
@@ -49,6 +52,7 @@ function readPost(file: string): Post {
     slug,
     collection: data.collection === "labs" ? "labs" : "insights",
     title: String(data.title),
+    seoTitle: data.seoTitle ? String(data.seoTitle) : undefined,
     description: String(data.description),
     date: String(data.date),
     updated: data.updated ? String(data.updated) : undefined,
@@ -58,6 +62,7 @@ function readPost(file: string): Post {
     featured: Boolean(data.featured),
     faq: (data.faq as Post["faq"]) ?? [],
     minutes: Math.max(1, Math.round(words / 220)),
+    words,
     cover: (data.cover as string) ?? `/blog/${slug}/cover.jpg`,
     headings,
     body: content,

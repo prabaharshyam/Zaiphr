@@ -19,7 +19,7 @@ export function PostCard({ post, large = false, priority = false }: { post: Post
       <div className={cn("relative aspect-[16/9] overflow-hidden rounded-2xl border border-line bg-bg-2", large && "lg:col-span-7")}>
         <Image
           src={post.cover}
-          alt=""
+          alt={post.title}
           fill
           priority={priority}
           sizes={large ? "(min-width: 1024px) 58vw, 100vw" : "(min-width: 768px) 33vw, 100vw"}

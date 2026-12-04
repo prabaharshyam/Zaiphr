@@ -1,14 +1,18 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { site } from "@/config/site";
+import { services } from "@/config/services";
+import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 import { Pillars } from "@/components/sections/landing/Pillars";
 import { Partner } from "@/components/sections/landing/Partner";
 import { Trust } from "@/components/sections/landing/Trust";
 import { ClosingCta } from "@/components/sections/landing/ClosingCta";
 
 export const metadata: Metadata = pageMeta({
-  title: "Capabilities: Private Models, RAG, AI Agents, Automation, Platforms & Brand",
+  title: "AI Development Services: LLMs, RAG & Agents",
   description:
-    "Six capabilities in three pillars: private models trained on your data and enterprise knowledge (RAG) AI; voice and chat agents and autonomous workflows; AI-native platforms and brand and growth systems.",
+    "Applied AI services: private LLM fine-tuning, enterprise RAG, AI voice and chat agents, agentic workflow automation, AI-native platforms and brand growth.",
   path: "/services",
   image: "/og/services.jpg",
 });
@@ -16,6 +20,23 @@ export const metadata: Metadata = pageMeta({
 export default function ServicesPage() {
   return (
     <>
+      <JsonLd
+        data={[
+          webPageSchema({
+            type: "CollectionPage",
+            path: "/services",
+            name: "Applied AI services from Zaiphr Labs",
+            description: "Private models, enterprise knowledge AI, voice and conversational agents, autonomous workflows, AI-native platforms and brand and growth systems.",
+            extra: {
+              mainEntity: {
+                "@type": "ItemList",
+                itemListElement: services.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: s.title, url: `${site.url}/services/${s.slug}` })),
+              },
+            },
+          }),
+          breadcrumbSchema([["Services", "/services"]]),
+        ]}
+      />
       <section className="theme-light relative z-10 bg-bg pt-[calc(var(--nav-h)+12vh)] pb-16 md:pb-24">
         <div className="container-x">
           <p className="rise label-mono flex items-center gap-3 text-muted">

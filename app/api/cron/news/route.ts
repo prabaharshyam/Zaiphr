@@ -3,6 +3,8 @@ import { timingSafeEqual } from "node:crypto";
 import { revalidatePath } from "next/cache";
 import { env, hasDb } from "@/lib/server/env";
 import { runNewsPipeline } from "@/lib/server/news/pipeline";
+import { submitToIndexNow } from "@/lib/indexnow";
+import { istDate } from "@/lib/news/types";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 300;
@@ -22,6 +24,8 @@ export async function GET(req: Request) {
     const { status, stats } = await runNewsPipeline();
     revalidatePath("/news");
     revalidatePath("/");
+    // Let Bing (and through it Copilot and ChatGPT search) know about today's brief. Never fails the run.
+    await submitToIndexNow(["/news", `/news/${istDate()}`]).catch((e) => console.warn("[cron/news] IndexNow failed", e));
     return NextResponse.json({ status, stats });
   } catch (e) {
     console.error("[cron/news] failed", e);

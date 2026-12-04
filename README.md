@@ -90,6 +90,10 @@ Portfolio imagery is rendered by `node scripts/work/render.mjs [slug...]` (add `
 - Every page builds its metadata with `pageMeta()` in `lib/seo.ts` (title, description, canonical, Open Graph + X card). Use it for new pages so WhatsApp/LinkedIn previews keep working.
 - Preview images live in `public/og/` and are screenshots of the real pages: `npm run build && npx next start -p 3100`, then `node scripts/og/render.mjs http://localhost:3100` (or pass keys, e.g. `home services`). Blog posts and case studies use their covers.
 - `app/sitemap.ts` lists every public page (including AI News archive days); `app/robots.ts` keeps admin, API, auth and personal pages out of search.
+- Structured data comes from `lib/schema.ts`: the Organization, WebSite and founder graph is in the root layout; pages reference it by `@id`. Use `breadcrumbSchema`, `faqSchema` and `webPageSchema` on new pages.
+- Article titles over ~46 characters drop the "| Zaiphr Labs" suffix in search results; add `seoTitle` to frontmatter for a shorter, keyword-led version (under 60 characters).
+- AI assistants: `/llms.txt` (index) and `/llms-full.txt` (full text) rebuild from `config/` and `content/`. `robots.ts` names the AI crawlers.
+- IndexNow: after a deploy with new pages, run `node scripts/seo/indexnow.mjs` (whole sitemap) or pass paths. The daily news cron pings it automatically. Strategy and owner tasks: `docs/SEO-AEO-PLAN.md`.
 - House style: no em dashes. `lib/text.ts` (`noEmDash`) cleans AI-written text (chat, news, Stack Finder) as a safety net.
 
 ## Chat assistant

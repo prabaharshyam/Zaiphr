@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { pageMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbSchema, ids, webPageSchema } from "@/lib/schema";
 import { about } from "@/config/about";
 import { EditorialHead } from "@/components/ui/EditorialHead";
 import { Trust } from "@/components/sections/landing/Trust";
@@ -10,7 +12,7 @@ import { Testimonials } from "@/components/sections/Testimonials";
 export const metadata: Metadata = pageMeta({
   title: "About Zaiphr Labs: Applied AI, built on craft",
   description:
-    "Zaiphr Labs is an applied AI company led by a founder with 12 years building and scaling products and 350+ brand partnerships. We build private models, agents and platforms companies own.",
+    "Zaiphr Labs is an applied AI company led by founder Shyam Prabahar: 12 years building and scaling products and 350+ brand partnerships. Meet the team.",
   path: "/about",
   image: "/og/about.jpg",
 });
@@ -19,6 +21,18 @@ export default function AboutPage() {
   const { team, taste, founder } = about;
   return (
     <div className="theme-light bg-bg">
+      <JsonLd
+        data={[
+          webPageSchema({
+            type: "AboutPage",
+            path: "/about",
+            name: "About Zaiphr Labs",
+            description: about.mission,
+            extra: { mainEntity: { "@id": ids.org }, about: [{ "@id": ids.org }, { "@id": ids.founder }] },
+          }),
+          breadcrumbSchema([["About", "/about"]]),
+        ]}
+      />
       {/* Hero */}
       <section className="relative z-10 pt-[calc(var(--nav-h)+12vh)] pb-20 md:pb-28">
         <div className="container-x">
