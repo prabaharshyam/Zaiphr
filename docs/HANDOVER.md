@@ -370,7 +370,8 @@ These need the founder:
   yet), and request indexing for the five new Insights articles.
 - **Reels are re-rendered and hosted.** Every reel, cover and carousel slide was rebuilt with zaiphrlabs.com on
   2–3 December 2026 (all 22 Season 1 reels and 4 carousels, all 30 Season 2 reels). Lengths, caption timing and loudness
-  (-14 LUFS) match the originals; only Day 22's caption timing changed, because its voice-over now says "our website".
+  (-14 LUFS) match the originals. On 4 December every end card, the Day 2, 10 and 16 and Season 2 reel 15 follow
+  headlines and the carousel handle pill were changed to @zaiphr_labs (only the last seconds re-rendered). Only Day 22's caption timing changed, because its voice-over now says "our website".
   Post from the two kit pages, which hold each video, cover and caption with a copy button and a Posted tick-box:
   Season 1 (7 Dec – 5 Jan) https://claude.ai/artifact/QyDVLmdrpaoD4Z7ptfJ6Zu and Season 2 (6 Jan – 4 Feb)
   https://claude.ai/artifact/EDqYipjjAdg5cWRNyV2q2P. They are private to the account owner. Their data is
