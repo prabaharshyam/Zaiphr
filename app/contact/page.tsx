@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbSchema, ids, webPageSchema } from "@/lib/schema";
 import { Suspense } from "react";
 import { site } from "@/config/site";
 import { EditorialHead } from "@/components/ui/EditorialHead";
@@ -23,6 +25,18 @@ export default function ContactPage() {
   ];
   return (
     <div className="theme-light bg-bg">
+      <JsonLd
+        data={[
+          webPageSchema({
+            type: "ContactPage",
+            path: "/contact",
+            name: "Contact Zaiphr Labs",
+            description: "Book a strategy call with Zaiphr Labs, or send a brief about the outcome you want.",
+            extra: { mainEntity: { "@id": ids.org } },
+          }),
+          breadcrumbSchema([["Contact", "/contact"]]),
+        ]}
+      />
       <section className="relative z-10 pt-[calc(var(--nav-h)+12vh)] pb-16 md:pb-20">
         <div className="container-x">
           <p className="rise label-mono flex items-center gap-3 text-muted">

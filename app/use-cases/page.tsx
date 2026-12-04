@@ -4,8 +4,8 @@ import { useCases } from "@/config/use-cases";
 import { UseCaseExplorer } from "@/components/sections/UseCaseExplorer";
 
 export const metadata: Metadata = pageMeta({
-  title: "AI use cases by industry: finance, healthcare, retail and more",
-  description: "Proven AI and automation use cases for financial services, healthcare, retail, real estate, education, technology and hospitality, with how they work, the systems used and estimated time saved.",
+  title: "AI Use Cases by Industry: Finance, Health, Retail",
+  description: "AI and automation use cases for finance, healthcare, retail, real estate, education, technology and hospitality: how each works and the systems it uses.",
   path: "/use-cases",
   image: "/og/use-cases.jpg",
 });

@@ -11,8 +11,8 @@ import { Faq } from "@/components/sections/service/Faq";
 import { JsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = pageMeta({
-  title: "AI Stack Finder: which AI tools should my business use?",
-  description: `Describe your business problem in plain words and get the best AI tools to solve it: a practical stack from ${aiTools.length} vetted tools, how they connect, costs in ₹ and $, and setup steps. Free.`,
+  title: "AI Stack Finder: Which AI Tools Should I Use?",
+  description: `Free tool: describe your business problem and get the AI tools to solve it, picked from ${aiTools.length} vetted tools, with how they connect, costs and setup steps.`,
   path: "/tools/ai-stack-finder",
   image: "/og/ai-stack-finder.jpg",
 });

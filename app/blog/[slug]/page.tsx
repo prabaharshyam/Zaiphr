@@ -14,6 +14,8 @@ import { Share } from "@/components/blog/Share";
 import { PostCard } from "@/components/blog/PostCard";
 import { Faq } from "@/components/sections/service/Faq";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbSchema, faqSchema, ids } from "@/lib/schema";
+import { legacyServiceSlugs } from "@/config/services";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 
 export const generateStaticParams = () => getPosts().map((p) => ({ slug: p.slug }));
@@ -23,8 +25,11 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
   const { slug } = await params;
   const p = getPost(slug);
   if (!p) return {};
+  // Search results show ~60 characters: short titles get the brand suffix, long ones stand alone.
+  const title = p.seoTitle ?? p.title;
   return pageMeta({
-    title: p.title,
+    title,
+    absoluteTitle: title.length > 46,
     description: p.description,
     path: `/blog/${p.slug}`,
     image: p.cover,
@@ -47,30 +52,32 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
     {
       "@context": "https://schema.org",
       "@type": "BlogPosting",
+      "@id": `${url}#article`,
       headline: post.title,
+      ...(post.seoTitle ? { alternativeHeadline: post.seoTitle } : {}),
       description: post.description,
-      image: `${site.url}${post.cover}`,
+      image: { "@type": "ImageObject", url: `${site.url}${post.cover}`, width: 1600, height: 900 },
       datePublished: post.date,
       dateModified: post.updated ?? post.date,
       author: founder
-        ? { "@type": "Person", name: founder.name, jobTitle: founder.role, url: `${site.url}/about#founder`, image: `${site.url}${founder.photo}`, sameAs: [founder.linkedin] }
-        : { "@type": "Organization", name: `${site.name} team`, url: site.url },
-      publisher: { "@type": "Organization", name: site.name, url: site.url, logo: { "@type": "ImageObject", url: `${site.url}/icon-512.png` } },
-      mainEntityOfPage: url,
+        ? { "@type": "Person", "@id": ids.founder, name: founder.name, jobTitle: founder.role, url: `${site.url}/about#founder`, image: `${site.url}${founder.photo}`, sameAs: [founder.linkedin] }
+        : { "@type": "Organization", "@id": ids.org, name: site.name, url: site.url },
+      publisher: { "@type": "Organization", "@id": ids.org, name: site.name, url: site.url, logo: { "@type": "ImageObject", url: `${site.url}/icon-512.png` } },
+      mainEntityOfPage: { "@type": "WebPage", "@id": url },
+      isPartOf: { "@id": ids.website },
+      inLanguage: "en",
+      wordCount: post.words,
+      timeRequired: `PT${post.minutes}M`,
       keywords: post.tags.join(", "),
       articleSection: post.category,
+      about: { "@id": `${site.url}/services/${legacyServiceSlugs[post.service] ?? post.service}#service` },
     },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: site.url },
-        post.collection === "labs" ? { "@type": "ListItem", position: 2, name: "Labs", item: `${site.url}/labs` } : { "@type": "ListItem", position: 2, name: "Insights", item: `${site.url}/blog` },
-        { "@type": "ListItem", position: 3, name: post.title, item: url },
-      ],
-    },
+    breadcrumbSchema([
+      post.collection === "labs" ? ["Labs", "/labs"] : ["Insights", "/blog"],
+      [post.title, `/blog/${post.slug}`],
+    ]),
     ...(post.faq.length
-      ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: post.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }]
+      ? [faqSchema(post.faq)]
       : []),
   ];
 
@@ -112,7 +119,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
 
       <div className="container-x">
         <div className="relative aspect-[16/9] overflow-hidden rounded-3xl border border-line">
-          <Image src={post.cover} alt="" fill priority sizes="(min-width: 1400px) 1320px, 100vw" className="object-cover" />
+          <Image src={post.cover} alt={post.title} fill priority sizes="(min-width: 1400px) 1320px, 100vw" className="object-cover" />
         </div>
       </div>
 

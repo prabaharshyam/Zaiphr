@@ -47,7 +47,13 @@ export function RevealText({
       }
 
       let cleanupReady = () => {};
-      // Split the decorative copy only; screen readers get the plain sr-only copy.
+      // The server sends the copy once, so crawlers and AI readers see each line a single time.
+      // Before splitting, add a plain sr-only copy for screen readers and hide the split one.
+      const sr = art.cloneNode(true) as HTMLSpanElement;
+      sr.className = "sr-only";
+      sr.querySelectorAll("[id]").forEach((n) => n.removeAttribute("id"));
+      el.insertBefore(sr, art);
+      art.setAttribute("aria-hidden", "true");
       const s = SplitText.create(art, {
         type: split === "chars" ? "lines,words,chars" : split === "words" ? "lines,words" : "lines",
         mask: "lines",
@@ -82,6 +88,8 @@ export function RevealText({
       return () => {
         cleanupReady();
         s.revert();
+        sr.remove();
+        art.removeAttribute("aria-hidden");
       };
     },
     { scope: ref },
@@ -89,8 +97,7 @@ export function RevealText({
 
   return (
     <Tag ref={ref} id={id} data-reveal className={cn(className)}>
-      <span className="sr-only">{children}</span>
-      <span ref={visual} aria-hidden className="block">
+      <span ref={visual} className="block">
         {children}
       </span>
     </Tag>

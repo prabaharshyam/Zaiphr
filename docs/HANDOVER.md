@@ -4,7 +4,7 @@ Everything built for Zaiphr Labs in this workstream: the website rebuild, the co
 the brand and sales deliverables. Read this before changing the site. Section 9 lists the decisions that are easy to undo by
 accident.
 
-Last updated: 2 December 2026.
+Last updated: 4 December 2026.
 
 ---
 
@@ -76,6 +76,12 @@ Last updated: 2 December 2026.
       tablet and desktop widths.
 15. **Founder background wording** (2 December 2026): "a FAANG company", "a world-leading premium automaker" and "a
     Fortune 500 multinational", everywhere the founder is described. See section 9 for why these exact words.
+16. **SEO and AEO pass (4 December 2026).** See [`docs/SEO-AEO-PLAN.md`](SEO-AEO-PLAN.md) for the audit, keyword map,
+    link-building plan and the founder's task list. On the site: animated text is sent once in the HTML, one
+    site-wide schema graph (`lib/schema.ts`), keyword-led titles and descriptions under SERP limits (articles take an
+    optional `seoTitle`), "Related reading" on service pages, guides and FAQs on all 30 `/ai-tools` pages
+    (`config/ai-tools-guides.ts`), named AI crawlers in `robots.txt`, `/llms-full.txt`, and IndexNow
+    (`lib/indexnow.ts`, `scripts/seo/indexnow.mjs`).
 
 ---
 

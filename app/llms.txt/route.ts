@@ -26,6 +26,7 @@ ${site.positioning}
 - Phone / WhatsApp: ${site.phone}
 - Book a strategy call: ${u("/contact")}
 - Not affiliated with other companies that use the name "Zaiphr".
+- Full text of every capability page and article: ${u("/llms-full.txt")}
 
 ## Capabilities
 

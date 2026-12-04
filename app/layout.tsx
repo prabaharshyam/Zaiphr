@@ -13,6 +13,8 @@ import { Grain } from "@/components/effects/Grain";
 import { ScrollRise } from "@/components/effects/ScrollRise";
 import { SiteChrome } from "@/components/layout/SiteChrome";
 import { ChatWidget } from "@/components/chat/ChatWidget";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { siteGraph } from "@/lib/schema";
 import "./globals.css";
 
 /** Headlines: Newsreader, an open-source editorial serif in the Tiempos tradition. */
@@ -79,6 +81,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </noscript>
       </head>
       <body>
+        <JsonLd data={siteGraph()} />
         <SmoothScroll>
           <TransitionProvider>
             <Preloader />

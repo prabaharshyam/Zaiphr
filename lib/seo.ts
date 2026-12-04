@@ -10,6 +10,13 @@ import { site } from "@/config/site";
  */
 export const OG = { width: 1200, height: 630 };
 
+/** Search snippets cut off around 160 characters: trim longer descriptions at a word boundary. */
+export function clipDescription(text: string, max = 160) {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max - 1);
+  return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[\s,.;:]+$/, "")}…`;
+}
+
 export function pageMeta({
   title,
   description,
@@ -32,12 +39,13 @@ export function pageMeta({
   absoluteTitle?: boolean;
   article?: { publishedTime: string; modifiedTime?: string; tags?: string[] };
 }): Metadata {
+  description = clipDescription(description);
   const shareTitle = absoluteTitle ? title : `${title} | ${site.name}`;
   const images = [{ url: image, ...imageSize, alt: title }];
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
-    alternates: { canonical: path },
+    alternates: { canonical: path, types: { "application/rss+xml": [{ url: "/blog/rss.xml", title: `${site.name} Insights` }] } },
     ...(noindex ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       type,

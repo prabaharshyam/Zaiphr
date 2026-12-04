@@ -1,12 +1,17 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
+import { site } from "@/config/site";
 import { getProjects, isClientWork, isConcept, isLabsDemo, toCard } from "@/lib/work";
 import { EditorialHead } from "@/components/ui/EditorialHead";
 import { ProjectCard } from "@/components/work/ProjectCard";
 
+const DESC = "Live platforms Zaiphr Labs has designed and engineered, plus clearly labelled studio concepts that show how we approach problems in other industries.";
+
 export const metadata: Metadata = pageMeta({
-  title: "Work: Shipped Platforms and Studio Concepts",
-  description: "Live platforms Zaiphr Labs has designed and engineered, plus clearly labelled studio concepts that show how we approach problems in other industries.",
+  title: "AI Case Studies: Shipped Platforms & Concepts",
+  description: DESC,
   path: "/work",
   image: "/og/work.jpg",
 });
@@ -18,6 +23,23 @@ export default function WorkPage() {
   const studio = all.filter((p) => isConcept(p)).map(toCard);
   return (
     <div className="theme-light bg-bg">
+      <JsonLd
+        data={[
+          webPageSchema({
+            type: "CollectionPage",
+            path: "/work",
+            name: "Work: case studies by Zaiphr Labs",
+            description: DESC,
+            extra: {
+              mainEntity: {
+                "@type": "ItemList",
+                itemListElement: all.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: `${p.client}: ${p.title}`, url: `${site.url}/work/${p.slug}` })),
+              },
+            },
+          }),
+          breadcrumbSchema([["Work", "/work"]]),
+        ]}
+      />
       <section className="relative z-10 pt-[calc(var(--nav-h)+12vh)] pb-16 md:pb-20">
         <div className="container-x">
           <p className="rise label-mono flex items-center gap-3 text-muted">

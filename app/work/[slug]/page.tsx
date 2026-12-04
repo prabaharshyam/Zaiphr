@@ -10,6 +10,9 @@ import { services } from "@/config/services";
 import { Button } from "@/components/ui/Button";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 import { workMdxComponents } from "@/components/work/mdx";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbSchema, ids } from "@/lib/schema";
+import { site } from "@/config/site";
 
 export const generateStaticParams = () => getProjects().map((p) => ({ slug: p.slug }));
 
@@ -18,7 +21,7 @@ export async function generateMetadata({ params }: PageProps<"/work/[slug]">): P
   const p = getProject(slug);
   if (!p) return {};
   return pageMeta({
-    title: `${p.client}: ${p.title}`,
+    title: p.client === site.name ? p.title : `${p.client}: ${p.title}`,
     description: p.summary,
     path: `/work/${p.slug}`,
     image: p.cover,
@@ -45,6 +48,32 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
 
   return (
     <article className="theme-light relative bg-bg">
+      <JsonLd
+        data={[
+          {
+            "@context": "https://schema.org",
+            "@type": "CreativeWork",
+            "@id": `${site.url}/work/${p.slug}#work`,
+            name: `${p.client}: ${p.title}`,
+            headline: p.title,
+            description: p.summary,
+            url: `${site.url}/work/${p.slug}`,
+            image: `${site.url}${p.cover}`,
+            dateCreated: String(p.year),
+            genre: p.label,
+            about: p.industry,
+            keywords: [...serviceNames, ...p.stack].join(", "),
+            creator: { "@id": ids.org },
+            publisher: { "@id": ids.org },
+            isPartOf: { "@id": ids.website },
+            ...(p.live ? { sameAs: p.live } : {}),
+          },
+          breadcrumbSchema([
+            ["Work", "/work"],
+            [p.client, `/work/${p.slug}`],
+          ]),
+        ]}
+      />
       <header className="container-x pt-[calc(var(--nav-h)+10vh)] pb-14">
         <nav aria-label="Breadcrumb" className="rise label-mono flex flex-wrap items-center gap-2 text-muted">
           <TransitionLink href="/work" className="hover:text-text">

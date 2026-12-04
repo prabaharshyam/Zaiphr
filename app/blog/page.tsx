@@ -1,3 +1,6 @@
+import { JsonLd } from "@/components/seo/JsonLd";
+import { site } from "@/config/site";
+import { breadcrumbSchema, ids } from "@/lib/schema";
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import { BLOG_CATEGORIES, formatPostDate, getPosts, type Post } from "@/lib/blog";
@@ -34,6 +37,30 @@ export default function BlogPage() {
 
   return (
     <div className="theme-light bg-bg">
+      <JsonLd
+        data={[
+          {
+            "@context": "https://schema.org",
+            "@type": "Blog",
+            "@id": `${site.url}/blog#blog`,
+            name: "Zaiphr Labs Insights",
+            description: "Field notes on applied AI: private models, enterprise knowledge AI, agents, automation, platforms and growth.",
+            url: `${site.url}/blog`,
+            publisher: { "@id": ids.org },
+            isPartOf: { "@id": ids.website },
+            inLanguage: "en",
+            blogPost: posts.map((p) => ({
+              "@type": "BlogPosting",
+              "@id": `${site.url}/blog/${p.slug}#article`,
+              headline: p.title,
+              url: `${site.url}/blog/${p.slug}`,
+              datePublished: p.date,
+              dateModified: p.updated ?? p.date,
+            })),
+          },
+          breadcrumbSchema([["Insights", "/blog"]]),
+        ]}
+      />
       <section className="relative z-10 pt-[calc(var(--nav-h)+12vh)] pb-16">
         <div className="container-x">
           <p className="rise label-mono flex items-center gap-3 text-muted">

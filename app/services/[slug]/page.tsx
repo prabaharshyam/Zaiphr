@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import { notFound } from "next/navigation";
-import { getService, services } from "@/config/services";
+import { getService, legacyServiceSlugs, services } from "@/config/services";
 import { serviceDetails } from "@/config/service-details";
 import { site } from "@/config/site";
 import { getProjects, isConcept, toCard } from "@/lib/work";
@@ -14,18 +14,37 @@ import { Faq } from "@/components/sections/service/Faq";
 import { ProjectCard } from "@/components/work/ProjectCard";
 import { EditorialHead } from "@/components/ui/EditorialHead";
 import { TransitionLink } from "@/components/ui/TransitionLink";
+import { PostCard } from "@/components/blog/PostCard";
+import { getPosts, formatPostDate } from "@/lib/blog";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbSchema, faqSchema, ids } from "@/lib/schema";
 import { Terminal } from "@/components/ui/Terminal";
 import { demoRunCommand, demoRunLines } from "@/lib/labs";
 
-/** Search-friendly titles: what people type, plus where we work. */
+/** Search titles: lead with the term buyers search for; kept under ~60 characters with the brand. */
 const seoTitles: Record<string, string> = {
-  "private-models": "Custom AI Models Trained on Your Data: Private LLM Fine-Tuning",
-  "enterprise-knowledge-ai": "Enterprise RAG Applications & Knowledge AI",
-  "voice-conversational-agents": "AI Voice Agents, Callers & Chatbots",
-  "autonomous-workflows": "Agentic Workflow Automation & Process Optimisation",
-  "ai-native-platforms": "AI-Native Platforms: Commerce, Web & Mobile Products",
+  "private-models": "Private LLM Development & Fine-Tuning",
+  "enterprise-knowledge-ai": "Enterprise RAG Development & AI Search",
+  "voice-conversational-agents": "AI Voice Agent & Chatbot Development",
+  "autonomous-workflows": "Agentic AI & Workflow Automation Services",
+  "ai-native-platforms": "AI-Native Platform & Product Development",
   "brand-growth": "Brand Strategy, Naming & AI-Powered Growth",
+};
+
+/** Search snippets (under 160 characters). The longer intro stays on the page and in schema. */
+const metaDescriptions: Record<string, string> = {
+  "private-models":
+    "Private LLM development: we fine-tune models on your proprietary data, test them on your own benchmarks and deploy them in your cloud or on-premise.",
+  "enterprise-knowledge-ai":
+    "Enterprise RAG and AI search built on your documents and systems: accurate, cited answers for teams and customers, with access controls and accuracy tests.",
+  "voice-conversational-agents":
+    "AI voice agents and chatbots that answer, qualify, book and resolve across phone, WhatsApp and web, in your customers' languages, with human handoff.",
+  "autonomous-workflows":
+    "Agentic AI workflow automation that removes manual work across the systems your teams already use, with guardrails, human approval and measured results.",
+  "ai-native-platforms":
+    "AI-native platforms: commerce, web and mobile products and internal tools, engineered to production standard with AI built into the core of the product.",
+  "brand-growth":
+    "Brand strategy, naming and identity plus AI-powered growth systems, including visibility in ChatGPT and AI search, so buyers see you as the obvious choice.",
 };
 
 export const generateStaticParams = () => services.map((s) => ({ slug: s.slug }));
@@ -37,7 +56,7 @@ export async function generateMetadata({ params }: PageProps<"/services/[slug]">
   if (!s || !d) return {};
   return pageMeta({
     title: seoTitles[s.slug] ?? s.title,
-    description: d.intro,
+    description: metaDescriptions[s.slug] ?? d.intro,
     path: `/services/${s.slug}`,
     image: `/og/service-${s.slug}.jpg`,
   });
@@ -52,6 +71,11 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
   const i = services.findIndex((s) => s.slug === slug);
   const next = services[(i + 1) % services.length];
   // Only shipped client work: concept builds are shown on /work, where they're labelled.
+  // Articles about this capability (older posts may still name a pre-repositioning service slug).
+  const reading = getPosts()
+    .filter((p) => (legacyServiceSlugs[p.service] ?? p.service) === slug)
+    .sort((a, b) => (a.collection === b.collection ? 0 : a.collection === "insights" ? -1 : 1))
+    .slice(0, 3);
   const projects = getProjects()
     .filter((p) => p.services.includes(slug) && !isConcept(p))
     .map(toCard);
@@ -63,32 +87,26 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
           {
             "@context": "https://schema.org",
             "@type": "Service",
+            "@id": `${site.url}/services/${service.slug}#service`,
             name: service.title,
+            alternateName: seoTitles[service.slug],
             description: detail.intro,
-            serviceType: service.title,
+            serviceType: seoTitles[service.slug] ?? service.title,
             url: `${site.url}/services/${service.slug}`,
-            provider: { "@type": "Organization", "@id": `${site.url}/#org`, name: site.name, url: site.url },
+            provider: { "@id": ids.org },
             areaServed: "Worldwide",
             category: "Applied AI",
+            hasOfferCatalog: {
+              "@type": "OfferCatalog",
+              name: `${service.title} capabilities`,
+              itemListElement: service.capabilities.map((c) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: c } })),
+            },
           },
-          {
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: site.url },
-              { "@type": "ListItem", position: 2, name: "Services", item: `${site.url}/services` },
-              { "@type": "ListItem", position: 3, name: service.title, item: `${site.url}/services/${service.slug}` },
-            ],
-          },
-          {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: detail.faqs.map((f) => ({
-              "@type": "Question",
-              name: f.q,
-              acceptedAnswer: { "@type": "Answer", text: f.a },
-            })),
-          },
+          breadcrumbSchema([
+            ["Services", "/services"],
+            [service.title, `/services/${service.slug}`],
+          ]),
+          faqSchema(detail.faqs),
         ]}
       />
       <CapabilityHero service={service} detail={detail} />
@@ -127,6 +145,22 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
             <div className="mt-14 grid grid-cols-1 gap-x-6 gap-y-14 md:grid-cols-2">
               {projects.map((p) => (
                 <ProjectCard key={p.slug} p={p} />
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {reading.length > 0 && (
+        <section aria-labelledby="reading-heading" className="theme-light relative z-10 border-t border-line bg-bg py-24 md:py-32">
+          <div className="container-x">
+            <EditorialHead id="reading-heading" label="Insights" title="Related" tail="reading." />
+            <div className="mt-14 grid grid-cols-1 gap-x-6 gap-y-14 md:grid-cols-3">
+              {reading.map((r) => (
+                <PostCard
+                  key={r.slug}
+                  post={{ slug: r.slug, title: r.title, description: r.description, category: r.category, date: r.date, dateLabel: formatPostDate(r.date), minutes: r.minutes, cover: r.cover }}
+                />
               ))}
             </div>
           </div>
