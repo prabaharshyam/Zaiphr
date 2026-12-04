@@ -1,0 +1,129 @@
+---
+collection: "insights"
+title: "RAG vs fine-tuning: how to choose for your data"
+description: "RAG gives a model your facts; fine-tuning changes how it behaves. How to tell which problem you have, when to use both, and what each costs to run and maintain."
+date: "2026-12-04"
+category: "AI for Business"
+tags: ["rag", "fine-tuning", "llm", "enterprise ai", "retrieval-augmented generation", "private models"]
+service: "enterprise-knowledge-ai"
+faq:
+  - q: "What is the difference between RAG and fine-tuning?"
+    a: "Retrieval-augmented generation (RAG) leaves the model unchanged and gives it relevant passages from your documents at the moment it answers. Fine-tuning changes the model itself by continuing its training on examples from your business. RAG supplies knowledge; fine-tuning shapes behaviour: format, tone, terminology and task skill."
+  - q: "Is RAG or fine-tuning better for company knowledge?"
+    a: "RAG, in almost every case. Company knowledge changes, needs to be cited and is often subject to permissions. RAG updates the moment a document changes, can show its sources and can respect who is allowed to see what. Fine-tuning bakes information into the model, where it goes stale and cannot be traced back to a source."
+  - q: "When should you fine-tune a model instead of using RAG?"
+    a: "When the gap is how the model behaves rather than what it knows: a narrow, repeated task with a clear right answer, a strict output format, specialist terminology, a consistent voice, or a need to run a smaller, cheaper model at high volume. You also need a few hundred to a few thousand good examples to train on."
+  - q: "Can you use RAG and fine-tuning together?"
+    a: "Yes, and many production systems do. A common pattern is a fine-tuned model that has learned your formats and how to use retrieved context well, reading passages supplied by a RAG pipeline. Fine-tuning the retrieval side, such as the embedding model or reranker, on your domain vocabulary is another effective combination."
+  - q: "Which is cheaper, RAG or fine-tuning?"
+    a: "RAG is usually cheaper to start: no training run, and updates are just re-indexing documents. It adds cost per answer because prompts carry retrieved text. Fine-tuning costs more up front and needs retraining when requirements change, but at high volume it can lower per-answer cost by letting a smaller model do the job with shorter prompts."
+---
+
+**RAG and fine-tuning solve different problems. Use retrieval-augmented generation (RAG) when the model needs to know your facts: documents, policies, products, anything that changes or must be cited. Use fine-tuning when the model needs to behave differently: a strict format, your terminology, a consistent voice, or a narrow task done reliably at scale.**
+
+Most teams frame this as a choice between two techniques. It is really a diagnosis. Before choosing either, work out whether the model is failing because it lacks *knowledge* or because it lacks *skill*. The rest of this guide is how to tell, and what to do in each case.
+
+<KeyTakeaways>
+- RAG changes what the model can see at answer time. Fine-tuning changes the model itself.
+- Knowledge problems (wrong, missing or outdated facts) call for RAG. Behaviour problems (wrong format, tone, terminology or judgement) call for fine-tuning.
+- Fine-tuning is a poor way to teach facts: they go stale, can't be cited and can't respect permissions.
+- Start with prompting, then RAG, then measure. Fine-tune only when an evaluation shows a behaviour gap that prompting can't close.
+- Many production systems use both: a fine-tuned model reading retrieved context.
+</KeyTakeaways>
+
+## What each one actually changes
+
+**Retrieval-augmented generation (RAG)** adds a lookup step. When a question arrives, the system searches your content (documents, knowledge base, tickets, product data), selects the most relevant passages, and gives them to the model along with the question. The model answers from that context. Its weights never change. Update a document and the next answer reflects it.
+
+**Fine-tuning** continues the training of an existing model on examples from your business: inputs paired with the outputs you want. The model's weights change, so it learns patterns: how your reports are structured, how your experts classify a case, what your brand sounds like, which terms mean what in your domain. Today this is usually done with parameter-efficient methods that train a small set of additional weights, which makes it far cheaper than it was a few years ago.
+
+A useful shorthand: **RAG is an open-book exam. Fine-tuning is years of practice.** An open book helps when the answer is written down somewhere. Practice helps when the task is a skill.
+
+## Side by side
+
+| | RAG | Fine-tuning |
+|---|---|---|
+| **Best for** | Facts, documents, anything that changes | Format, tone, terminology, task skill |
+| **Keeps information current** | Yes: re-index and it's live | No: needs retraining |
+| **Can cite sources** | Yes | No |
+| **Respects document permissions** | Yes, if retrieval is permission-aware | No: everything trained in is available to everyone |
+| **Data you need** | Your documents, well organised | Hundreds to thousands of good input/output examples |
+| **Up-front effort** | Indexing, chunking, retrieval tuning | Dataset building, training runs, evaluation |
+| **Cost per answer** | Higher: prompts carry retrieved text | Can be lower: smaller model, shorter prompts |
+| **Latency** | Adds a retrieval step | No retrieval step; smaller models are faster |
+| **Main failure mode** | Retrieves the wrong passage, so answers confidently from it | Learns the wrong pattern, or blends facts and invents |
+| **Maintenance** | Keep content clean and the index fresh | Retrain when the task, format or policy changes |
+
+## Five questions that settle it
+
+### 1. Is the model wrong about facts, or wrong in how it works?
+
+Look at real failures, not a demo. If answers cite the wrong refund window, an old price or a policy that changed last quarter, that is a knowledge problem, and RAG fixes it. If the facts are right but the output ignores your template, uses consumer language for a clinical audience or classifies borderline cases differently from your experts, that is a behaviour problem, and fine-tuning is the candidate.
+
+### 2. How often does the information change?
+
+Anything that changes monthly or faster belongs in retrieval. Fine-tuning freezes a snapshot. A model fine-tuned on this year's product catalogue will describe last year's catalogue with total confidence next year.
+
+### 3. Do answers need a source, or permissions?
+
+In regulated and enterprise settings, "where did that come from?" is not optional. RAG can show the passage behind every claim and, built properly, only retrieves documents the person asking is allowed to see. A fine-tuned model can do neither. If the board pack and the staff handbook are both in the training data, both are in the model for everyone. We cover permission-aware retrieval in detail in [RAG that doesn't make things up](/blog/rag-that-doesnt-make-things-up).
+
+### 4. Do you have examples of the right output?
+
+Fine-tuning needs labelled examples: real inputs paired with the outputs an expert would sign off. A few hundred carefully reviewed examples can be enough for a narrow task; broader behaviour needs more. If those examples don't exist yet, you aren't ready to fine-tune, but you can start collecting them now from corrections in a RAG or prompting setup.
+
+### 5. What are the volume, latency and residency constraints?
+
+At thousands of requests a day, prompts stuffed with retrieved text add up. A smaller model fine-tuned for one task can match a large general model on that task while running faster and cheaper, often in your own cloud. If data must not leave your environment, a fine-tuned open-weight model you host yourself may be the deciding factor. [Private model or API?](/blog/private-model-or-api) walks through that decision.
+
+## Which approach fits common use cases
+
+| Use case | Start with | Why |
+|---|---|---|
+| Policy, HR or IT helpdesk assistant | RAG | Answers must be current, cited and permission-aware |
+| Product and pricing questions | RAG | Catalogue and prices change constantly |
+| Customer support assistant | RAG, then fine-tune for tone and format | Facts from the help centre; voice and structure from training |
+| Classifying claims, tickets or transactions | Fine-tuning | Narrow, repeated, has a right answer, high volume |
+| Extracting fields from one document type | Fine-tuning | Strict output schema, consistent layouts |
+| Drafting reports in a house format | Fine-tuning + RAG | Format is a skill; the underlying facts are retrieved |
+| Contract review against your playbook | RAG + fine-tuning | Playbook retrieved; clause judgement learned from expert reviews |
+| Research across large internal archives | RAG | Coverage and citations matter more than style |
+
+## Using both: the patterns that work
+
+The strongest production systems rarely pick one. Three combinations come up again and again:
+
+**A fine-tuned model reading retrieved context.** Retrieval supplies the facts; the fine-tuned model has learned your output format, terminology and how to answer from context, including saying "the documents don't cover this" instead of guessing. This is the default architecture for serious enterprise assistants.
+
+**Fine-tuning the retrieval, not the generator.** Many RAG systems fail at the search step, not the answer step: the right passage never reaches the model. Fine-tuning the embedding model or adding a reranker trained on your domain vocabulary (product codes, internal acronyms, clinical or legal terms) often improves accuracy more than changing the language model at all.
+
+**Training the model to use retrieval well.** Fine-tuning on examples that include retrieved passages, some relevant and some distracting, teaches a model to rely on the right evidence and ignore the rest. It is a targeted fix when a RAG system answers from the wrong passage.
+
+<Callout type="tip" title="A note on long context windows">
+Modern models can read very long prompts. For a small, stable set of documents, putting them straight into the prompt can be the simplest option. It stops scaling once the content is large, changes often, or needs per-user permissions, and cost grows with every token you send on every request.
+</Callout>
+
+## The order of operations
+
+Whatever you end up with, the sequence that wastes the least time is the same:
+
+1. **Write down the task and the bar.** One task, the outcome it serves, and what counts as good enough.
+2. **Build an evaluation set from real cases.** A few hundred representative questions or inputs with expected answers, reviewed by the people who do the work today. [How to evaluate an AI system](/blog/evaluating-ai-systems) covers how.
+3. **Get a baseline with prompting.** A strong general model and a clear prompt. Score it.
+4. **Add retrieval if knowledge is the gap.** Score again. Most knowledge problems end here.
+5. **Fine-tune only for the remaining behaviour gap.** Use failures from the evaluation set and corrections from real use as training data. Adopt the fine-tuned model only if it beats the baseline on the measures that matter.
+6. **Keep measuring in production.** Content changes, users find new edge cases, and models get updated. The evaluation set is a living asset.
+
+## Mistakes we see most often
+
+- **Fine-tuning to teach facts.** It is expensive, the facts go stale, and the model can blend them into confident inventions. Retrieval is the right tool.
+- **Blaming the model for a retrieval problem.** If the right passage never reaches the model, no amount of fine-tuning fixes the answer. Check retrieval first.
+- **Skipping the evaluation set.** Without one, "RAG vs fine-tuning" becomes a matter of opinion and the loudest voice wins.
+- **Training on unreviewed data.** A model fine-tuned on inconsistent historical decisions learns the inconsistency. Clean, expert-reviewed examples beat larger noisy ones.
+- **Treating either as a one-off project.** Both are production systems with owners, monitoring and an update process.
+
+## The short version
+
+Start by diagnosing the failure. If the model doesn't know something, give it the information with RAG. If it knows enough but doesn't work the way your business needs, teach it with fine-tuning. If both are true, which is common, use both, and let an evaluation set built from real work decide every step.
+
+<ServiceCta service="enterprise-knowledge-ai" />

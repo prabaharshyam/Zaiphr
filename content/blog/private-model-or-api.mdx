@@ -97,7 +97,7 @@ Open-weight models come with different licences. Some restrict commercial use, s
 ## Mistakes we see most often
 
 - **Training before evaluating.** Without a baseline and a test set, nobody can say whether the new model is better.
-- **Fine-tuning for facts.** Facts change; fine-tuning bakes them in. Use retrieval for facts and fine-tuning for behaviour.
+- **Fine-tuning for facts.** Facts change; fine-tuning bakes them in. Use retrieval for facts and fine-tuning for behaviour ([how to choose between RAG and fine-tuning](/blog/rag-vs-fine-tuning)).
 - **One giant model for everything.** Several small, specialised models routed by task are often cheaper and more accurate than one large model asked to do it all.
 - **Ignoring operations.** A model is a production system: it needs monitoring, rollback, access control and someone who owns it.
 
