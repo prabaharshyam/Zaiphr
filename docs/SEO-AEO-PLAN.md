@@ -84,7 +84,7 @@ and fit. The target page is where that query should land.
 | 1 | zaiphr labs | Navigational | Easy | **High** | `/` | Optimised; needs entity work (section 5) |
 | 2 | how to get recommended by chatgpt / AI search | Informational | Moderate | **High** | `/blog/get-recommended-by-ai-search` | Live |
 | 3 | generative engine optimization agency / AI search visibility agency | Commercial | Moderate (new category) | **High** | `/services/brand-growth` | Title updated; add a GEO section to the page |
-| 4 | RAG vs fine-tuning | Informational | Moderate | **High** | New article | **Write** |
+| 4 | RAG vs fine-tuning | Informational | Moderate | **High** | `/blog/rag-vs-fine-tuning` | Live (4 Dec 2026) |
 | 5 | private LLM development company | Commercial | Hard | High | `/services/private-models` | Optimised |
 | 6 | custom LLM development India | Commercial | Moderate | High | `/services/private-models` | Optimised |
 | 7 | on-premise LLM deployment | Commercial | Moderate | High | `/services/private-models` | Optimised |

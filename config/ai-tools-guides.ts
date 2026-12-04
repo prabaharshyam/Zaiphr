@@ -36,7 +36,7 @@ export const categoryGuides: Record<ToolCategory, DirectoryGuide> = {
       },
     ],
     service: "private-models",
-    posts: ["how-to-choose-ai-tools-for-your-business", "private-model-or-api"],
+    posts: ["rag-vs-fine-tuning", "private-model-or-api"],
   },
   writing: {
     intro:
@@ -366,7 +366,7 @@ export const categoryGuides: Record<ToolCategory, DirectoryGuide> = {
       },
     ],
     service: "enterprise-knowledge-ai",
-    posts: ["rag-that-doesnt-make-things-up", "evaluating-ai-systems"],
+    posts: ["rag-that-doesnt-make-things-up", "rag-vs-fine-tuning"],
   },
   hr: {
     intro:
