@@ -68,7 +68,7 @@
 
 **Pillar:** AI leverage: how businesses actually make money and time with AI  
 **Type:** Opinion · **Format:** Bold kinetic typography, hard cuts, one claim per card  
-**Length:** ~24.4s (67 words at 165 wpm) · **CTA:** Follow @zaiphr.ai
+**Length:** ~24.4s (67 words at 165 wpm) · **CTA:** Follow @zaiphr_labs
 
 **Hook options (scored):**
 
@@ -85,7 +85,7 @@
 | 0:12 | Circle every step where someone copies, waits or chases. | COPY. WAIT. CHASE. | Red circles land on steps |
 | 0:15 | That's where AI goes. Not everywhere. There. | AI GOES HERE | AI chip drops into circled step |
 | 0:18 | One workflow done properly beats ten tools half used. | 1 DONE > 10 HALF-USED | Ten icons collapse into one |
-| 0:21 | Follow for the method we use with clients. | FOLLOW @ZAIPHR.AI | End card |
+| 0:21 | Follow for the method we use with clients. | FOLLOW @ZAIPHR_LABS | End card |
 
 ### Day 3 · Wed 2026-12-09 · Speed to lead
 
@@ -212,7 +212,7 @@ Sources: Oldroyd, McElheran & Elkington, "The Short Life of Online Sales Leads",
 
 **Pillar:** Growth systems: compounding growth for startups and scaling companies  
 **Type:** Teach · **Format:** Kinetic type + animated diagram that builds step by step (save-able)  
-**Length:** ~26.6s (73 words at 165 wpm) · **CTA:** Follow @zaiphr.ai
+**Length:** ~26.6s (73 words at 165 wpm) · **CTA:** Follow @zaiphr_labs
 
 **Hook options (scored):**
 
@@ -304,7 +304,7 @@ Sources: Oldroyd, McElheran & Elkington, "The Short Life of Online Sales Leads",
 
 **Pillar:** Founder operating system: decisions, cash, rhythm  
 **Type:** Opinion · **Format:** Bold kinetic typography, hard cuts, one claim per card  
-**Length:** ~25.8s (71 words at 165 wpm) · **CTA:** Follow @zaiphr.ai
+**Length:** ~25.8s (71 words at 165 wpm) · **CTA:** Follow @zaiphr_labs
 
 **Hook options (scored):**
 
@@ -519,7 +519,7 @@ Sources: Zaiphr Labs' AI News pipeline on zaiphrlabs.com/news (real system; sour
 
 **Pillar:** AI leverage: how businesses actually make money and time with AI  
 **Type:** Opinion · **Format:** Numbered countdown with kinetic type, one item per beat  
-**Length:** ~23.3s (64 words at 165 wpm) · **CTA:** Follow @zaiphr.ai
+**Length:** ~23.3s (64 words at 165 wpm) · **CTA:** Follow @zaiphr_labs
 
 **Hook options (scored):**
 

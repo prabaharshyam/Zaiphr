@@ -284,7 +284,7 @@ In order. Times are estimates.
 - [ ] **LinkedIn company page:** website → www.zaiphrlabs.com, paste the long description, consider renaming the URL
       slug from `zaiphr-lab` to `zaiphrlabs`. Update your personal headline to "Founder & CEO, Zaiphr Labs" with the
       link. *(15 min)*
-- [ ] **Every social bio** (Instagram @zaiphr.ai, X, YouTube): link to www.zaiphrlabs.com and use the tagline.
+- [ ] **Every social bio** (Instagram @zaiphr_labs, X, YouTube): link to www.zaiphrlabs.com and use the tagline.
       *(15 min)*
 - [ ] **Crunchbase, GitHub org, Hugging Face org, Wikidata:** create with the kit in section 8, then send me the URLs
       to add to the schema. *(1.5 h)*

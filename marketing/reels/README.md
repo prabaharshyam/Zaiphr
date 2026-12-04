@@ -1,6 +1,6 @@
 # Instagram reels pipeline
 
-The 30-day calendar for @zaiphr.ai (7 Dec 2026 to 5 Jan 2027): 22 reels, 4 carousels and 4 Stories days.
+The 30-day calendar for @zaiphr_labs (7 Dec 2026 to 5 Jan 2027): 22 reels, 4 carousels and 4 Stories days.
 Everything is generated from code, so a script change or a new month is a re-run, not a re-edit.
 
 ## Source of truth

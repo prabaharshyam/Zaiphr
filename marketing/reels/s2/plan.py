@@ -382,7 +382,7 @@ REELS = [
             B("The safety comes from you. Which tools it can use, what needs approval, and when it must stop.", "YOU SET THE LIMITS",
               {"m": "rules", "items": ["Allowed tools only", "Approval for money + email", "Stop after 10 steps"], "active": 2}),
             B("No tools, no agent. No limits, no trust.", "NO LIMITS, NO TRUST", {"m": "slam", "text": "NO LIMITS, NO TRUST"}),
-            B("Follow for the full build, step by step.", "", end("Follow @zaiphr.ai", "follow")),
+            B("Follow for the full build, step by step.", "", end("Follow @zaiphr_labs", "follow")),
         ],
         sources=[],
     ),

@@ -23,7 +23,7 @@ export const site = {
   location: "Global · Remote-first",
   currency: { default: "INR" as "INR" | "USD", usdToInr: 84 },
   socials: [
-    { label: "Instagram", href: "https://www.instagram.com/zaiphr.ai/" },
+    { label: "Instagram", href: "https://www.instagram.com/zaiphr_labs/" },
     { label: "LinkedIn", href: "https://www.linkedin.com/company/zaiphr-lab/" },
     { label: "X", href: "https://x.com/shyamprabahar" },
     { label: "YouTube", href: "https://www.youtube.com/@Shyamspeakz" },

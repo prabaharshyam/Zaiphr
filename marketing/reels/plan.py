@@ -61,7 +61,7 @@ REELS = [
              ("Circle every step where someone copies, waits or chases.", "COPY. WAIT. CHASE.", "Red circles land on steps"),
              ("That's where AI goes. Not everywhere. There.", "AI GOES HERE", "AI chip drops into circled step"),
              ("One workflow done properly beats ten tools half used.", "1 DONE > 10 HALF-USED", "Ten icons collapse into one"),
-             ("Follow for the method we use with clients.", "FOLLOW @ZAIPHR.AI", "End card"),
+             ("Follow for the method we use with clients.", "FOLLOW @ZAIPHR_LABS", "End card"),
          ],
          cta="follow", sources=[]),
 
@@ -451,7 +451,7 @@ CAROUSELS = [
 CTA_TEXT = {
     "save": "Save this",
     "share": "Send to a colleague",
-    "follow": "Follow @zaiphr.ai",
+    "follow": "Follow @zaiphr_labs",
     "link": "Link in bio",
     "comment": "Comment keyword (reply to every comment)",
 }

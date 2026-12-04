@@ -95,7 +95,7 @@ export const Slide: React.FC<SlideProps> = ({ slides, index }) => {
         {kicker ? <div style={{ ...label(28), color: C.lime }}>{kicker}</div> : null}
         <Words text={big} size={size} />
         {small ? <div style={{ fontFamily: F.body, fontWeight: 500, fontSize: 44, lineHeight: 1.3, color: C.muted, maxWidth: 860 }}>{small}</div> : null}
-        {last ? <div style={{ ...label(28), color: C.limeInk, background: C.lime, alignSelf: "flex-start", borderRadius: 999, padding: "16px 30px" }}>@zaiphr.ai</div> : null}
+        {last ? <div style={{ ...label(28), color: C.limeInk, background: C.lime, alignSelf: "flex-start", borderRadius: 999, padding: "16px 30px" }}>@zaiphr_labs</div> : null}
       </div>
       {!last ? (
         <div style={{ position: "absolute", bottom: 70, right: 80, ...label(22), color: C.lime }}>Swipe →</div>

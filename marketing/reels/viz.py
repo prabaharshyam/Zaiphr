@@ -23,7 +23,7 @@ VIZ = {
         {"m": "check", "items": ["Lead arrives", "Copied to sheet", "Waits for approval", "Chased on WhatsApp", "Invoice sent"], "flag": [1, 2, 3]},
         {"m": "check", "items": ["Lead arrives", "AI enters it", "AI routes it", "AI follows up", "Invoice sent"], "done": 5},
         {"m": "vs", "left": ["1", "done properly"], "right": ["10", "half used"], "win": "left"},
-        {"m": "end", "cta": "Follow @zaiphr.ai"},
+        {"m": "end", "cta": "Follow @zaiphr_labs"},
     ],
     3: [
         {"m": "doc", "title": "Harvard Business Review", "lines": ["The Short Life of", "Online Sales Leads", "March 2011"]},
@@ -81,7 +81,7 @@ VIZ = {
         {"m": "list", "items": ["A customer lesson", "A real number", "A mistake you made"], "active": -1},
         {"m": "list", "items": ["LinkedIn", "Instagram", "Newsletter"], "active": -1},
         {"m": "count", "to": 52, "label": "weeks to trust"},
-        {"m": "end", "cta": "Follow @zaiphr.ai"},
+        {"m": "end", "cta": "Follow @zaiphr_labs"},
     ],
     11: [
         {"m": "vs", "left": ["Weeks", "new customer"], "right": ["1 day", "price change"], "win": "right"},
@@ -117,7 +117,7 @@ VIZ = {
         {"m": "check", "items": ["Enter orders", "Chase payments", "Update sheet", "Handle escalations", "Negotiate vendors"], "strike": [0, 1, 2], "keep": [3, 4]},
         {"m": "vs", "left": ["½", "the role"], "right": ["Better", "the hire"]},
         {"m": "icon", "glyph": "brain", "label": "Hire for judgement"},
-        {"m": "end", "cta": "Follow @zaiphr.ai"},
+        {"m": "end", "cta": "Follow @zaiphr_labs"},
     ],
     17: [
         {"m": "strike", "text": "Slide decks"},
