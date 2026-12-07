@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/config/site";
 import { ids, webPageSchema } from "@/lib/schema";
 import { LandingHero } from "@/components/sections/landing/LandingHero";
+import { AiNative } from "@/components/sections/landing/AiNative";
 import { FounderBand } from "@/components/sections/landing/FounderBand";
 import { Pillars } from "@/components/sections/landing/Pillars";
 import { Systems } from "@/components/sections/landing/Systems";
@@ -16,9 +17,9 @@ import { CompanyFaq } from "@/components/sections/home/CompanyFaq";
 export const revalidate = 600;
 
 export const metadata: Metadata = pageMeta({
-  title: `${site.name} | Applied AI: Private LLMs, RAG & AI Agents`,
+  title: `${site.name} | AI-Native Agency: AI Agents & Private LLMs`,
   description:
-    "Zaiphr Labs is an applied AI company. We build private LLMs, enterprise RAG, AI voice agents and agentic workflows that you own, deployed in your own cloud.",
+    "Zaiphr Labs is an AI-native agency. We build and run AI agents, private LLMs, enterprise RAG and automated workflows for you, in your cloud and owned by you.",
   path: "/",
   image: "/og/home.jpg",
   absoluteTitle: true,
@@ -37,6 +38,7 @@ export default function HomePage() {
         })}
       />
       <LandingHero />
+      <AiNative />
       <FounderBand />
       <Pillars />
       <Systems />

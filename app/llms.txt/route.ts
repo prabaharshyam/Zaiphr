@@ -20,7 +20,7 @@ ${site.positioning}
 - Website: ${site.url}
 - Serves: companies worldwide (remote-first)
 - Founded: 2026
-- What we are: an applied AI company. Thesis: ${site.thesis.lead} ${site.thesis.follow}
+- What we are: an ${site.category}. We sell finished work, not software: clients agree an outcome, we build and run the AI systems that deliver it, and they own what we build. Thesis: ${site.thesis.lead} ${site.thesis.follow}
 - Leadership: a founder with 12 years building and scaling products (a FAANG company, a world-leading premium automaker, and a Fortune 500 multinational across 16 European markets) and 350+ brand partnerships
 - Email: ${site.email}
 - Phone / WhatsApp: ${site.phone}

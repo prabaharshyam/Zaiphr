@@ -12,16 +12,16 @@ export interface Engagement {
 
 export const engagements: Engagement[] = [
   {
+    name: "Managed",
+    duration: "Done for you",
+    summary: "You set the outcome. We design, build, deploy and run the AI systems that deliver it, and report against the metrics you care about. Your team gets the result without having to run the software.",
+    outcomes: ["Outcome-based scope", "Delivery & operations", "Monthly impact reporting"],
+  },
+  {
     name: "Embedded",
     duration: "Co-build",
     summary: "Our engineers sit with yours, from the first evaluation to production, and leave your team stronger than we found it.",
     outcomes: ["Joint roadmap & evals", "Shipped production system", "Knowledge transfer"],
-  },
-  {
-    name: "Managed",
-    duration: "End to end",
-    summary: "You set the outcome. We design, build, deploy and operate the system, and report against the metrics you care about.",
-    outcomes: ["Outcome-based scope", "Delivery & operations", "Monthly impact reporting"],
   },
   {
     name: "Partner",

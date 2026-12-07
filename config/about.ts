@@ -18,7 +18,7 @@ export const about = {
     ],
   },
   mission:
-    "The companies that lead the next decade will own their intelligence: models trained on their own data, agents that run their operations, and platforms and brands their customers choose. We exist to build that for them, and to make sure it works in production, not just in a demo.",
+    "Zaiphr is an AI-native agency: clients bring us an outcome, not a software project, and we do the work. The companies that lead the next decade will own their intelligence: models trained on their own data, agents that run their operations, and platforms and brands their customers choose. We exist to build that for them, and to make sure it works in production, not just in a demo.",
   values: [
     { title: "Ship weekly", text: "Momentum beats perfect plans. You'll see something working every week, not a big reveal at the end." },
     { title: "Honest by default", text: "Clear scope, realistic timelines, labelled concept work, and a straight answer when something isn't worth building." },

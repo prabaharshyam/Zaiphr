@@ -13,7 +13,7 @@ export function ClosingCta() {
       <div className="container-x relative">
         <LogoMark className="h-12 w-12" />
         <h2 id="cta-heading" className="mt-10 max-w-[16ch] font-editorial text-[clamp(2.8rem,7.5vw,8rem)] leading-[0.95]">
-          Let&apos;s build intelligence <span className="italic text-accent">you own.</span>
+          Name the outcome. <span className="italic text-accent">We&apos;ll do the work.</span>
         </h2>
         <div className="mt-12 flex flex-wrap items-center gap-4">
           <Button href="/contact" size="lg">

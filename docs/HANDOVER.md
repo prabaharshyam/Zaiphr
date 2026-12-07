@@ -12,7 +12,7 @@ Last updated: 4 December 2026.
 
 | | |
 | --- | --- |
-| **Company** | Zaiphr Labs, an applied AI company. Founder & CEO: Shyam Prabahar ([LinkedIn](https://www.linkedin.com/in/shyam-prabahar/)) |
+| **Company** | Zaiphr Labs, an AI-native agency (positioning adopted 7 December 2026; previously "an applied AI company"). Founder & CEO: Shyam Prabahar ([LinkedIn](https://www.linkedin.com/in/shyam-prabahar/)) |
 | **Positioning** | "Applied AI for the Enterprise." Thesis: *Your data is your edge. We turn it into intelligence you own.* |
 | **Audience** | Enterprises and ambitious mid-market companies, worldwide. No prices on the site. |
 | **Benchmark** | appliedcompute.com for tone and design, reducto.ai for motion |
@@ -329,6 +329,13 @@ Run these from the repo root. They need Chromium; on the build machine it was `/
 - **Former employers and clients are never named on the site.** Use "a FAANG company", "a world-leading premium
   automaker" and "a Fortune 500 multinational". The founder chose this (December 2026). Don't upgrade these: the
   multinational is on the Fortune 500 but not the Fortune 100, and "the world's number one automaker" is disputable.
+- **Positioning: "an AI-native agency" (7 December 2026).** We sell finished work, not software: the client names the
+  outcome, we build and run the AI systems that deliver it, and they own what we build. The hero lead is "We do the work.";
+  the home page has an `AiNative` band under the hero (tool vs Zaiphr comparison, three "done for you" examples); Managed
+  is listed first among engagements. Rules: keep "you own what we build" next to "we do the work"; never imply
+  pay-per-outcome pricing (no prices, work is scoped to an outcome); no Y Combinator, Sequoia or other third-party names
+  or market figures on the site. Background: YC's Spring 2026 RFS "AI-Native Agencies" (Aaron Epstein) and Sequoia's
+  "Services: The New Software" (Julien Bek, March 2026).
 - **No prices or currency anywhere on the site.** The audience is global and enterprise.
 - **Never say the studio built brands "from scratch".**
 - **Show no invented results.**

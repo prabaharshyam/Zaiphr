@@ -37,7 +37,7 @@ export function LandingHero() {
       <div className="container-x relative">
         <p className="rise label-mono flex items-center gap-3 text-muted">
           <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden />
-          Zaiphr Labs · Applied AI
+          Zaiphr Labs · AI-native agency
         </p>
 
         <h1 className="mt-8 font-editorial text-[clamp(3rem,8.4vw,9.25rem)] leading-[0.92] tracking-[-0.035em]">
@@ -63,7 +63,7 @@ export function LandingHero() {
 
         <div className="rise mt-16 md:mt-20" style={{ animationDelay: "0.5s" }}>
           <SystemConsole />
-          <p className="label-mono mt-4 text-[0.6rem] text-muted">Illustrative interface. Your data, your model, your cloud.</p>
+          <p className="label-mono mt-4 text-[0.6rem] text-muted">Illustrative interface. A system we build and run for you, in your cloud.</p>
         </div>
 
         <div className="rise mt-14 md:mt-20" style={{ animationDelay: "0.65s" }}>

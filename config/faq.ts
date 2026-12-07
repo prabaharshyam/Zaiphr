@@ -9,7 +9,11 @@ import { services } from "./services";
 export const companyFaqs: { q: string; a: string }[] = [
   {
     q: "What is Zaiphr Labs?",
-    a: `${site.name} is an applied AI company. We build private models trained on a company's own data, enterprise knowledge (RAG) systems, voice and chat agents, autonomous workflows, AI-native platforms and the brands that take them to market, for companies worldwide.`,
+    a: `${site.name} is an AI-native agency: we deliver finished work, not software. We build and run private models trained on a company's own data, enterprise knowledge (RAG) systems, voice and chat agents, autonomous workflows, AI-native platforms and the brands that take them to market, for companies worldwide.`,
+  },
+  {
+    q: "What is an AI-native agency?",
+    a: "An agency that uses AI to do the client's work, rather than selling software for the client's team to learn and run. You agree an outcome with us, such as every enquiry answered within minutes, and we build the AI systems that deliver it, run them and report against that metric. Senior people stay accountable for the result, and the models, code and data remain yours.",
   },
   {
     q: "What does Zaiphr Labs do?",
@@ -25,7 +29,7 @@ export const companyFaqs: { q: string; a: string }[] = [
   },
   {
     q: "How do engagements work?",
-    a: "Every engagement is scoped to an outcome agreed up front. Clients work with us in three ways: Embedded, where our engineers build alongside yours; Managed, where we design, build and operate the system end to end; and Partner, an ongoing senior team that keeps improving what's live.",
+    a: "Every engagement is scoped to an outcome agreed up front. Clients work with us in three ways: Managed, where we design, build and run the system for you end to end; Embedded, where our engineers build alongside yours; and Partner, an ongoing senior team that keeps improving what's live.",
   },
   {
     q: "Who leads Zaiphr Labs?",

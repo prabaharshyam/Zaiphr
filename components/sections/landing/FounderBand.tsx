@@ -32,7 +32,7 @@ export function FounderBand() {
         <div className="lg:col-span-5">
           <p className="label-mono text-muted">( Leadership )</p>
           <h2 id="founder-heading" className="mt-6 font-editorial text-[clamp(2.4rem,4.6vw,4.6rem)] leading-[0.98]">
-            Led by an operator, <span className="text-muted italic">not an agency.</span>
+            Led by an operator, <span className="text-muted italic">not account managers.</span>
           </h2>
           <p className="mt-8 max-w-md text-lg leading-relaxed text-muted">
             Our founder has spent twelve years building and scaling products: at a FAANG company, at a world-leading premium
