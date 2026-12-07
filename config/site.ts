@@ -11,7 +11,7 @@ export const site = {
   /** One sentence on what we do, in plain words. */
   category: "AI-native agency",
   /** The thesis the whole site proves. */
-  thesis: { lead: "We do the work.", follow: "An AI-native agency. You get the outcome and own what we build." },
+  thesis: { lead: "Your data is your edge.", follow: "We turn it into intelligence you own, and run it for you." },
   positioning:
     "Zaiphr is an AI-native agency. We don't hand you another tool to learn. We take on the work: we build the AI systems, run them on your behalf and report the result, with senior people accountable end to end.",
   description:

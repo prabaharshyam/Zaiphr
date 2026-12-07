@@ -330,7 +330,7 @@ Run these from the repo root. They need Chromium; on the build machine it was `/
   automaker" and "a Fortune 500 multinational". The founder chose this (December 2026). Don't upgrade these: the
   multinational is on the Fortune 500 but not the Fortune 100, and "the world's number one automaker" is disputable.
 - **Positioning: "an AI-native agency" (7 December 2026).** We sell finished work, not software: the client names the
-  outcome, we build and run the AI systems that deliver it, and they own what we build. The hero lead is "We do the work.";
+  outcome, we build and run the AI systems that deliver it, and they own what we build. The hero keeps the original lead "Your data is your edge." (the founder preferred it to "We do the work.") with the follow line "We turn it into intelligence you own, and run it for you." and the eyebrow "AI-native agency";
   the home page has an `AiNative` band under the hero (tool vs Zaiphr comparison, three "done for you" examples); Managed
   is listed first among engagements. Rules: keep "you own what we build" next to "we do the work"; never imply
   pay-per-outcome pricing (no prices, work is scoped to an outcome); no Y Combinator, Sequoia or other third-party names
