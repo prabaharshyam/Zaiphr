@@ -45,7 +45,17 @@ export function LandingHero() {
             {site.thesis.lead}
           </span>
           <span className="rise mt-4 block text-[0.5em] leading-[1.02] tracking-[-0.018em] text-muted italic" style={{ animationDelay: "0.2s" }}>
-            {site.thesis.follow}
+            {/* Break after the last comma so the closing clause sits on its own line. */}
+            {(() => {
+              const i = site.thesis.follow.lastIndexOf(", ");
+              if (i < 0) return site.thesis.follow;
+              return (
+                <>
+                  <span className="block">{site.thesis.follow.slice(0, i + 1)}</span>
+                  <span className="block">{site.thesis.follow.slice(i + 2)}</span>
+                </>
+              );
+            })()}
           </span>
         </h1>
 
