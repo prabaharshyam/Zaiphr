@@ -218,7 +218,7 @@ doesn't appear within about five minutes:
    or after that date. To release posts weekly, push (or redeploy) each week.
 
 The Insights page features the post marked `featured: true` (currently "Private model or API?"), or the newest otherwise.
-Insights now has nine articles; Labs keeps the ten older India and SMB guides.
+Insights now has ten articles (the tenth, `what-is-an-ai-native-agency`, was added on 7 December 2026 to support the AI-native agency positioning); Labs keeps the ten older India and SMB guides.
 
 ---
 
