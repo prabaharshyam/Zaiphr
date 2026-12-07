@@ -44,7 +44,7 @@ export function Partner() {
           <p className="label-mono text-muted">The path every engagement follows</p>
           <ol className="mt-6 grid grid-cols-2 gap-px overflow-hidden rounded-3xl border border-line bg-line lg:grid-cols-5">
             {processSteps.map((p) => (
-              <li key={p.title} className="bg-bg p-5 last:col-span-2 md:p-6 lg:last:col-span-1">
+              <li key={p.title} className="bg-bg p-5 last:col-span-2 last:text-center md:p-6 lg:last:col-span-1 lg:last:text-left">
                 <p className="label-mono text-[0.62rem] text-muted">
                   {p.index} · {p.duration}
                 </p>
