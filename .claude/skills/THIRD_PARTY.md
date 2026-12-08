@@ -14,3 +14,7 @@ local files (ffprobe, Playwright screenshots, text analysis).
 
 Considered and not installed: Vincentwei1021/video-talkcraft and anything2explainer
 (PolyForm Noncommercial: commercial use needs the author's permission).
+
+## Outreach skills
+
+See `_third_party/OUTREACH-SKILLS.md` (MIT, coreyhaines31/marketingskills and growthenginenowoslawski/coldoutboundskills).
