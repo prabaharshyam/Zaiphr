@@ -1,4 +1,4 @@
-# Read by the outreach skills (icp-onboarding schema). Decided 8 December 2026.
+# Read by the outreach skills (icp-onboarding schema). Decided 8 December 2026. Sender: shyam@zaiphr.in.
 business:
   name: Zaiphr Labs
   website: https://www.zaiphrlabs.com
@@ -6,7 +6,7 @@ business:
   tone: peer-to-peer, plain English, founder to founder
 
 offer:
-  primary_cta: reply "yes" to get a free launch audit (three specific fixes with screenshots)
+  primary_cta: a 15-minute call where we walk them through three specific fixes for their business (no prices in email)
   lead_magnet: personalised launch audit of the website, app, socials and enquiry handling, checked by a person
   value_prop: we do the work for you (site, app, agents, socials) so the founding team can sell and build the product
 
@@ -45,10 +45,10 @@ icp_hard_filters:
     - IN
     - AE   # includes Dubai and Abu Dhabi
     - KW
-    - OM   # LinkedIn and warm intros only until a local legal check clears cold email
-    - US
-  excluded_countries:
+  excluded_countries:   # decided 8 December 2026: India, UAE (Dubai) and Kuwait only
     - CA
+    - US
+    - OM
   excluded_domains:
     - zaiphrlabs.com
     - zaiphr.in
@@ -78,10 +78,10 @@ legal:
   regulated_industry: false
   rules:
     - business email addresses only, never personal ones
-    - postal address and a plain opt-out line in every email
+    - a plain opt-out line in every email
     - opt-outs suppressed in every tool within one working day
-    - no Canada; Oman only after a local legal check
+    - India, UAE and Kuwait only
     - no invented results; concept work is labelled as concept work
-    - no prices unless the founder approves them
+    - never mention prices; lead with value and the problem we solve
 
 created_at: 2026-12-08
