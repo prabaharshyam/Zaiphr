@@ -1,0 +1,87 @@
+# Read by the outreach skills (icp-onboarding schema). Decided 8 December 2026.
+business:
+  name: Zaiphr Labs
+  website: https://www.zaiphrlabs.com
+  one_liner: AI-native agency that builds and runs websites, apps, AI automation, call agents and chatbots, and social media for new startups
+  tone: peer-to-peer, plain English, founder to founder
+
+offer:
+  primary_cta: reply "yes" to get a free launch audit (three specific fixes with screenshots)
+  lead_magnet: personalised launch audit of the website, app, socials and enquiry handling, checked by a person
+  value_prop: we do the work for you (site, app, agents, socials) so the founding team can sell and build the product
+
+icp_hard_filters:
+  job_titles:
+    - Founder
+    - Co-Founder
+    - CEO
+    - Managing Director
+    - Owner
+    - COO            # 10-20 person companies only
+    - Head of Marketing
+    - Head of Growth
+  industries_in:   # non-tech startups first for websites and apps; tech startups for social media and AI agents
+    - Consumer Goods / D2C
+    - Retail and E-commerce
+    - Health, Wellness and Clinics
+    - Education
+    - Real Estate and Property
+    - Food and Beverage
+    - Hospitality and Travel
+    - Logistics
+    - Professional Services
+    - Financial Services (non-regulated products only)
+    - Software / SaaS (social media and AI-agent offers only)
+  industries_out:
+    - Marketing and Advertising agencies
+    - Web design and IT services companies
+    - Staffing and Recruiting
+    - Gambling, crypto trading, adult, tobacco
+    - Government
+  headcount_min: 1
+  headcount_max: 20
+  founded_after: 2025-03-01    # newly registered or launched
+  countries:
+    - IN
+    - AE   # includes Dubai and Abu Dhabi
+    - KW
+    - OM   # LinkedIn and warm intros only until a local legal check clears cold email
+    - US
+  excluded_countries:
+    - CA
+  excluded_domains:
+    - zaiphrlabs.com
+    - zaiphr.in
+
+icp_soft_preferences:
+  triggers:
+    - newly_incorporated (MCA, DPIIT, free-zone registrations)
+    - launched_recently (Product Hunt, launch posts)
+    - recent_fundraise
+    - hiring: [frontend developer, app developer, designer, social media manager, video editor, customer support, operations executive]
+    - no_website_or_template_site
+    - phone_or_whatsapp_only_contact
+    - socials_missing_or_quiet_30_days
+  personas_to_prioritize:
+    - Founder or CEO at 1-10 people
+    - Head of Marketing or Growth at 11-20 people for social media
+
+service_by_signal:
+  no_website_or_weak_site: website
+  no_app_or_manual_booking_ordering: app
+  phone_or_whatsapp_only_or_slow_replies: call_agent_or_chatbot
+  manual_ops_or_hiring_admin_support: ai_automation
+  socials_missing_or_quiet: social_media
+
+legal:
+  banned_words: []          # see spam-word-checker skill
+  regulated_industry: false
+  rules:
+    - business email addresses only, never personal ones
+    - postal address and a plain opt-out line in every email
+    - opt-outs suppressed in every tool within one working day
+    - no Canada; Oman only after a local legal check
+    - no invented results; concept work is labelled as concept work
+    - no prices unless the founder approves them
+
+created_at: 2026-12-08

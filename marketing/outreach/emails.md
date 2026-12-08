@@ -1,0 +1,105 @@
+# First-touch emails (drafts, 8 December 2026)
+
+Rules: plain text, under 80 words, no link and no attachment in email 1, one ask, no open tracking.
+`{observation}` is the one specific thing our automated check found, written by the personalisation step and
+approved by the founder. Every email ends with the signature block at the bottom.
+
+---
+
+## 1. Website
+
+**Subject:** {company}'s website
+
+Hi {first_name},
+
+Saw {company} was registered {when}. Congratulations. {observation}, for example: "searching your name shows a
+directory listing before your own site" or "the site takes about 8 seconds to load on a phone".
+
+We build launch websites for new companies: design, copy, search and AI-search setup, live in two to three weeks.
+
+Want a free one-page audit with the three fixes I'd make first? Reply "yes" and I'll send it.
+
+---
+
+## 2. App
+
+**Subject:** booking at {company}
+
+Hi {first_name},
+
+{observation}, for example: "bookings at {company} seem to happen over WhatsApp and phone".
+
+That works early on, then it eats the team's day. We design and build web and mobile apps for new companies, and add AI
+where it saves time, such as smart scheduling or instant answers.
+
+Happy to sketch what a first version could look like for {company}. Worth a reply?
+
+---
+
+## 3. AI automation
+
+**Subject:** the {task} work at {company}
+
+Hi {first_name},
+
+Noticed {company} is hiring {role}. {observation}, for example: "the role looks mostly like moving data between
+forms, email and spreadsheets".
+
+We build AI workflows that handle that kind of repeat work and run them for you, with a person approving anything
+unusual. Often it means the new hire works on customers instead of copy-paste.
+
+Want me to map which parts of the role could be automated? Free, takes me a day.
+
+---
+
+## 4. Call agent or chatbot
+
+**Subject:** calls after hours at {company}
+
+Hi {first_name},
+
+{observation}, for example: "{company}'s contact page lists a phone number and says you reply within 24 hours".
+
+For a new company, a missed enquiry is often a lost customer. We build AI call agents and chatbots that answer in
+seconds, day and night, in English, Hindi or Arabic, qualify the enquiry and book it into your calendar. We set them up
+and run them for you.
+
+Want to hear a 60-second demo built around {company}? Reply "yes".
+
+---
+
+## 5. Social media
+
+**Subject:** {company} on Instagram
+
+Hi {first_name},
+
+{observation}, for example: "{company} launched last month, but the last Instagram post is from September".
+
+We run social media for new startups: short videos, carousels and captions every week, planned around what's working
+in your category, with a monthly report.
+
+We built our own pipeline that produced 52 reels for our page, and we'd do the same for {company}.
+
+Want three post ideas for {company}, free? Reply and I'll send them.
+
+---
+
+## Follow-ups (same thread)
+
+**Day 3:** Hi {first_name}, adding one thing: {second_observation}. Happy to send the audit if useful.
+
+**Day 8:** Hi {first_name}, last note from me. If {service} becomes a priority later, reply anytime and I'll pick it
+up. If not, no problem at all.
+
+Stop all follow-ups the moment the person replies, in any channel.
+
+---
+
+## Signature (every email)
+
+Shyam Prabahar
+Founder, Zaiphr Labs, an AI-native agency
+{postal_address}
+
+Not relevant? Reply "no" and I won't email again.
