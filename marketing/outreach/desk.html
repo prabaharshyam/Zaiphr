@@ -1,0 +1,201 @@
+<title>Outreach Desk</title>
+<meta name="claude:search" content="A daily outreach desk for sending personalised sales emails by hand. Each lead card shows the company, what was found about it, and a ready email with buttons to open it in a mail app or copy it, plus Sent, Replied and Meeting tick states. A pipeline strip at the top counts leads by stage, like a small CRM or a sales queue.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a founder's daily sending queue
+   IDEA a sales desk: a pipeline board on top, a stack of letters ready to post below
+   PICTURE the pipeline strip, one dot per lead in each stage, counts large
+   COLOUR warm paper ground, near-black ink, Zaiphr lime for the one next action, slate for links
+   TYPE Newsreader display + Inter text
+   LAYOUT laptop: title row, pipeline strip full width, then cards with lead facts left and the letter right; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#f4f3ee,#0e0f0d);--card:light-dark(#ffffff,#171916);--ink:light-dark(#121410,#ecebe4);--muted:light-dark(#5b5f56,#a3a69c);--line:light-dark(#dddbd2,#2c2f2a);--lime:#c8ff2e;--lime-ink:#141a00;--slate:light-dark(#2e5f7a,#8fc3df);--warn:light-dark(#9a4b00,#ffb86b);--paper:light-dark(#fbfaf6,#121411)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(22px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font:600 clamp(34px,4.6vw,50px)/1.05 Newsreader,Georgia,serif;letter-spacing:-.02em;margin:0}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px}
+.sub{color:var(--muted);margin:8px 0 0;max-width:60ch}
+.rule{font-size:14px;color:var(--muted);text-align:right}
+.rule b{color:var(--ink);font-weight:600}
+.pipe{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:28px;border-top:2px solid var(--ink)}
+.stage{all:unset;cursor:pointer;padding:14px 14px 16px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.stage:last-child{border-right:0}
+.stage:hover{background:color-mix(in oklab,var(--ink) 4%,transparent)}
+.stage:focus-visible{outline:2px solid var(--slate);outline-offset:-2px}
+.stage.on{background:color-mix(in oklab,var(--lime) 28%,var(--bg))}
+.stage .n{font:600 clamp(30px,4vw,44px)/1 Newsreader,Georgia,serif}
+.stage .l{font-size:14px;font-weight:500}
+.dots{display:flex;flex-wrap:wrap;gap:4px;min-height:10px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--ink)}
+.dot.IN{background:#e0782f}.dot.AE{background:#2f8f5b}.dot.KW{background:#3b6fd1}
+.key{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:10px}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.status{font-size:14px;color:var(--warn);margin-top:10px}
+.list{display:grid;gap:18px}
+.lead{background:var(--card);border:1px solid var(--line);border-radius:14px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.facts{padding:22px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.name{font:600 26px/1.1 Newsreader,Georgia,serif;margin:0}
+.meta{font-size:14px;color:var(--muted)}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--lime);color:var(--lime-ink)}
+.why{border-left:3px solid var(--lime);padding-left:12px;font-size:15px}
+.why b{display:block;font-size:13px;color:var(--muted);font-weight:500}
+.small{font-size:14px;color:var(--muted);overflow-wrap:anywhere}
+a{color:var(--slate)}
+.letter{padding:22px;background:var(--paper);border-radius:0 14px 14px 0;display:flex;flex-direction:column;gap:10px}
+.hdr{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:14px}
+.hdr dt{color:var(--muted)}.hdr dd{margin:0;overflow-wrap:anywhere;font-weight:500}
+textarea{font:15px/1.55 Inter,system-ui,sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:10px;padding:12px;width:100%;resize:vertical;min-height:250px}
+textarea:focus,input:focus{outline:2px solid var(--slate);outline-offset:1px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{font:500 14px Inter,system-ui,sans-serif;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.btn:hover{border-color:var(--ink)}
+.btn.go{background:var(--lime);color:var(--lime-ink);border-color:transparent;font-weight:600}
+.btn.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:disabled{opacity:.45;cursor:default}
+.state{font-size:13px;color:var(--muted)}
+.fu{border:1px dashed var(--warn);border-radius:10px;padding:12px;font-size:15px}
+.fu b{color:var(--warn)}
+input[type=text]{font:15px Inter,system-ui,sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:10px;padding:9px 12px;width:100%}
+.empty{border:1px dashed var(--line);border-radius:14px;padding:32px;text-align:center;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px}
+@media(max-width:760px){.lead{grid-template-columns:minmax(0,1fr)}.facts{border-right:0;border-bottom:1px solid var(--line)}.letter{border-radius:0 0 14px 14px}.rule{text-align:left}}
+@media(max-width:560px){.pipe{grid-template-columns:repeat(3,minmax(0,1fr))}.stage:nth-child(3){border-right:0}.stage:nth-child(n+4){border-top:1px solid var(--line)}.stage .l{font-size:13px}}
+</style>
+
+<header class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Outreach desk</h1>
+      <p class="sub">New startups in India, the UAE and Kuwait, checked and written for. Read the finding, adjust the email if you like, send it from shyam@zaiphr.in, then mark it sent.</p>
+    </div>
+    <p class="rule"><b>10 new emails a day</b><br>Follow-ups on day 3 and day 8<br>Stop when anyone replies</p>
+  </div>
+  <div class="pipe" id="pipe" role="tablist" aria-label="Pipeline stages"></div>
+  <div class="key"><span><i class="dot IN"></i>India</span><span><i class="dot AE"></i>UAE</span><span><i class="dot KW"></i>Kuwait</span></div>
+  <p class="status" id="status" hidden></p>
+</div></header>
+
+<main class="band" style="padding-top:0"><div class="wrap">
+  <div class="list" id="list"></div>
+</div></main>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+{
+const STAGES=[["send","To send"],["due","Follow-up due"],["sent","Waiting"],["replied","Replied"],["meeting","Meetings"]];
+const CC={India:"IN",UAE:"AE",Kuwait:"KW"};
+const SVC={website:"Website",app:"App",ai_automation:"AI automation",call_agent_chatbot:"Call agent / chatbot",social_media:"Social media"};
+let leads=[],stat={},view="send",db=null,loaded=false;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safe=u=>/^https:\/\//.test(String(u||""))?esc(u):"";
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const addDays=(ds,n)=>{const [y,m,d]=ds.split("-").map(Number);const t=new Date(y,m-1,d+n);return t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0")};
+const fmt=ds=>{if(!ds)return"";const [y,m,d]=ds.split("-").map(Number);return new Date(y,m-1,d).toLocaleDateString(undefined,{day:"numeric",month:"short"})};
+
+function dueFollowUp(s){
+  if(!s||s.status!=="sent"||!s.sentAt)return null;
+  if(!s.fu1At)return addDays(s.sentAt,3)<=today()?1:null;
+  if(!s.fu2At)return addDays(s.sentAt,8)<=today()?2:null;
+  return null;
+}
+function stageOf(l){
+  const s=stat[l.id]||{};
+  if(s.status==="meeting")return"meeting";
+  if(s.status==="replied")return"replied";
+  if(s.status==="sent")return dueFollowUp(s)?"due":"sent";
+  if(s.status==="no"||s.status==="skip")return"closed";
+  return"send";
+}
+function renderPipe(){
+  $("pipe").innerHTML=STAGES.map(([k,label])=>{
+    const ls=leads.filter(l=>stageOf(l)===k);
+    return `<button class="stage${view===k?" on":""}" role="tab" aria-selected="${view===k}" data-v="${k}"><span class="n">${ls.length}</span><span class="l">${label}</span><span class="dots">${ls.map(l=>`<i class="dot ${CC[l.country]||""}" title="${esc(l.company)}"></i>`).join("")}</span></button>`;
+  }).join("");
+}
+function mailto(to,subject,body){return "mailto:"+encodeURIComponent(to)+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body)}
+function card(l){
+  const s=stat[l.id]||{};const body=s.body??l.body??"";const fu=dueFollowUp(s);
+  const fuText=fu===1?l.fu1:fu===2?l.fu2:"";
+  const fuSubj="Re: "+(l.subject||"");
+  const ev=(l.evidence||[]).map(u=>safe(u)?`<a href="${safe(u)}">${esc(u.replace(/^https:\/\/(www\.)?/,"").slice(0,48))}</a>`:esc(u)).join("<br>");
+  const st=s.status||"new";
+  return `<article class="lead" data-id="${esc(l.id)}">
+  <div class="facts">
+    <div class="row"><span class="tag">${esc(SVC[l.service]||l.service)}</span><span class="meta">${esc(l.country)}${l.city?" · "+esc(l.city):""}</span></div>
+    <h2 class="name">${esc(l.company)}</h2>
+    <div class="meta">${esc(l.what)}${l.launched?"<br>"+esc(l.launched):""}</div>
+    <div class="why"><b>Why we're writing</b>${esc(l.observation)}</div>
+    ${l.contact_name?`<div class="small">Contact: ${esc(l.contact_name)}${l.contact_role?", "+esc(l.contact_role):""}</div>`:""}
+    <div class="small">${safe(l.website)?`<a href="${safe(l.website)}">${esc(l.website.replace(/^https:\/\/(www\.)?/,""))}</a>`:esc(l.website)}${safe(l.email_source_url)?` · <a href="${safe(l.email_source_url)}">where the email is published</a>`:""}</div>
+    ${ev?`<details class="small"><summary>Evidence</summary>${ev}</details>`:""}
+    <input type="text" id="note-${esc(l.id)}" data-note placeholder="Notes (saved)" value="${esc(s.note||"")}">
+  </div>
+  <div class="letter">
+    <dl class="hdr"><dt>To</dt><dd>${esc(l.email)}</dd><dt>Subject</dt><dd>${esc(l.subject)}</dd></dl>
+    ${fuText?`<div class="fu"><b>Follow-up ${fu} is due.</b> Reply in the same thread:<br>${esc(fuText)}<div class="row" style="margin-top:8px"><a class="btn go" href="${esc(mailto(l.email,fuSubj,fuText))}">Open follow-up</a><button class="btn" data-copy="fu">Copy follow-up</button><button class="btn" data-act="fu${fu}">Mark follow-up sent</button></div></div>`:""}
+    <textarea id="body-${esc(l.id)}" data-body aria-label="Email to ${esc(l.company)}">${esc(body)}</textarea>
+    <div class="row">
+      <a class="btn go" data-open href="${esc(mailto(l.email,l.subject,body))}">Open in email</a>
+      <button class="btn" data-copy="to">Copy address</button><button class="btn" data-copy="subject">Copy subject</button><button class="btn" data-copy="body">Copy email</button>
+    </div>
+    <div class="row">
+      <button class="btn${st==="sent"?" on":""}" data-act="sent">Sent</button>
+      <button class="btn${st==="replied"?" on":""}" data-act="replied">Replied</button>
+      <button class="btn${st==="meeting"?" on":""}" data-act="meeting">Meeting booked</button>
+      <button class="btn${st==="no"?" on":""}" data-act="no">Not interested</button>
+      <button class="btn${st==="skip"?" on":""}" data-act="skip">Skip</button>
+    </div>
+    <div class="state">${s.sentAt?"Sent "+fmt(s.sentAt):"Not sent yet"}${s.fu1At?" · follow-up 1 "+fmt(s.fu1At):""}${s.fu2At?" · follow-up 2 "+fmt(s.fu2At):""}${!db?" · saving unavailable here":""}</div>
+  </div>
+</article>`;
+}
+function render(){
+  renderPipe();
+  if(!loaded){$("list").innerHTML=`<div class="empty">Loading leads…</div>`;return}
+  const ls=leads.filter(l=>stageOf(l)===view).sort((a,b)=>String(b.batch).localeCompare(String(a.batch))||a.order-b.order);
+  const label=(STAGES.find(x=>x[0]===view)||[])[1];
+  $("list").innerHTML=ls.length?ls.map(card).join(""):`<div class="empty">${leads.length?`Nothing in “${esc(label)}” right now.`:"No leads yet. Claude adds each day's batch here."}</div>`;
+}
+function toast(t){const el=$("toast");el.textContent=t;el.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>el.hidden=true,1800)}
+async function save(id,patch){
+  if(!db){toast("Saving isn't available in this view");return}
+  const cur={...(stat[id]||{})};const next={...cur,...patch,updatedAt:new Date().toISOString()};
+  stat[id]=next;render();
+  try{await db.collection("status").doc(id).set(next)}catch(e){toast("Couldn't save. Try again.")}
+}
+$("pipe").addEventListener("click",e=>{const b=e.target.closest(".stage");if(!b)return;view=b.dataset.v;render()});
+$("list").addEventListener("click",async e=>{
+  const art=e.target.closest(".lead");if(!art)return;const id=art.dataset.id;const l=leads.find(x=>String(x.id)===id);if(!l)return;
+  const c=e.target.closest("[data-copy]");
+  if(c){const k=c.dataset.copy;const fu=dueFollowUp(stat[id]);const txt=k==="to"?l.email:k==="subject"?l.subject:k==="fu"?(fu===1?l.fu1:l.fu2):art.querySelector("[data-body]").value;
+    try{await navigator.clipboard.writeText(txt);toast("Copied")}catch{toast("Copy failed; select the text instead")}return}
+  const a=e.target.closest("[data-act]");if(!a)return;const act=a.dataset.act;const s=stat[id]||{};
+  if(act==="sent")await save(id,s.status==="sent"?{status:"new",sentAt:null}:{status:"sent",sentAt:s.sentAt||today()});
+  else if(act==="fu1")await save(id,{fu1At:today()});
+  else if(act==="fu2")await save(id,{fu2At:today()});
+  else await save(id,{status:s.status===act?(s.sentAt?"sent":"new"):act,sentAt:s.sentAt||(act==="replied"||act==="meeting"?today():null)});
+});
+$("list").addEventListener("input",e=>{
+  const art=e.target.closest(".lead");if(!art)return;const id=art.dataset.id;const l=leads.find(x=>String(x.id)===id);
+  if(e.target.matches("[data-body]")){const o=art.querySelector("[data-open]");o.href=mailto(l.email,l.subject,e.target.value)}
+  clearTimeout(art._t);const el=e.target;art._t=setTimeout(()=>{
+    if(el.matches("[data-body]")){if(el.value!==(stat[id]?.body??l.body))save(id,{body:el.value})}
+    else if(el.matches("[data-note]")){if(el.value!==(stat[id]?.note||""))save(id,{note:el.value})}
+  },900);
+});
+render();
+(async()=>{
+  db=await window.claude?.use?.("db");
+  if(!db){loaded=true;$("status").hidden=false;$("status").textContent="Leads can't be loaded in this view. Open the page on claude.ai while signed in.";render();return}
+  let gotL=false,gotS=false;
+  const timer=setTimeout(()=>{if(!gotL){$("status").hidden=false;$("status").textContent="Can't reach the saved leads yet. They will appear when the connection returns."}},10000);
+  db.collection("leads").onSnapshot(snap=>{leads=snap.docs.map(d=>({id:d.id,...d.data()}));if(!snap.metadata.fromCache){gotL=true;clearTimeout(timer);$("status").hidden=true}loaded=true;render()},()=>{loaded=true;$("status").hidden=false;$("status").textContent="Couldn't load leads.";render()});
+  db.collection("status").onSnapshot(snap=>{const ae=document.activeElement;const typing=ae&&(ae.matches("[data-body]")||ae.matches("[data-note]"));stat={};snap.docs.forEach(d=>stat[d.id]={...d.data()});gotS=true;if(!typing)render()},()=>{});
+})();
+}
+</script>

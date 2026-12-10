@@ -132,3 +132,14 @@ mention spam. If more volume is needed later, add a second domain at that point.
    all say PASS. If DKIM is missing, switch it on in GoDaddy's email settings.
 2. Apollo account and API key (entered through the secure form, not in chat).
 3. Confirm the call agents can be offered in English, Hindi and Arabic.
+
+## 7. Running it (from 10 December 2026)
+
+- **Outreach desk (private page):** https://claude.ai/artifact/BTDoGhw958iymYBP4z6Di3. Source: `marketing/outreach/desk.html`.
+  Leads live in the page's database (`leads`, written only by the owner or Claude); the founder's ticks, notes and
+  edited emails live in `status`.
+- **Batches:** `marketing/outreach/batches/<date>.json` (what was loaded) and `<date>-research.json` (the research with
+  evidence). `marketing/outreach/tools/compose.py` turns research into emails.
+- **Rules for each batch:** every finding checked in a real browser before it is quoted; published business emails
+  only; no capability claims beyond what we can deliver (languages for agents still to be confirmed).
+- First batch: 10 leads (6 India, 3 UAE, 1 Kuwait), loaded 10 December 2026.
