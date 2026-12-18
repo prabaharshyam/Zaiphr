@@ -143,3 +143,8 @@ mention spam. If more volume is needed later, add a second domain at that point.
 - **Rules for each batch:** every finding checked in a real browser before it is quoted; published business emails
   only; no capability claims beyond what we can deliver (languages for agents still to be confirmed).
 - First batch: 10 leads (6 India, 3 UAE, 1 Kuwait), loaded 10 December 2026.
+- **Daily scheduled task** "Outreach: prepare daily leads" (created 18 December 2026): weekdays at 7:41 IST, a fresh
+  session tops the desk up to at most 20 unsent leads (up to 10 new a day), verifies every finding in a browser, writes
+  the emails, and sends a push notification with the summary (sent, replies, meetings, follow-ups due). Manage it at
+  https://claude.ai/code/routines/trig_01GuejZrSGNonsetiTasp7Nm. It reads the outreach files from this branch until
+  they are merged to main.
