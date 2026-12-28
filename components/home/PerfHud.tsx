@@ -28,8 +28,8 @@ export function PerfHud() {
         if (s.hadRecentInput) return;
         cls += s.value;
         if (s.value > 0.005) {
-          const node = (e as PerformanceEntry & { sources?: { node?: Element }[] }).sources?.[0]?.node;
-          moved = `${s.value.toFixed(3)} ${node?.tagName ?? ""}.${String((node as HTMLElement)?.className ?? "").slice(0, 50)}`;
+          const from = (e as PerformanceEntry & { sources?: { node?: Element; previousRect: DOMRect; currentRect: DOMRect }[] }).sources?.[0];
+          moved = `${s.value.toFixed(3)} ${String((from?.node as HTMLElement)?.className ?? "").slice(0, 24)} ${[from?.previousRect, from?.currentRect].map((r) => r && `${Math.round(r.x)},${Math.round(r.y)} ${Math.round(r.width)}x${Math.round(r.height)}`).join(" > ")}`;
         }
       }),
       watch("longtask", (e) => (blocked += Math.max(0, e.duration - 50))),

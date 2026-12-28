@@ -25,7 +25,7 @@ export function Hero() {
             {site.name} · {site.category}
           </p>
           <h1 className="mt-5 font-editorial text-[clamp(3.1rem,7vw,8.4rem)] leading-[0.92] tracking-[-0.035em] md:mt-8">
-            <span className="rise block max-w-[8.5em]" style={{ animationDelay: "0.08s" }}>
+            <span className="rise-solid block max-w-[8.5em]">
               {lead}
             </span>
             <span className="rise mt-4 block text-[0.4em] leading-[1.08] tracking-[-0.018em] text-muted md:mt-6" style={{ animationDelay: "0.2s" }}>
