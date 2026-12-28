@@ -26,13 +26,13 @@ interface Pose {
 
 const WIDE: Pose[] = [
   { x: 0.42, y: 0, scale: 1, rx: 0, ry: 0, spin: 0, drift: 0.2, pulse: 0, glow: 0.12, core: 0 },
-  { x: 0.46, y: 0.02, scale: 0.98, rx: 0.1, ry: -0.5, spin: 0, drift: 0, pulse: 0, glow: 0.045, core: 0.5 },
-  { x: 0.3, y: 0, scale: 1.05, rx: 0.06, ry: 0.15, spin: 0.03, drift: 0.16, pulse: 0, glow: 0.3, core: 0.2 },
+  { x: 0.46, y: 0.02, scale: 0.98, rx: 0.1, ry: -0.5, spin: 0, drift: 0, pulse: 0.5, glow: 0.045, core: 0.5 },
+  { x: 0.44, y: 0, scale: 1, rx: 0.06, ry: 0.15, spin: 0.03, drift: 0.16, pulse: 0, glow: 0.3, core: 0.2 },
   { x: 0.45, y: 0, scale: 0.98, rx: 0.52, ry: 0.72, spin: 0, drift: 0, pulse: 0.55, glow: 0.1, core: 0.2 },
   { x: 0.45, y: 0, scale: 1, rx: 0.28, ry: 0, spin: 0.16, drift: 0, pulse: 0.7, glow: 0.05, core: 1.6 },
   { x: 0.45, y: 0, scale: 0.98, rx: 0.5, ry: 0.78, spin: 0.07, drift: 0, pulse: 0.35, glow: 0.09, core: 1.2 },
   { x: 0.45, y: 0, scale: 1.02, rx: 0.12, ry: 0, spin: 0.2, drift: 0, pulse: 1, glow: 0.07, core: 1.4 },
-  { x: 0.46, y: 0, scale: 1, rx: 0.08, ry: -0.5, spin: 0, drift: 0, pulse: 0, glow: 0.045, core: 0.5 },
+  { x: 0.46, y: 0, scale: 1, rx: 0.08, ry: -0.5, spin: 0, drift: 0, pulse: 0.5, glow: 0.045, core: 0.5 },
 ];
 
 /** Portrait screens: the object takes the top of the screen and the words take the bottom. */

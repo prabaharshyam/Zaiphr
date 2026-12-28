@@ -171,16 +171,19 @@ doesn't appear within about five minutes:
 
 ### Homepage section order
 
-1. `LandingHero`: thesis, positioning, the `SystemConsole` illustration and the `CredentialSlots` row
-2. `FounderBand`: "Led by an operator, not an agency." with the founder card (photo, name, and "Meet the founder" and
-   "LinkedIn" buttons) and four figures
-3. `Pillars`: three pillars × two capabilities, each leading with its outcome
-4. `Systems`: "Built to run, not to demo." with the auto-advancing `SystemsTabs`
-5. `SelectedWork`: client work plus the Labs demo
-6. `Partner`: three engagement models and the five-step path
-7. `Trust`: "Your data. Your model. Your control."
-8. `CompanyFaq`
-9. `ClosingCta`: pixel logo, twinkle grid and "Book a strategy call"
+Everything home-only lives in `components/home/`. Shared bands stay in `components/sections/landing/`.
+
+1. `Hero`: the thesis beside the 3D logo
+2. `Story`: "From raw data to working AI", five pinned steps, one 3D shape each
+3. `Console`: "Built to run, not to demo." with the `SystemConsole` illustration tilting upright
+4. `Outcome`: "You don't need another AI tool." with the comparison rows and three "done for you" examples
+5. `Work`: two live projects and the Labs demo, on covers that turn as they pass
+6. `Deck`: the six capabilities as stacking cards, each with its illustrative panel
+7. `FounderBand`: founder card, four figures and the credential slots
+8. `Partner`, `Trust`, `CompanyFaq`
+9. `Closing`: the blocks form the logo again beside "Book a strategy call"
+
+`Dock` keeps "Book a strategy call" in reach between the hero and the closing section.
 
 ### Content and configuration
 
@@ -259,23 +262,37 @@ hides content that crawlers or screen readers need.
 ### PixelField (Applied Compute-style)
 
 `components/effects/PixelField.tsx` draws the Zaiphr mark as a grid of 11px squares. Squares near the pointer glow lime and
-fade. It appears in the hero (light) and in the closing CTA (dark).
+fade. It appears in the closing CTA of the inner pages. The home page uses the 3D logo instead.
 
 - It is guarded against zero-size canvases; that once crashed the page on mobile.
 - Do not remove the `cols < 2 || rows < 2` guard.
+
+### The home page's 3D scene
+
+- `components/home/scene/formations.ts` places about 2,600 blocks (1,150 on phones) for each shape: logo, data, layers,
+  model, cloud, running system. `scene.ts` holds the camera poses (`WIDE` and `TALL`) and `shaders.ts` the look.
+- It uses [ogl](https://www.npmjs.com/package/ogl). The code loads after the first view is ready, about 20 kB compressed.
+- `components/home/track.ts` turns the scroll position into a place in the sequence. To retime the story, change the height
+  of `.story` in `app/globals.css`.
+- It draws only while a `[data-scene-window]` section is on screen, and lowers its resolution when frames run long.
+- Without WebGL2, with reduced motion or in data-saver mode `html.no-scene` is set: the story becomes a plain list and
+  `MarkPoster` (an SVG) stands in for the logo.
+- `ScrollFx` drives everything marked `data-fx` (tilt, cover, deck, words, flip).
+- Add `?perf` to a preview address for a live readout of frame rate and load figures (`PerfHud`, previews only).
+- A home section says which nav colours it needs with `data-nav-theme="dark"` or `"light"`.
 
 ### Reducto-inspired additions
 
 | # | Effect | Component | Where |
 | --- | --- | --- | --- |
 | 1 | Soft rise on scroll (10px fade-up; groups stagger) | `components/effects/ScrollRise.tsx` (mounted in `app/layout.tsx`) | All pages. Targets the direct children of `.container-x` in every section except the first, plus children of `[data-rise-group]`. Never hides anything already on screen at load. |
-| 2 | Auto-advancing tabs with a progress line (7s each; pauses on hover or off screen; arrow keys work) | `components/sections/landing/SystemsTabs.tsx` | Homepage "Built to run" |
+| 2 | Stacking capability cards (replaced the auto-advancing tabs; same panels) | `components/home/Deck.tsx` | Homepage |
 | 3 | Rolling counters (server-rendered final value) | `components/ui/CountUp.tsx` | Founder figures, case-study metrics |
 | 4 | Twinkling pixel grid | `components/effects/PixelTwinkle.tsx` | Founder band (desktop only), Trust, closing CTA |
 | 5 | Shimmering status chip | `components/ui/StatusChip.tsx` | Hero console ("Ingesting… → Deploying…") |
 | 6 | Document scan with highlighted citations | `DocScan` in `panels.tsx` | Knowledge AI panel |
 | 7 | Typing terminal with copy button | `components/ui/Terminal.tsx` | Private Models page; end of the Labs demo case study (`<DemoTerminal />` in MDX) |
-| 8 | Rotating credential slots | `components/ui/CredentialSlots.tsx` | Under the hero console; data in `LandingHero.tsx` (`CREDENTIALS`) |
+| 8 | Rotating credential slots | `components/ui/CredentialSlots.tsx` | Founder band; data in `FounderBand.tsx` (`CREDENTIALS`) |
 
 The keyframes are in `app/globals.css` under "Reducto-style minimal motion": `shimmer`, `swap-in`, `scan`, `cite`, `caret`
 and `tab-progress`.
@@ -360,7 +377,7 @@ Run these from the repo root. They need Chromium; on the build machine it was `/
   - Keep JSON-LD `areaServed` as "Worldwide" (no country list).
   - Use "Zaiphr Labs" consistently, so searches find this company rather than the Canadian one.
 - **Credential row and leadership figures don't repeat each other.**
-  - Credential slots (`LandingHero.tsx`, four boxes, each rotating): 12 years / 350+ brands; a FAANG company / 16
+  - Credential slots (`FounderBand.tsx`, four boxes, each rotating): 12 years / 350+ brands; a FAANG company / 16
     markets in Europe; world-leading premium automaker / Fortune 500 multinational; senior-led / Labs 62% → 89.5% / your
     cloud. Keep values short: every slot must fit an iPhone SE-width box.
   - Leadership figures: 6 capabilities, Day 1, 0 hand-offs, 100% yours.

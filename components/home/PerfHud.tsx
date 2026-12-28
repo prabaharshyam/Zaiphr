@@ -12,6 +12,7 @@ export function PerfHud() {
     el.hidden = false;
     let lcp = 0;
     let cls = 0;
+    let moved = "";
     let blocked = 0;
     const watch = (type: string, fn: (e: PerformanceEntry) => void) => {
       const o = new PerformanceObserver((list) => list.getEntries().forEach(fn));
@@ -24,7 +25,12 @@ export function PerfHud() {
       watch("largest-contentful-paint", (e) => (lcp = e.startTime)),
       watch("layout-shift", (e) => {
         const s = e as PerformanceEntry & { value: number; hadRecentInput: boolean };
-        if (!s.hadRecentInput) cls += s.value;
+        if (s.hadRecentInput) return;
+        cls += s.value;
+        if (s.value > 0.005) {
+          const node = (e as PerformanceEntry & { sources?: { node?: Element }[] }).sources?.[0]?.node;
+          moved = `${s.value.toFixed(3)} ${node?.tagName ?? ""}.${String((node as HTMLElement)?.className ?? "").slice(0, 50)}`;
+        }
       }),
       watch("longtask", (e) => (blocked += Math.max(0, e.duration - 50))),
     ];
@@ -51,6 +57,7 @@ export function PerfHud() {
           `${innerWidth}x${innerHeight} @${devicePixelRatio}  cores ${navigator.hardwareConcurrency}  overflow ${document.documentElement.scrollWidth - innerWidth}`,
           `${document.documentElement.className.split(" ").filter((c) => /scene|motion/.test(c)).join(" ")}  y ${Math.round(scrollY)}/${document.documentElement.scrollHeight}`,
           gpu.slice(0, 70),
+          moved,
         ].join("\n");
         frames = [];
         shown = now;

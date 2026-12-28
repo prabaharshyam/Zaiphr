@@ -42,7 +42,7 @@ export function Story() {
           <ol data-story-rail aria-hidden className="story-rail mt-5 flex gap-1.5 md:mt-8 md:max-w-[34rem]">
             {STEPS.map((s) => (
               <li key={s.label} className="h-0.5 flex-1 overflow-hidden rounded-full bg-line-strong">
-                <span className="block h-full origin-left scale-x-0 bg-accent" />
+                <span className="block h-full origin-left bg-accent" style={{ transform: "scaleX(0)" }} />
               </li>
             ))}
           </ol>

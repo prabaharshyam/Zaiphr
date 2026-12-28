@@ -117,7 +117,10 @@ void main() {
   float d2 = dot(toCore, toCore);
   c += LIME * max(dot(n, toCore / sqrt(d2 + 1e-4)), 0.0) * uCore.w / (0.6 + d2);
 
-  vec3 lime = LIME * (0.22 + key * 0.5 + sky * 0.08) * mix(0.9, 1.1, vTone) + box * 0.16 + fres * 0.06;
+  // One soft spotlight from the upper left, so big shapes fall from light to shade.
+  c *= mix(0.5, 1.3, smoothstep(-3.6, 3.4, dot(vWorld.xy - uCore.xy, vec2(-0.5, 0.87))));
+
+  vec3 lime = LIME * (0.32 + key * 0.62 + sky * 0.1) * mix(0.9, 1.1, vTone) + box * 0.16 + fres * 0.06;
   c = mix(c, lime, clamp(vLit, 0.0, 1.0));
 
   // Sink distant blocks into the page's ink background.
@@ -149,5 +152,6 @@ uniform float uGlow;
 out vec4 outColor;
 void main() {
   float d = 1.0 - min(length(vUv), 1.0);
-  outColor = vec4(vec3(0.784, 1.0, 0.180) * d * d * vGlow * uGlow * uFade, 0.0);
+  float light = d * d * vGlow * uGlow * uFade;
+  outColor = vec4(vec3(0.784, 1.0, 0.180) * light, light);
 }`;

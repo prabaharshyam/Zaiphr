@@ -306,13 +306,15 @@ html.js-motion:not(.no-scene) .story-stage {
   height: 100svh;
   align-items: flex-end;
   overflow: clip;
-  padding-bottom: 6.5rem;
+  padding-bottom: 7.25rem;
 }
 html.js-motion:not(.no-scene) .story-rail { display: flex; }
-html.js-motion:not(.no-scene) .story-scrim { display: block; }
 html.js-motion:not(.no-scene) .story-steps { gap: 0; grid-template-columns: minmax(0, 1fr); }
 html.js-motion:not(.no-scene) .story-step { grid-area: 1 / 1; will-change: transform, opacity; }
 html.js-motion:not(.no-scene) .story-step + .story-step { opacity: 0; }
+@media (max-width: 767px) {
+  html.js-motion:not(.no-scene) .story-scrim { display: block; }
+}
 @media (min-width: 768px) {
   html.js-motion:not(.no-scene) .story-stage { align-items: center; padding-bottom: 0; }
   html.js-motion:not(.no-scene) .story-steps { max-width: min(46vw, 44rem); }

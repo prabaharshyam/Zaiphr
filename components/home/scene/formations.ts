@@ -150,7 +150,7 @@ function mark(n: number): Formation {
     for (const { c, r, lit } of grid.cells) {
       const s = p * 0.86;
       // The lit slash stands a little proud of the brackets.
-      const relief = l === 0 && !lit && rand() < 0.22 ? p * (0.2 + rand() * 0.7) : 0;
+      const relief = l === 0 && rand() < (lit ? 0.14 : 0.3) ? p * (0.2 + rand() * (lit ? 0.6 : 1)) : 0;
       const z = ((depth - 1) / 2 - l) * p + (lit ? p * 1.6 : 0) + relief;
       b.add((c - cols / 2 + 0.5) * p, (grid.rows / 2 - r - 0.5) * p, z, s, s, s, lit ? 1 : 0, (c + r) / (cols + grid.rows));
     }

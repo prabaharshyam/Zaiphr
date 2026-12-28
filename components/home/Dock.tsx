@@ -63,7 +63,7 @@ export function Dock() {
         </Button>
       </div>
       <span aria-hidden className="absolute inset-x-6 bottom-0 block h-px bg-transparent">
-        <span ref={fill} className="block h-full origin-left scale-x-0 bg-accent" />
+        <span ref={fill} className="block h-full origin-left bg-accent" style={{ transform: "scaleX(0)" }} />
       </span>
     </div>
   );

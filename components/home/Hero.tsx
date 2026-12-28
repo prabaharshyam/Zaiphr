@@ -1,6 +1,6 @@
 import { site } from "@/config/site";
 import { Button } from "@/components/ui/Button";
-import { PixelField } from "@/components/effects/PixelField";
+import { MarkPoster } from "./MarkPoster";
 
 /**
  * The opening view. The 3D logo is drawn by <HomeCanvas> behind this section; until it is ready (or
@@ -13,7 +13,7 @@ export function Hero() {
   return (
     <section data-scene-window data-nav-theme="dark" data-dock="" className="theme-dark relative z-10 flex min-h-[100svh] flex-col justify-end overflow-clip md:justify-center">
       <div aria-hidden className="scene-poster absolute top-[calc(var(--nav-h)+1rem)] right-0 left-0 mx-auto h-[34svh] w-[88vw] md:top-[14%] md:right-[2vw] md:left-auto md:mx-0 md:h-[72%] md:w-[46vw]">
-        <PixelField tone="dark" className="h-full w-full" />
+        <MarkPoster id="hero-mark" />
       </div>
       {/* Keeps the words readable where the scene passes behind them. */}
       <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-[62%] bg-gradient-to-t from-bg via-bg/80 to-transparent md:hidden" />
