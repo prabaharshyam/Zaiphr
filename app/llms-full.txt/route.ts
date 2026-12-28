@@ -90,7 +90,7 @@ ${companyFaqs.map((f) => `**${f.q}**\n${f.a}`).join("\n\n")}`);
   parts.push(`## Work
 
 ${getProjects()
-  .map((p) => `- ${p.client}: ${p.title} (${p.label}${p.live ? `, live at ${p.live}` : ""}). ${p.summary} ${u(`/work/${p.slug}`)}`)
+  .map((p) => `- ${p.client}: ${p.title} (${p.label}${p.owned ? ", our founder's own product" : ""}${p.live ? `, live at ${p.live}` : ""}). ${p.summary} ${u(`/work/${p.slug}`)}`)
   .join("\n")}`);
 
   for (const p of getPosts()) {

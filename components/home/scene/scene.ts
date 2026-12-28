@@ -36,13 +36,36 @@ const WIDE: Pose[] = [
 ];
 
 /** Portrait screens: the object takes the top of the screen and the words take the bottom. */
-const TALL: Pose[] = WIDE.map((p, i) => ({
-  ...p,
-  x: 0,
-  y: i <= 1 ? 0.5 : i === 7 ? 0.46 : 0.4,
-  scale: i === 2 ? 0.72 : i <= 1 ? 0.46 : i === 7 ? 0.52 : 0.54,
-  ry: i === 1 || i === 7 ? -0.42 : p.ry,
-}));
+export interface PhoneLayout {
+  /** Height of the screen with the browser's bars showing (100svh). The canvas itself is taller. */
+  view: number;
+  /** The free space for the logo in the opening view, in px from the top of the page. */
+  top: number;
+  bottom: number;
+}
+
+/** The turned logo's height at scale 1, as a fraction of the canvas height, and its width against its height. */
+const MARK_HEIGHT = 0.62;
+const MARK_RATIO = 1.16;
+
+/**
+ * Everything is placed from the visible screen, where the words are, not from the canvas. The canvas
+ * is as tall as the screen gets once the browser's bars slide away, so its own fractions drift down
+ * onto the words by exactly the height of those bars.
+ */
+function tallPoses(width: number, height: number, at: PhoneLayout): Pose[] {
+  const k = at.view / height;
+  const markPx = Math.max(Math.min(at.bottom - at.top, (width * 0.84) / MARK_RATIO), 60);
+  const hero = { y: 1 - (at.top + at.bottom) / height, scale: markPx / (MARK_HEIGHT * height) };
+  // `y` below is a fraction of the visible screen, turned into a fraction of the canvas.
+  const place = (y: number, scale: number) => ({ y: 1 - (1 - y) * k, scale: scale * k });
+  return WIDE.map((p, i) => ({
+    ...p,
+    x: 0,
+    ...(i <= 1 ? hero : i === 2 ? place(0.4, 0.72) : i === 7 ? place(0.46, 0.52) : place(0.4, 0.54)),
+    ry: i === 1 || i === 7 ? -0.42 : p.ry,
+  }));
+}
 
 const CAMERA_Z = 16;
 const FOV = 35;
@@ -61,10 +84,12 @@ export interface FrameInput {
   pointer: { x: number; y: number; on: boolean };
   /** 0 hides the scene, 1 shows it. */
   fade: number;
+  /** Phones: how far the opening view has scrolled, in px. The logo leaves with its words. */
+  lift: number;
 }
 
 export interface Scene {
-  resize: (width: number, height: number, dpr: number) => void;
+  resize: (width: number, height: number, dpr: number, phone: PhoneLayout) => void;
   frame: (input: FrameInput) => void;
   dispose: () => void;
 }
@@ -167,13 +192,14 @@ export async function createScene(canvas: HTMLCanvasElement, { count, chamfer }:
   let halfW = HALF_H;
   let poses = WIDE;
   let fit = 1;
+  let liftUnit = 0;
   let turn = 0;
   let px = 0;
   let py = 0;
   let strength = 0;
 
   return {
-    resize(width, height, dpr) {
+    resize(width, height, dpr, phone) {
       renderer.dpr = dpr;
       renderer.setSize(width, height);
       const aspect = width / height;
@@ -181,11 +207,12 @@ export async function createScene(canvas: HTMLCanvasElement, { count, chamfer }:
       halfW = HALF_H * aspect;
       // Phones stack the object over the words; wider screens set them side by side, smaller on tablets.
       const stacked = width < 768;
-      poses = stacked ? TALL : WIDE;
+      poses = stacked ? tallPoses(width, height, phone) : WIDE;
+      liftUnit = stacked ? 2 / height : 0;
       fit = stacked ? 1 : Math.min(1, aspect * 0.75);
     },
 
-    frame({ dt, time, track, pointer, fade }) {
+    frame({ dt, time, track, pointer, fade, lift }) {
       const t = Math.min(Math.max(track, 0), SEQUENCE.length - 1);
       const leg = Math.min(Math.floor(t), legs.length - 1);
       const mix = t - leg;
@@ -213,7 +240,9 @@ export async function createScene(canvas: HTMLCanvasElement, { count, chamfer }:
       const rest = 1 - Math.min(spin / 0.03, 1);
       if (rest > 0) turn = lerp(turn, Math.round(turn / (Math.PI * 2)) * Math.PI * 2, rest * (1 - Math.exp(-3 * dt)));
 
-      root.position.set(pose("x") * halfW, pose("y") * HALF_H, 0);
+      // Until the logo has come apart it moves up with the page, so the words never slide over it.
+      const rise = leg === 0 ? 1 : leg === 1 ? 1 - ease : 0;
+      root.position.set(pose("x") * halfW, (pose("y") + lift * liftUnit * rise) * HALF_H, 0);
       root.scale.set(pose("scale") * fit);
       root.rotation.x = pose("rx") - py * 0.1 + Math.sin(time * 0.5) * 0.02;
       root.rotation.y = pose("ry") + turn + px * 0.22 + Math.sin(time * 0.35) * 0.05;

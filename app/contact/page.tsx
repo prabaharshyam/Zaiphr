@@ -24,7 +24,7 @@ export default function ContactPage() {
     { label: "Call", value: site.phone, href: `tel:${site.phone.replace(/\s/g, "")}` },
   ];
   return (
-    <div className="theme-light bg-bg">
+    <div data-quiet className="theme-light bg-bg">
       <JsonLd
         data={[
           webPageSchema({

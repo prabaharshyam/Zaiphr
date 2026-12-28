@@ -1,4 +1,5 @@
 import "server-only";
+import { reportAiFailure } from "../ai-health";
 import { newsSources } from "@/config/news-sources";
 import { istDate, toNewsItem } from "@/lib/news/types";
 import { db } from "../db";
@@ -101,6 +102,7 @@ export async function runNewsPipeline({ force = false, digest = true }: { force?
         } catch (e) {
           stats.aiError = e instanceof Error ? e.message.slice(0, 200) : String(e);
           console.error("[news] AI curation failed, using fallback", e);
+          await reportAiFailure(e);
         }
       }
       if (!stories) {

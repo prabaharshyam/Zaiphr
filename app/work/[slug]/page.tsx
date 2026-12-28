@@ -39,7 +39,7 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
   const concept = isConcept(p);
   const labs = isLabsDemo(p);
   const facts = [
-    ["Client", p.client],
+    [p.owned ? "Product" : "Client", p.client],
     ["Industry", p.industry],
     ["Services", serviceNames.join(", ")],
     ["Year", String(p.year)],
@@ -81,9 +81,9 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
           </TransitionLink>
           <span aria-hidden>/</span>
           <span>{p.client}</span>
-          {(concept || labs) && (
+          {(concept || labs || p.owned) && (
             <span className="rounded-full border border-line-strong px-2 py-0.5 text-[0.56rem]">
-              {p.label === "Showcase Build" ? "Showcase build" : labs ? "Labs demo · public data" : "Concept"}
+              {p.owned ? "Our own product" : p.label === "Showcase Build" ? "Showcase build" : labs ? "Labs demo · public data" : "Concept"}
             </span>
           )}
         </nav>
@@ -139,7 +139,7 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
             ? "* Concept project for a fictional brand. Figures are design targets and projections, not client results."
             : labs
               ? "* Zaiphr Labs demo on public data. Figures are measured results on the held-out test set, reproducible from the method described below."
-              : `* Live at ${p.live?.replace(/^https?:\/\//, "") ?? "launch"}. Figures describe what shipped, not traffic or sales.`}
+              : `* ${p.owned ? "Our founder's own product, designed and built by Zaiphr Labs. " : ""}Live at ${p.live?.replace(/^https?:\/\//, "") ?? "launch"}. Figures describe what shipped, not traffic or sales.`}
         </p>
       </section>
 

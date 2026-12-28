@@ -53,7 +53,7 @@ ${companyFaqs.map((f) => `### ${f.q}\n${f.a}`).join("\n\n")}
 ## Work
 
 ${getProjects()
-  .map((p) => `- [${p.client}](${u(`/work/${p.slug}`)})${p.live ? ` (live site: ${p.live})` : " (concept project, fictional brand)"}: ${p.summary}`)
+  .map((p) => `- [${p.client}](${u(`/work/${p.slug}`)})${p.live ? ` (${p.owned ? "our founder's own product, " : ""}live site: ${p.live})` : " (concept project, fictional brand)"}: ${p.summary}`)
   .join("\n")}
 
 ## Insights

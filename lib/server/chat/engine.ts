@@ -5,7 +5,7 @@ import { env } from "../env";
 import { knowledgeBase } from "./knowledge";
 
 export type ChatAction = { type: "contact"; summary: string } | { type: "book" } | { type: "whatsapp" };
-export type ChatEvent = { type: "text"; text: string } | { type: "action"; action: ChatAction } | { type: "done" } | { type: "error"; message: string };
+export type ChatEvent = { type: "text"; text: string } | { type: "action"; action: ChatAction } | { type: "done" } | { type: "offline" } | { type: "error"; message: string };
 export interface ChatMessage {
   role: "user" | "assistant";
   content: string;

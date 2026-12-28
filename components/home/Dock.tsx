@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/Button";
+import { useFloating } from "@/lib/use-floating";
 import { cn } from "@/lib/utils";
 
 /**
@@ -39,7 +40,8 @@ export function Dock() {
     };
   }, []);
 
-  const shown = label !== "";
+  const clear = useFloating();
+  const shown = label !== "" && clear;
   return (
     <div
       inert={!shown}
