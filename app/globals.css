@@ -309,7 +309,7 @@ html.js-motion:not(.no-scene) .story-stage {
   height: 100svh;
   align-items: flex-end;
   overflow: clip;
-  padding-bottom: 7.25rem;
+  padding-bottom: 3rem;
 }
 html.js-motion:not(.no-scene) .story-rail { display: flex; }
 html.js-motion:not(.no-scene) .story-steps { gap: 0; grid-template-columns: minmax(0, 1fr); }

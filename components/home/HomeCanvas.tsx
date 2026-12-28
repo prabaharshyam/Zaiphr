@@ -101,6 +101,8 @@ function run(el: HTMLElement, scene: Scene, maxDpr: number) {
   el.appendChild(visible);
   const words = document.querySelector<HTMLElement>("[data-scene-words]");
   const nav = document.querySelector("header nav");
+  const stage = document.querySelector<HTMLElement>(".story-stage");
+  const storyWords = document.getElementById("story-heading");
   /** The free space between the menu bar and the first line of the opening view. */
   const phoneLayout = (): PhoneLayout => {
     const view = visible.offsetHeight || window.innerHeight;
@@ -108,7 +110,9 @@ function run(el: HTMLElement, scene: Scene, maxDpr: number) {
     // offsetTop, because the line's entrance animation moves its painted position.
     let first = words ? 0 : view * 0.4;
     for (let n = words; n; n = n.offsetParent as HTMLElement | null) first += n.offsetTop;
-    return { view, top, bottom: Math.max(first - 24, top + 60) };
+    let storyTop = 0;
+    for (let n = storyWords; n && n !== stage; n = n.offsetParent as HTMLElement | null) storyTop += n.offsetTop;
+    return { view, top, bottom: Math.max(first - 24, top + 60), story: storyWords && stage ? Math.max(storyTop, view * 0.3) : view * 0.55 };
   };
   const resize = (force = false) => {
     const w = el.clientWidth;

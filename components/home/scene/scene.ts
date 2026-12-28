@@ -42,8 +42,12 @@ export interface PhoneLayout {
   /** The free space for the logo in the opening view, in px from the top of the page. */
   top: number;
   bottom: number;
+  /** Where the story's words start on the pinned screen, in px. Its shapes stay above that. */
+  story: number;
 }
 
+/** The tallest story shape at scale 1, as a fraction of the canvas height. */
+const SHAPE_HEIGHT = 0.72;
 /** The turned logo's height at scale 1, as a fraction of the canvas height, and its width against its height. */
 const MARK_HEIGHT = 0.62;
 const MARK_RATIO = 1.16;
@@ -59,10 +63,14 @@ function tallPoses(width: number, height: number, at: PhoneLayout): Pose[] {
   const hero = { y: 1 - (at.top + at.bottom) / height, scale: markPx / (MARK_HEIGHT * height) };
   // `y` below is a fraction of the visible screen, turned into a fraction of the canvas.
   const place = (y: number, scale: number) => ({ y: 1 - (1 - y) * k, scale: scale * k });
+  // The story's shapes: their usual size on a tall phone, smaller when a short screen leaves less room.
+  const room = at.story - 28;
+  const fits = room / (SHAPE_HEIGHT * height);
+  const story = (scale: number, max: number) => ({ y: 1 - (12 + at.story) / height, scale: Math.min(scale * k, max) });
   return WIDE.map((p, i) => ({
     ...p,
     x: 0,
-    ...(i <= 1 ? hero : i === 2 ? place(0.4, 0.72) : i === 7 ? place(0.46, 0.52) : place(0.4, 0.54)),
+    ...(i <= 1 ? hero : i === 7 ? place(0.46, 0.52) : i === 2 ? story(0.72, fits * 0.92) : story(0.56, fits)),
     ry: i === 1 || i === 7 ? -0.42 : p.ry,
   }));
 }
