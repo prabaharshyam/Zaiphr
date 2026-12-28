@@ -177,7 +177,7 @@ Everything home-only lives in `components/home/`. Shared bands stay in `componen
 2. `Story`: "From raw data to working AI", five pinned steps, one 3D shape each
 3. `Console`: "Built to run, not to demo." with the `SystemConsole` illustration tilting upright
 4. `Outcome`: "You don't need another AI tool." with the comparison rows and three "done for you" examples
-5. `Work`: two live projects and the Labs demo, on covers that turn as they pass
+5. `Work`: three live projects (Zohraé, Xplaind, CV Tweak) and the Labs demo, on covers that turn as they pass
 6. `Deck`: the six capabilities as stacking cards, each with its illustrative panel
 7. `FounderBand`: founder card, four figures and the credential slots
 8. `Partner`, `Trust`, `CompanyFaq`

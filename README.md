@@ -74,7 +74,7 @@ lib/                  gsap registration, hooks, ready-signal, utils
 2. Put images in `public/work/<slug>/`: `hero.jpg` (2000×1250) is required. In the body, place images with `<Figure>` (2000×1250) and `<Duo>` (two 1000×1250), and pull-out lines with `<Insight>`.
 3. Set `label` to `Live Project` or `Client Project` for real work (add `live` with the URL); keep `Concept Project` / `Showcase Build` for fictional brands.
 
-Portfolio imagery is rendered by `node scripts/work/render.mjs [slug...]` (add `--fresh` to retake cached screenshots). Each project in `scripts/work/projects/` defines its screens (our own HTML designs, or real pages of a live site) and the device-frame compositions. Needs network (photos, fonts, live sites) and a local Chromium (set `CHROMIUM_PATH`). Concept photography is from Unsplash under the Unsplash License.
+Portfolio imagery is rendered by `node scripts/work/render.mjs [slug...]` (add `--fresh` to retake cached screenshots). Each project in `scripts/work/projects/` defines its screens (our own HTML designs, or real pages of a live site) and the device-frame compositions. Needs network (photos, fonts, live sites) and a local Chromium (set `CHROMIUM_PATH`). Concept photography is from Unsplash under the Unsplash License. The CV Tweak images are the exception: they were composed by hand from screenshots of cvtweak.in, so there is no render script for them.
 
 ## AI Stack Finder
 
