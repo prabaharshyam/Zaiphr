@@ -47,8 +47,24 @@ export function Nav() {
     gsap.set(bar.current, { yPercent: 0 });
   }, [pathname]);
 
+  // On pages that mix dark and light sections, take the theme of the section under the bar.
+  const [under, setUnder] = useState<{ path: string; light: boolean } | null>(null);
+  useEffect(() => {
+    const sections = document.querySelectorAll<HTMLElement>("[data-nav-theme]");
+    if (!sections.length) return;
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries)
+          if (e.isIntersecting) setUnder({ path: pathname, light: (e.target as HTMLElement).dataset.navTheme === "light" });
+      },
+      { rootMargin: "-20px 0px -96% 0px" },
+    );
+    sections.forEach((s) => io.observe(s));
+    return () => io.disconnect();
+  }, [pathname]);
+
   const isActive = (href: string) => pathname === href || pathname.startsWith(href + "/");
-  const light = isLightRoute(pathname);
+  const light = under?.path === pathname ? under.light : isLightRoute(pathname);
 
   return (
     <>

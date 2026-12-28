@@ -3,6 +3,28 @@ import { about } from "@/config/about";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 import { CountUp } from "@/components/ui/CountUp";
 import { PixelTwinkle } from "@/components/effects/PixelTwinkle";
+import { CredentialSlots } from "@/components/ui/CredentialSlots";
+
+/** Credentials without names. Each slot cycles; replace with permissioned client logos later. */
+const CREDENTIALS = [
+  [
+    { kicker: "Building products & scaling", value: "12 years" },
+    { kicker: "Partnered with", value: "350+ brands" },
+  ],
+  [
+    { kicker: "Built products at", value: "A FAANG company" },
+    { kicker: "Brand lead in Europe", value: "16 markets" },
+  ],
+  [
+    { kicker: "Premium automaker", value: "World-leading" },
+    { kicker: "Multinational", value: "Fortune 500" },
+  ],
+  [
+    { kicker: "Every engagement", value: "Senior-led, end to end" },
+    { kicker: "Labs accuracy", value: "62% → 89.5%" },
+    { kicker: "Deployed in", value: "Your cloud, your VPC" },
+  ],
+];
 
 /** Credibility without client names: the founder's record, stated plainly. */
 const STATS = [
@@ -31,7 +53,7 @@ export function FounderBand() {
       <div className="container-x relative grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-5">
           <p className="label-mono text-muted">( Leadership )</p>
-          <h2 id="founder-heading" className="mt-6 font-editorial text-[clamp(2.4rem,4.6vw,4.6rem)] leading-[0.98]">
+          <h2 id="founder-heading" className="mt-6 font-editorial text-[clamp(2.7rem,5vw,5.2rem)] leading-[0.96] tracking-[-0.03em]">
             Led by an operator, <span className="text-muted italic">not account managers.</span>
           </h2>
           <p className="mt-8 max-w-md text-lg leading-relaxed text-muted">
@@ -71,6 +93,9 @@ export function FounderBand() {
             </div>
           ))}
         </dl>
+      </div>
+      <div className="container-x relative mt-14 md:mt-20">
+        <CredentialSlots slots={CREDENTIALS} />
       </div>
     </section>
   );

@@ -284,19 +284,56 @@ html.reveal-fallback [data-reveal] {
   margin-bottom: -0.14em;
 }
 
-/* CSS hero core fades out once the WebGL scene is live */
-.hero-core-fallback {
-  transition: opacity 1.2s var(--ease-out);
+/* ── Home page: the 3D scene and its scroll story ─────────────────────── */
+
+/* The flat pixel logo stands in until the 3D scene is drawing. */
+.scene-poster { transition: opacity 0.9s var(--ease-out); }
+html.scene-on .scene-poster { opacity: 0; }
+
+/* The story is a plain list first (no JS, reduced motion, no WebGL)… */
+.story { padding-block: 7rem; }
+.story-steps { display: grid; gap: 4rem 3rem; }
+.story-rail, .story-scrim { display: none; }
+@media (min-width: 768px) {
+  .story-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-html[data-scene="on"] .hero-core-fallback {
-  opacity: 0 !important;
+/* …and pins to the screen, one step at a time, when the scene can run. */
+html.js-motion:not(.no-scene) .story { height: 620svh; padding-block: 0; }
+html.js-motion:not(.no-scene) .story-stage {
+  position: sticky;
+  top: 0;
+  display: flex;
+  height: 100svh;
+  align-items: flex-end;
+  overflow: clip;
+  padding-bottom: 6.5rem;
+}
+html.js-motion:not(.no-scene) .story-rail { display: flex; }
+html.js-motion:not(.no-scene) .story-scrim { display: block; }
+html.js-motion:not(.no-scene) .story-steps { gap: 0; grid-template-columns: minmax(0, 1fr); }
+html.js-motion:not(.no-scene) .story-step { grid-area: 1 / 1; will-change: transform, opacity; }
+html.js-motion:not(.no-scene) .story-step + .story-step { opacity: 0; }
+@media (min-width: 768px) {
+  html.js-motion:not(.no-scene) .story-stage { align-items: center; padding-bottom: 0; }
+  html.js-motion:not(.no-scene) .story-steps { max-width: min(46vw, 44rem); }
 }
 
-/* Services story: only the first panel is visible before GSAP takes over */
-html.js-motion [data-panel] + [data-panel] {
-  opacity: 0;
-  visibility: hidden;
+/* Capability deck: cards stack while you scroll. ScrollFx sets the exact offset per card. */
+html.js-motion .deck-card { position: sticky; top: 10svh; }
+
+/* Comparison rows turn their answer over as they arrive. */
+html.js-motion [data-fx="flip"] { perspective: 900px; }
+html.js-motion [data-fx="flip"] .flip {
+  transform-origin: 50% 0;
+  transition:
+    transform 1s var(--ease-out) 0.12s,
+    opacity 0.4s linear 0.12s;
 }
+html.js-motion [data-fx="flip"]:not([data-seen]) .flip { opacity: 0; transform: rotateX(-88deg); }
+
+/* Panels draw once when they arrive, and their loops rest while they are off screen. */
+html.js-motion [data-fx]:not([data-seen]) *,
+html.js-motion [data-fx]:not([data-on]) * { animation-play-state: paused !important; }
 
 /* Long-form content (case studies, blog) */
 .prose-zl {
