@@ -27,7 +27,7 @@ export function ScreeningCaller() {
       </div>
       <div className="min-w-0 lg:col-span-7">
         <div className="theme-dark rounded-[28px] bg-bg p-3 md:p-4">
-          <Panel label="Voice agent · screening call" status="In development">
+          <Panel label="Screening call" status="In development">
             <ScreeningBody />
           </Panel>
         </div>
