@@ -18,13 +18,13 @@ export function Hero() {
       {/* Keeps the words readable where the scene passes behind them. */}
       <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-[62%] bg-gradient-to-t from-bg via-bg/80 to-transparent md:hidden" />
 
-      <div className="container-x relative pt-[calc(var(--nav-h)+36svh)] pb-10 md:pt-[var(--nav-h)] md:pb-0">
+      <div className="container-x relative pt-[calc(var(--nav-h)+36svh)] pb-10 md:pt-[var(--nav-h)] md:pb-12">
         <div className="flex flex-col md:max-w-[50%]">
           <p className="rise label-mono flex items-center gap-3 text-muted">
             <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden />
             {site.name} · {site.category}
           </p>
-          <h1 className="mt-5 font-editorial text-[clamp(3.1rem,7vw,8.4rem)] leading-[0.92] tracking-[-0.035em] md:mt-8">
+          <h1 className="mt-5 font-editorial text-[clamp(3.1rem,7vw,8.4rem)] leading-[0.92] tracking-[-0.035em] md:mt-6 md:text-[clamp(3.1rem,min(7vw,12.5svh),8.4rem)]">
             <span className="rise-solid block max-w-[8.5em]">
               {lead}
             </span>

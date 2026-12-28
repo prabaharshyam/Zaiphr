@@ -27,7 +27,7 @@ interface Pose {
 const WIDE: Pose[] = [
   { x: 0.42, y: 0, scale: 1, rx: 0, ry: 0, spin: 0, drift: 0.2, pulse: 0, glow: 0.12, core: 0 },
   { x: 0.46, y: 0.02, scale: 0.98, rx: 0.1, ry: -0.5, spin: 0, drift: 0, pulse: 0.5, glow: 0.045, core: 0.5 },
-  { x: 0.44, y: 0, scale: 1, rx: 0.06, ry: 0.15, spin: 0.03, drift: 0.16, pulse: 0, glow: 0.3, core: 0.2 },
+  { x: 0.44, y: 0, scale: 1, rx: 0.06, ry: 0.15, spin: 0.03, drift: 0.16, pulse: 0, glow: 0.2, core: 0.2 },
   { x: 0.45, y: 0, scale: 0.98, rx: 0.52, ry: 0.72, spin: 0, drift: 0, pulse: 0.55, glow: 0.1, core: 0.2 },
   { x: 0.45, y: 0, scale: 1, rx: 0.28, ry: 0, spin: 0.16, drift: 0, pulse: 0.7, glow: 0.05, core: 1.6 },
   { x: 0.45, y: 0, scale: 0.98, rx: 0.5, ry: 0.78, spin: 0.07, drift: 0, pulse: 0.35, glow: 0.09, core: 1.2 },
@@ -141,6 +141,7 @@ export function createScene(canvas: HTMLCanvasElement, { count, chamfer }: { cou
 
   let halfW = HALF_H;
   let poses = WIDE;
+  let fit = 1;
   let turn = 0;
   let px = 0;
   let py = 0;
@@ -153,7 +154,10 @@ export function createScene(canvas: HTMLCanvasElement, { count, chamfer }: { cou
       const aspect = width / height;
       camera.perspective({ aspect });
       halfW = HALF_H * aspect;
-      poses = aspect < 0.9 ? TALL : WIDE;
+      // Phones stack the object over the words; wider screens set them side by side, smaller on tablets.
+      const stacked = width < 768;
+      poses = stacked ? TALL : WIDE;
+      fit = stacked ? 1 : Math.min(1, aspect * 0.75);
     },
 
     frame({ dt, time, track, pointer, fade }) {
@@ -185,7 +189,7 @@ export function createScene(canvas: HTMLCanvasElement, { count, chamfer }: { cou
       if (rest > 0) turn = lerp(turn, Math.round(turn / (Math.PI * 2)) * Math.PI * 2, rest * (1 - Math.exp(-3 * dt)));
 
       root.position.set(pose("x") * halfW, pose("y") * HALF_H, 0);
-      root.scale.set(pose("scale"));
+      root.scale.set(pose("scale") * fit);
       root.rotation.x = pose("rx") - py * 0.1 + Math.sin(time * 0.5) * 0.02;
       root.rotation.y = pose("ry") + turn + px * 0.22 + Math.sin(time * 0.35) * 0.05;
       uniforms.uCore.value = [root.position.x, root.position.y, 0, pose("core")];

@@ -28,7 +28,7 @@ mat3 rotation(vec3 k, float a) {
 }
 vec3 turn(vec4 q, vec3 v) { return v + 2.0 * cross(q.xyz, cross(q.xyz, v) + q.w * v); }
 
-struct Block { vec3 centre; vec3 size; vec4 q; float arc; float lit; };
+struct Block { vec3 centre; vec3 size; vec4 q; float arc; float lit; float glow; };
 
 Block block() {
   Block b;
@@ -54,6 +54,7 @@ Block block() {
   vec2 d = b.centre.xy - uPointer.xy;
   float near = (1.0 - smoothstep(0.0, 1.7, length(d))) * uPointer.w;
   b.centre += vec3(normalize(d + 1e-4) * near * 0.16, near * 0.75);
+  b.glow = max(b.lit, near * 0.2); // colour follows the pointer fully, bloom only a little
   b.lit = max(b.lit, near * 0.95);
   return b;
 }
@@ -137,10 +138,10 @@ void main() {
   float size = clamp(max(b.size.x, max(b.size.y * 0.4, b.size.z)), 0.05, 0.3) * 6.5;
   vec4 view = viewMatrix * vec4(b.centre, 1.0);
   vUv = position.xy * 2.0;
-  vGlow = b.lit * (1.0 - smoothstep(13.0, 26.0, -view.z));
+  vGlow = b.glow * (1.0 - smoothstep(13.0, 26.0, -view.z));
   view.xy += position.xy * size * length(modelMatrix[0].xyz);
   view.z += 0.05;
-  gl_Position = b.lit < 0.04 ? vec4(2.0, 2.0, 2.0, 1.0) : projectionMatrix * view;
+  gl_Position = b.glow < 0.04 ? vec4(2.0, 2.0, 2.0, 1.0) : projectionMatrix * view;
 }`;
 
 export const glowFragment = /* glsl */ `#version 300 es
