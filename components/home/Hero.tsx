@@ -12,13 +12,13 @@ export function Hero() {
   const cut = follow.lastIndexOf(", ");
   return (
     <section data-scene-window data-nav-theme="dark" data-dock="" className="theme-dark relative z-10 flex min-h-[100svh] flex-col justify-end overflow-clip md:justify-center">
-      <div aria-hidden className="scene-poster absolute top-[calc(var(--nav-h)+1rem)] right-0 left-0 mx-auto h-[34svh] w-[88vw] md:top-[14%] md:right-[2vw] md:left-auto md:mx-0 md:h-[72%] md:w-[46vw]">
+      <div aria-hidden className="scene-poster absolute top-[calc(var(--nav-h)+1rem)] right-0 left-0 mx-auto h-[29svh] w-[88vw] md:top-[14%] md:right-[2vw] md:left-auto md:mx-0 md:h-[72%] md:w-[46vw]">
         <MarkPoster id="hero-mark" />
       </div>
       {/* Keeps the words readable where the scene passes behind them. */}
       <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-[62%] bg-gradient-to-t from-bg via-bg/80 to-transparent md:hidden" />
 
-      <div className="container-x relative pt-[calc(var(--nav-h)+36svh)] pb-10 md:pt-[var(--nav-h)] md:pb-12">
+      <div className="container-x relative pt-[calc(var(--nav-h)+31svh)] pb-10 md:pt-[var(--nav-h)] md:pb-12">
         <div className="flex flex-col md:max-w-[50%]">
           <p className="rise label-mono flex items-center gap-3 text-muted">
             <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden />
@@ -42,7 +42,7 @@ export function Hero() {
           <p className="rise order-2 mt-6 max-w-[34rem] text-base leading-relaxed text-muted md:order-none md:mt-8 md:text-lg" style={{ animationDelay: "0.3s" }}>
             {site.positioning}
           </p>
-          <div className="rise mt-7 flex flex-wrap gap-3 md:mt-10" style={{ animationDelay: "0.4s" }}>
+          <div className="rise mt-5 flex flex-wrap gap-3 md:mt-10" style={{ animationDelay: "0.4s" }}>
             <Button href="/contact" size="lg">
               Book a strategy call
             </Button>
