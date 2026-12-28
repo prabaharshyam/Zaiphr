@@ -276,6 +276,13 @@ fade. It appears in the closing CTA of the inner pages. The home page uses the 3
 - `components/home/track.ts` turns the scroll position into a place in the sequence. To retime the story, change the height
   of `.story` in `app/globals.css`.
 - It draws only while a `[data-scene-window]` section is on screen, and lowers its resolution when frames run long.
+- Never decide what a layout component renders from `usePathname()`. When the host refreshes the cached home page the
+  server can see `/index` instead of `/`, React rebuilds the page, and the story comes unpinned. Use
+  `useSelectedLayoutSegments()`. To check: open the preview's home page more than ten minutes after it was built,
+  twice, and look for React error 418 in the console. `html` must still have the `js-motion` class.
+- On phones the shapes are placed from the visible screen (100svh) and the line marked `data-scene-words`, because the
+  canvas is as tall as the screen without browser bars (100lvh).
+- Floating buttons use `lib/use-floating.ts`. On phones, mark a section `data-quiet` to keep them off it.
 - Without WebGL2, with reduced motion or in data-saver mode `html.no-scene` is set: the story becomes a plain list and
   `MarkPoster` (an SVG) stands in for the logo.
 - `ScrollFx` drives everything marked `data-fx` (tilt, cover, deck, words, flip).
