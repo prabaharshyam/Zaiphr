@@ -5,14 +5,14 @@ import type { ReactNode } from "react";
  * Static markup + CSS motion (keyframes in globals.css). They depict how a system works,
  * never invented client results. Render inside a .theme-dark surface.
  */
-export function Panel({ label, title, children, className = "" }: { label: string; title?: string; children: ReactNode; className?: string }) {
+export function Panel({ label, title, status = "Live", children, className = "" }: { label: string; title?: string; status?: string; children: ReactNode; className?: string }) {
   return (
     <figure className={`flex flex-col overflow-hidden rounded-3xl border border-line bg-bg-2 ${className}`}>
       <div className="flex items-center justify-between border-b border-line px-5 py-3.5">
         <p className="label-mono text-[0.6rem] text-muted">{label}</p>
         <p className="label-mono flex items-center gap-2 text-[0.58rem] text-accent">
           <span className="h-1.5 w-1.5 animate-[pulse-dot_1.6s_ease-in-out_infinite] rounded-full bg-accent" aria-hidden />
-          Live
+          {status}
         </p>
       </div>
       <div className="flex-1 p-5 md:p-6">{children}</div>
@@ -23,18 +23,24 @@ export function Panel({ label, title, children, className = "" }: { label: strin
 
 const BARS = [0.4, 0.7, 0.5, 0.9, 0.6, 1, 0.55, 0.8, 0.45, 0.75, 0.5, 0.9, 0.6, 0.7, 0.4, 0.85, 0.5, 0.65, 0.35, 0.8, 0.6, 0.95, 0.5, 0.7];
 
+function VoiceBars() {
+  return (
+    <div className="flex h-14 items-center justify-between gap-1" aria-hidden>
+      {BARS.map((h, i) => (
+        <span
+          key={i}
+          className="block w-full max-w-[7px] rounded-full bg-accent"
+          style={{ height: `${h * 100}%`, transformOrigin: "center", animation: `eq ${0.9 + (i % 5) * 0.15}s ${i * 0.05}s ease-in-out infinite` }}
+        />
+      ))}
+    </div>
+  );
+}
+
 export function VoiceBody() {
   return (
     <>
-      <div className="flex h-14 items-center justify-between gap-1" aria-hidden>
-        {BARS.map((h, i) => (
-          <span
-            key={i}
-            className="block w-full max-w-[7px] rounded-full bg-accent"
-            style={{ height: `${h * 100}%`, transformOrigin: "center", animation: `eq ${0.9 + (i % 5) * 0.15}s ${i * 0.05}s ease-in-out infinite` }}
-          />
-        ))}
-      </div>
+      <VoiceBars />
       <ul className="mt-6 space-y-3 text-[0.86rem] leading-snug">
         <li className="text-muted">Caller · I need to move my appointment to Friday.</li>
         <li className="text-text">Agent · Of course. I have 10:30 or 2:15 on Friday. Which suits you?</li>
@@ -43,6 +49,28 @@ export function VoiceBody() {
       </ul>
       <ul className="mt-6 flex flex-wrap gap-1.5">
         {["Calendar updated ✓", "CRM logged ✓", "Summary sent ✓"].map((c) => (
+          <li key={c} className="label-mono rounded-full border border-line-strong px-2.5 py-1 text-[0.58rem] text-text/80">
+            {c}
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}
+
+/** The AI screening caller, which is in development: always shown with that status, never as a client's system. */
+export function ScreeningBody() {
+  return (
+    <>
+      <VoiceBars />
+      <ul className="mt-6 space-y-3 text-[0.86rem] leading-snug">
+        <li className="text-text">Agent · Hi, I&apos;m an AI assistant calling about the support role you applied for. Is now a good time?</li>
+        <li className="text-muted">Applicant · Yes, go ahead.</li>
+        <li className="text-text">Agent · How long have you worked in customer support?</li>
+        <li className="text-muted">Applicant · About three years, mostly on the phone.</li>
+      </ul>
+      <ul className="mt-6 flex flex-wrap gap-1.5">
+        {["Experience ✓", "Notice period", "Shift hours"].map((c) => (
           <li key={c} className="label-mono rounded-full border border-line-strong px-2.5 py-1 text-[0.58rem] text-text/80">
             {c}
           </li>

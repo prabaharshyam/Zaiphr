@@ -159,9 +159,9 @@ doesn't appear within about five minutes:
 | --- | --- | --- |
 | `/` | `app/page.tsx` | Sections in `components/sections/landing/` (order below). JSON-LD for the organisation and the founder. |
 | `/services` | `app/services/page.tsx` | Three pillars, six capabilities |
-| `/services/[slug]` | `app/services/[slug]/page.tsx` | Six capability pages. Copy is in `config/service-details.ts`. The Private Models page also has the Labs terminal section. |
+| `/services/[slug]` | `app/services/[slug]/page.tsx` | Six capability pages. Copy is in `config/service-details.ts`. The Private Models page also has the Labs terminal section, and the Voice page opens with `VoicePortfolio` (`#voice-agents`): Zarina AI and the screening caller. |
 | `/about` | `app/about/page.tsx` | Mission, founder (`#founder`), team, principles. Content is in `config/about.ts`. |
-| `/work`, `/work/[slug]` | `app/work/...`, `content/work/*.mdx` | Three groups: Shipped, Labs ("Measured, not mocked up.") and Studio (concepts, clearly labelled) |
+| `/work`, `/work/[slug]` | `app/work/...`, `content/work/*.mdx` | Four groups: Shipped, In development (`components/work/ScreeningCaller.tsx`, the AI screening caller, not in use by any company yet), Labs ("Measured, not mocked up.") and Studio (concepts, clearly labelled). Zarina's copy must say AI and mock interview; no "real-like", no "Talk to Zarina" (founder's wording). |
 | `/contact` | `app/contact/page.tsx` | Brief form (asks for scope, not budget). Calendly loads on click (`components/contact/CalendarEmbed.tsx`). |
 | `/blog`, `/blog/[slug]` | `app/blog/...`, `content/blog/*.mdx` | "Insights": enterprise articles only, with the founder byline and author card |
 | `/labs` | `app/labs/page.tsx` | Field guides (the older India and SMB posts, `collection: "labs"`), tools and news |
@@ -177,7 +177,7 @@ Everything home-only lives in `components/home/`. Shared bands stay in `componen
 2. `Story`: "From raw data to working AI", five pinned steps, one 3D shape each
 3. `Console`: "Built to run, not to demo." with the `SystemConsole` illustration tilting upright
 4. `Outcome`: "You don't need another AI tool." with the comparison rows and three "done for you" examples
-5. `Work`: three live projects (Zohraé, Xplaind, CV Tweak) and the Labs demo, on covers that turn as they pass
+5. `Work`: four live projects (Zohraé, Xplaind, Zarina AI, CV Tweak) and the Labs demo, on covers that turn as they pass
 6. `Deck`: the six capabilities as stacking cards, each with its illustrative panel
 7. `FounderBand`: founder card, four figures and the credential slots
 8. `Partner`, `Trust`, `CompanyFaq`

@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 export function Work() {
   const projects = getProjects()
     .filter((p) => isClientWork(p) || isLabsDemo(p))
-    .slice(0, 4)
+    .slice(0, 5)
     .map((p) => ({ ...toCard(p), summary: p.summary }));
   if (!projects.length) return null;
   return (

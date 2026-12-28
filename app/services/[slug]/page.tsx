@@ -4,9 +4,10 @@ import { notFound } from "next/navigation";
 import { getService, legacyServiceSlugs, services } from "@/config/services";
 import { serviceDetails } from "@/config/service-details";
 import { site } from "@/config/site";
-import { getProjects, isConcept, toCard } from "@/lib/work";
+import { getProject, getProjects, isConcept, toCard } from "@/lib/work";
 import { CapabilityHero } from "@/components/sections/capability/CapabilityHero";
 import { Challenge, Delivers, Steps } from "@/components/sections/capability/CapabilityBody";
+import { VoicePortfolio } from "@/components/sections/capability/VoicePortfolio";
 import { Industries } from "@/components/sections/capability/Industries";
 import { Partner } from "@/components/sections/landing/Partner";
 import { Trust } from "@/components/sections/landing/Trust";
@@ -70,14 +71,16 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
 
   const i = services.findIndex((s) => s.slug === slug);
   const next = services[(i + 1) % services.length];
-  // Only shipped client work: concept builds are shown on /work, where they're labelled.
   // Articles about this capability (older posts may still name a pre-repositioning service slug).
   const reading = getPosts()
     .filter((p) => (legacyServiceSlugs[p.service] ?? p.service) === slug)
     .sort((a, b) => (a.collection === b.collection ? 0 : a.collection === "insights" ? -1 : 1))
     .slice(0, 3);
+  // The voice page opens with its own portfolio section, so its feature project isn't repeated further down.
+  const voiceFeature = slug === "voice-conversational-agents" ? getProject("zarina-ai") : undefined;
+  // Only shipped client work: concept builds are shown on /work, where they're labelled.
   const projects = getProjects()
-    .filter((p) => p.services.includes(slug) && !isConcept(p))
+    .filter((p) => p.services.includes(slug) && !isConcept(p) && p.slug !== voiceFeature?.slug)
     .map(toCard);
 
   return (
@@ -110,6 +113,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
         ]}
       />
       <CapabilityHero service={service} detail={detail} />
+      {voiceFeature && <VoicePortfolio project={voiceFeature} />}
       <Challenge detail={detail} />
       <Delivers detail={detail} />
       <Industries detail={detail} title={service.title} />

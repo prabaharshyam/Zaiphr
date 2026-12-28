@@ -1,0 +1,73 @@
+---
+title: "An AI voice agent that runs your mock interview"
+client: "Zarina AI for Xplaind"
+slug: "zarina-ai"
+label: "Live Project"
+live: "https://xplaind.app/interview/simulator"
+service: "voice-conversational-agents"
+services: ["voice-conversational-agents", "ai-native-platforms"]
+industry: "Careers"
+year: 2026
+order: 2
+featured: true
+accent: "#0F4C4F"
+summary: "Zarina is the AI mock interviewer we built for Xplaind. The voice agent asks questions out loud, follows up on what the candidate says, then scores the interview and writes a detailed report."
+metrics:
+  - { value: "11", label: "AI job roles to practise for, from AI Engineer to AI System Architect" }
+  - { value: "5", label: "Main questions in the longest interview, each with its own follow-ups" }
+  - { value: "100", label: "Point score, with a hiring verdict and a mark for every skill" }
+deliverables:
+  - "Interview design: roles, rounds and levels"
+  - "Spoken questions in a natural voice"
+  - "Follow-ups written from the candidate's answer"
+  - "Turn-taking that waits through a pause"
+  - "Guardrails that keep the interview on track"
+  - "Scoring against reviewed key points"
+  - "Report with verdict, skill scores and a 4-week plan"
+  - "Call screen for phone and desktop"
+stack: ["Next.js", "React", "LLM APIs", "Speech-to-text", "Text-to-speech", "Vercel"]
+---
+
+## Overview
+
+[Xplaind](/work/xplaind) helps people in India move into AI jobs. Its lessons and roadmaps cover what to learn. Zarina covers the part people avoid: saying it out loud, under pressure, to an interviewer that asks a second question.
+
+Zarina is an AI voice agent. It takes a mock interview from start to finish, scores the candidate and produces a detailed report. It is clearly labelled as AI and as practice, from the heading to the call screen.
+
+## The problem
+
+Reading model answers feels like preparation, but an interview is a conversation. The first answer is rarely what decides it. The follow-up is. Practising that normally takes another person who knows the subject, has the time and will be honest about the result.
+
+So the agent had three jobs: hold a spoken conversation, ask about what the candidate actually said, and give feedback specific enough to act on.
+
+## Asks, listens, follows up
+
+The candidate picks a role, a level and a kind of round, or, with a pass, pastes a job description. Zarina asks each question aloud, waits through a pause for thought, and then asks a follow-up built from the answer it just heard. If the candidate doesn't understand a question, Zarina explains it and asks again, as an interviewer would.
+
+<Figure src="/work/zarina-ai/mobile.jpg" alt="Two phones: Zarina's call screen asking how to evaluate a RAG system, and a sample report with a score of 72 out of 100 and the verdict Hire" caption="The call screen and the report on a phone. Shown with sample data." />
+
+<Insight>The first answer is rehearsed. The follow-up isn't.</Insight>
+
+## A report you can act on
+
+The report opens with a score out of 100 and a hiring verdict. Below that is a mark for each skill, what went well, what was missing, a stronger version of each answer and a 4-week plan for the gaps. Pace and filler words are measured too.
+
+<Figure src="/work/zarina-ai/report.jpg" alt="A sample AI mock interview report: 72 out of 100, verdict Hire, with marks out of five for RAG design, evaluation, production thinking and communication" caption="A sample report. The candidate and answers are fictional." />
+
+## Scoring that shows its evidence
+
+A score only helps if the candidate believes it. The model reads the interview, but it doesn't have the last word:
+
+- **Reviewed key points.** Questions from the bank are marked against key points that people reviewed in advance.
+- **Real quotes only.** When the report quotes the candidate, the quote is checked against the transcript and dropped if they didn't say it.
+- **One rule for the verdict.** The verdict follows from the score, so the two can't disagree.
+
+## Kept on track
+
+People test a voice agent. They change the subject, switch language or ask it for the answer. Zarina keeps the interview in English, as it would be at work, brings the candidate back to the question a set number of times, then moves on. It doesn't give hints or praise during the call. The feedback waits for the report.
+
+## What shipped
+
+An AI mock interviewer with spoken questions, live follow-ups, technical, HR and system design rounds, and a scored report. The first interview is free: two questions, with the full report. It is live at xplaind.app, where you can also read a [sample report](https://xplaind.app/interview/sample-report).
+
+We are now building a related agent for employers: an [AI caller for first-round screening interviews](/services/voice-conversational-agents#voice-agents). It is in development.
