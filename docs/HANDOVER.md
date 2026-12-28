@@ -271,7 +271,8 @@ fade. It appears in the closing CTA of the inner pages. The home page uses the 3
 
 - `components/home/scene/formations.ts` places about 2,600 blocks (1,150 on phones) for each shape: logo, data, layers,
   model, cloud, running system. `scene.ts` holds the camera poses (`WIDE` and `TALL`) and `shaders.ts` the look.
-- It uses [ogl](https://www.npmjs.com/package/ogl). The code loads after the first view is ready, about 20 kB compressed.
+- It uses [ogl](https://www.npmjs.com/package/ogl). The code loads when the browser is idle, about 20 kB compressed,
+  and prepares behind the preloader.
 - `components/home/track.ts` turns the scroll position into a place in the sequence. To retime the story, change the height
   of `.story` in `app/globals.css`.
 - It draws only while a `[data-scene-window]` section is on screen, and lowers its resolution when frames run long.

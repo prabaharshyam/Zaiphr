@@ -142,6 +142,9 @@ function mark(n: number): Formation {
   const depth = 3;
   let cols = 60;
   let grid = markCells(cols);
+  // Jump close to the finest grid the blocks can fill, then step down to it.
+  const spare = (n * 0.88) / (grid.cells.length * depth);
+  if (spare < 1) grid = markCells((cols = Math.ceil(cols * Math.sqrt(spare)) + 1));
   while (cols > 16 && grid.cells.length * depth > n * 0.88) grid = markCells(--cols);
   const width = 7.4;
   const p = width / cols;

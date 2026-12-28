@@ -8,7 +8,7 @@ import { CLOSING_ID, sceneTrack, STORY_ID } from "./track";
 import type { Scene } from "./scene/scene";
 
 /**
- * The fixed 3D layer behind the home page. It loads after the first view is ready, draws only while
+ * The fixed 3D layer behind the home page. It loads once the browser is idle, draws only while
  * a transparent section is on screen, and lowers its resolution if the device can't keep up.
  * Without WebGL2, with reduced motion or in data-saver mode the static pixel logo stays instead.
  */
@@ -28,7 +28,12 @@ export function HomeCanvas() {
     let scene: Scene | null = null;
     let gone = false;
     let teardown = () => {};
+    let off: () => void = () => {};
 
+    // Gets everything ready while the preloader is up, then starts drawing when the page is shown.
+    const shown = new Promise<void>((resolve) => {
+      off = onReady(resolve);
+    });
     const start = async () => {
       try {
         const { createScene } = await import("./scene/scene");
@@ -39,9 +44,13 @@ export function HomeCanvas() {
         const phone = window.matchMedia("(max-width: 767px)").matches;
         const cores = navigator.hardwareConcurrency || 4;
         const light = phone || cores <= 4;
-        scene = createScene(canvas, { count: phone ? 1150 : light ? 1800 : 2600, chamfer: phone ? 0.07 : 0.055 });
+        const made = await createScene(canvas, { count: phone ? 1150 : light ? 1800 : 2600, chamfer: phone ? 0.07 : 0.055 });
+        if (gone) return made.dispose();
+        scene = made;
+        await shown;
+        if (gone) return;
         el.appendChild(canvas);
-        teardown = run(el, scene, phone ? 1.6 : 1.75);
+        teardown = run(el, made, phone ? 1.6 : 1.75);
       } catch {
         // No WebGL2, or the driver refused: the page reads as a normal, unpinned page.
         if (!gone) html.classList.add("no-scene");
@@ -49,7 +58,7 @@ export function HomeCanvas() {
     };
 
     const idle = window.requestIdleCallback ?? ((fn: () => void) => window.setTimeout(fn, 120));
-    const off = onReady(() => idle(() => void start(), { timeout: 600 }));
+    idle(() => void start(), { timeout: 900 });
 
     return () => {
       gone = true;

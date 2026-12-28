@@ -69,12 +69,37 @@ export interface Scene {
   dispose: () => void;
 }
 
-/** Throws when WebGL2 is missing, so the caller can keep the static fallback. */
-export function createScene(canvas: HTMLCanvasElement, { count, chamfer }: { count: number; chamfer: number }): Scene {
+/** Lets the driver compile the shaders off the main thread, so building the real programs doesn't stall the page. */
+async function warmShaders(gl: WebGL2RenderingContext) {
+  const ext = gl.getExtension("KHR_parallel_shader_compile");
+  if (!ext) return;
+  const programs = [
+    [blockVertex, blockFragment],
+    [glowVertex, glowFragment],
+  ].map((sources) => {
+    const program = gl.createProgram()!;
+    sources.forEach((source, i) => {
+      const shader = gl.createShader(i ? gl.FRAGMENT_SHADER : gl.VERTEX_SHADER)!;
+      gl.shaderSource(shader, source);
+      gl.compileShader(shader);
+      gl.attachShader(program, shader);
+      gl.deleteShader(shader);
+    });
+    gl.linkProgram(program);
+    return program;
+  });
+  const limit = performance.now() + 4000;
+  while (performance.now() < limit && !programs.every((p) => gl.getProgramParameter(p, ext.COMPLETION_STATUS_KHR))) await new Promise((r) => setTimeout(r, 24));
+  programs.forEach((p) => gl.deleteProgram(p));
+}
+
+/** Rejects when WebGL2 is missing, so the caller can keep the static fallback. */
+export async function createScene(canvas: HTMLCanvasElement, { count, chamfer }: { count: number; chamfer: number }): Promise<Scene> {
   const renderer = new Renderer({ canvas, alpha: true, premultipliedAlpha: true, antialias: true, powerPreference: "high-performance", dpr: 1 });
   if (!renderer.isWebgl2) throw new Error("WebGL2 is not available");
   const gl: OGLRenderingContext = renderer.gl;
   gl.clearColor(0, 0, 0, 0);
+  await warmShaders(gl as unknown as WebGL2RenderingContext);
 
   const camera = new Camera(gl, { fov: FOV, near: 1, far: 60 });
   camera.position.set(0, 0, CAMERA_Z);
