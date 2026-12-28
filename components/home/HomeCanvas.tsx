@@ -25,6 +25,16 @@ export function HomeCanvas() {
       return () => html.classList.remove("no-scene");
     }
 
+    // Swap the story to its plain layout while its words are hidden, so nothing visibly jumps.
+    const unpin = () => {
+      const words = document.querySelector<HTMLElement>(".story-inner");
+      if (words) words.style.visibility = "hidden";
+      requestAnimationFrame(() => {
+        if (!gone) html.classList.add("no-scene");
+        requestAnimationFrame(() => words?.style.removeProperty("visibility"));
+      });
+    };
+
     let scene: Scene | null = null;
     let gone = false;
     let teardown = () => {};
@@ -53,7 +63,7 @@ export function HomeCanvas() {
         teardown = run(el, made, phone ? 1.6 : 1.75);
       } catch {
         // No WebGL2, or the driver refused: the page reads as a normal, unpinned page.
-        if (!gone) html.classList.add("no-scene");
+        if (!gone) unpin();
       }
     };
 
