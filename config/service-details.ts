@@ -165,6 +165,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       { title: "Launch & tune", text: "Rolled out in stages, monitored conversation by conversation and improved weekly." },
     ],
     faqs: [
+      { q: "Can we see a voice agent you've built?", a: "Yes. Zarina, the AI mock interviewer we built for Xplaind, is live: it asks questions out loud, follows up, scores the candidate and writes a detailed report. We're also developing an AI caller that runs first-round screening interviews for companies." },
       { q: "Will customers know they're talking to AI?", a: "We recommend being transparent. Well-designed agents are fast and helpful enough that most customers simply care that their problem got solved." },
       { q: "Which languages are supported?", a: "Most major world languages, including mixed-language conversations. We test with real speakers before launch." },
       { q: "What happens when the agent can't help?", a: "It hands over to a person, by transfer or callback, with a summary of the conversation, according to rules you set." },

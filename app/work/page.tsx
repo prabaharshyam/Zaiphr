@@ -5,6 +5,7 @@ import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 import { site } from "@/config/site";
 import { getProjects, isClientWork, isConcept, isLabsDemo, toCard } from "@/lib/work";
 import { EditorialHead } from "@/components/ui/EditorialHead";
+import { ScreeningCaller } from "@/components/work/ScreeningCaller";
 import { ProjectCard } from "@/components/work/ProjectCard";
 
 const DESC = "Live platforms Zaiphr Labs has designed and engineered, plus clearly labelled studio concepts that show how we approach problems in other industries.";
@@ -66,6 +67,15 @@ export default function WorkPage() {
           </div>
         </section>
       )}
+
+      <section aria-labelledby="next-heading" className="relative z-10 border-t border-line bg-bg-2 py-24 md:py-28">
+        <div className="container-x">
+          <EditorialHead id="next-heading" label="In development" title="What we're" tail="building next." />
+          <div className="mt-14">
+            <ScreeningCaller />
+          </div>
+        </div>
+      </section>
 
       {labs.length > 0 && (
         <section aria-labelledby="labs-heading" className="relative z-10 border-t border-line py-24 md:py-28">
