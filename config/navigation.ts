@@ -10,8 +10,11 @@ export const mainNav: NavItem[] = [
   { label: "Insights", href: "/blog" },
 ];
 
-/** Routes drawn on the light editorial surface: the nav switches to match. */
-const LIGHT_EXACT = ["/", "/services", "/about", "/work", "/contact", "/blog", "/use-cases"];
+/**
+ * Routes drawn on the light editorial surface: the nav switches to match. The home page mixes dark
+ * and light sections, so there the nav follows the section under it (see data-nav-theme in Nav).
+ */
+const LIGHT_EXACT = ["/services", "/about", "/work", "/contact", "/blog", "/use-cases"];
 const LIGHT_PREFIX = ["/services/", "/work/", "/blog/"];
 export const isLightRoute = (path: string) => LIGHT_EXACT.includes(path) || LIGHT_PREFIX.some((p) => path.startsWith(p));
 

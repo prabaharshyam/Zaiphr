@@ -3,15 +3,20 @@ import { pageMeta } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/config/site";
 import { ids, webPageSchema } from "@/lib/schema";
-import { LandingHero } from "@/components/sections/landing/LandingHero";
-import { AiNative } from "@/components/sections/landing/AiNative";
+import { Hero } from "@/components/home/Hero";
+import { Story } from "@/components/home/Story";
+import { Console } from "@/components/home/Console";
+import { Outcome } from "@/components/home/Outcome";
+import { Work } from "@/components/home/Work";
+import { Deck } from "@/components/home/Deck";
+import { Closing } from "@/components/home/Closing";
+import { HomeCanvas } from "@/components/home/HomeCanvas";
+import { ScrollFx } from "@/components/home/ScrollFx";
+import { Dock } from "@/components/home/Dock";
+import { PerfHud } from "@/components/home/PerfHud";
 import { FounderBand } from "@/components/sections/landing/FounderBand";
-import { Pillars } from "@/components/sections/landing/Pillars";
-import { Systems } from "@/components/sections/landing/Systems";
-import { SelectedWork } from "@/components/sections/landing/SelectedWork";
 import { Partner } from "@/components/sections/landing/Partner";
 import { Trust } from "@/components/sections/landing/Trust";
-import { ClosingCta } from "@/components/sections/landing/ClosingCta";
 import { CompanyFaq } from "@/components/sections/home/CompanyFaq";
 
 export const revalidate = 600;
@@ -37,18 +42,30 @@ export default function HomePage() {
           extra: { about: { "@id": ids.org }, primaryImageOfPage: `${site.url}/og/home.jpg` },
         })}
       />
-      <LandingHero />
-      <AiNative />
-      <FounderBand />
-      <Pillars />
-      <Systems />
-      <SelectedWork />
-      <Partner />
-      <Trust />
-      <div className="theme-light">
+      <HomeCanvas />
+      {process.env.VERCEL_ENV === "preview" && <PerfHud />}
+      <Hero />
+      <Story />
+      <Console />
+      <Outcome />
+      <Work />
+      <Deck />
+      {/* data-nav-theme tells the nav which colours to use; data-dock names the section in the dock. */}
+      <div data-nav-theme="light" data-dock="Leadership">
+        <FounderBand />
+      </div>
+      <div data-nav-theme="light" data-dock="How we partner">
+        <Partner />
+      </div>
+      <div data-nav-theme="dark" data-dock="Trust">
+        <Trust />
+      </div>
+      <div className="theme-light" data-nav-theme="light" data-dock="Questions">
         <CompanyFaq />
       </div>
-      <ClosingCta />
+      <Closing />
+      <Dock />
+      <ScrollFx />
     </>
   );
 }

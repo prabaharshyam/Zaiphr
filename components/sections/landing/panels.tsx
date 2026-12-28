@@ -198,3 +198,51 @@ export function BrandBody() {
     </div>
   );
 }
+
+/** A private model measured against the client's own benchmark. A shape, not a result: no figures are shown. */
+export function ModelBody() {
+  return (
+    <>
+      <div className="flex items-center justify-between gap-4">
+        <p className="text-[0.86rem] text-text">Task quality on your benchmarks</p>
+        <p className="label-mono flex shrink-0 items-center gap-3 text-[0.52rem] text-muted">
+          <span className="flex items-center gap-1.5">
+            <i className="block h-px w-3 bg-white/40" /> Baseline
+          </span>
+          <span className="flex items-center gap-1.5 text-accent">
+            <i className="block h-0.5 w-3 bg-accent" /> Your model
+          </span>
+        </p>
+      </div>
+      <svg viewBox="0 0 600 200" className="mt-4 h-36 w-full md:h-44" preserveAspectRatio="none" aria-hidden>
+        {[40, 90, 140].map((y) => (
+          <line key={y} x1="0" x2="600" y1={y} y2={y} stroke="rgba(255,255,255,0.06)" />
+        ))}
+        <path d="M0 150 C 120 148, 240 152, 360 147 S 520 150, 600 146" fill="none" stroke="rgba(255,255,255,0.35)" strokeWidth="2" strokeDasharray="6 6" />
+        <path
+          d="M0 156 C 70 150, 110 120, 170 112 S 270 96, 330 78 S 450 52, 510 44 S 580 36, 600 34"
+          fill="none"
+          stroke="var(--accent)"
+          strokeWidth="3"
+          strokeLinecap="round"
+          pathLength={1}
+          strokeDasharray="1"
+          strokeDashoffset="1"
+          style={{ animation: "draw 2.4s 0.4s var(--ease-out) forwards" }}
+        />
+      </svg>
+      <dl className="mt-5 space-y-2.5 border-t border-line pt-4 text-[0.8rem]">
+        {[
+          ["Weights", "Owned by you"],
+          ["Data", "Never leaves your perimeter"],
+          ["Improves on", "Real usage"],
+        ].map(([k, v]) => (
+          <div key={k} className="flex justify-between gap-3">
+            <dt className="text-muted">{k}</dt>
+            <dd className="text-text">{v}</dd>
+          </div>
+        ))}
+      </dl>
+    </>
+  );
+}
