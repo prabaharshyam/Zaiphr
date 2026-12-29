@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState, type FormEvent, type Keyboard
 import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { LogoMark } from "@/components/ui/Logo";
+import { useFloating } from "@/lib/use-floating";
 import { cn } from "@/lib/utils";
 import { MiniMarkdown } from "./MiniMarkdown";
 import { BookCard, ContactCard, HumanCard } from "./ActionCards";
@@ -37,15 +38,10 @@ const fresh = (startPage: string): Saved => ({ conversationId: uid(), startPage,
 export function ChatWidget() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
-  // The launcher waits until the visitor has scrolled past the first screen, so it never covers the hero.
-  const [shown, setShown] = useState(false);
-  useEffect(() => {
-    const onScroll = () => setShown((s) => s || window.scrollY > window.innerHeight * 0.6);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+  const clear = useFloating();
+  // null until the server has said whether the AI can answer; the launcher only shows once it can.
   const [enabled, setEnabled] = useState<boolean | null>(null);
+  const shown = clear && enabled === true;
   const [chat, setChat] = useState<Saved>(() => fresh("/"));
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState(false);
@@ -73,14 +69,14 @@ export function ChatWidget() {
     }
   }, [chat]);
 
-  // Ask the server once whether the AI is on; if not, the panel offers direct contact options.
+  // Ask the server once, when the launcher is first due to appear.
   useEffect(() => {
-    if (!open || enabled !== null) return;
+    if (!clear || enabled !== null) return;
     fetch("/api/chat")
       .then((r) => r.json())
       .then((d: { enabled?: boolean }) => setEnabled(Boolean(d.enabled)))
       .catch(() => setEnabled(false));
-  }, [open, enabled]);
+  }, [clear, enabled]);
 
   useEffect(() => {
     scroller.current?.scrollTo({ top: scroller.current.scrollHeight, behavior: "smooth" });
@@ -156,9 +152,14 @@ export function ChatWidget() {
         for (const line of lines) {
           if (!line.trim()) continue;
           const e = JSON.parse(line) as { type: string; text?: string; action?: Action; message?: string };
+          // The AI stopped working after the page loaded: hand over to people, and hide the launcher.
+          if (e.type === "offline") {
+            setEnabled(false);
+            patchLast((m) => ({ ...m, content: "Our AI assistant has just gone offline. Here's how to reach the team directly:", error: true, action: { type: "human" } }));
+          }
           if (e.type === "text" && e.text) patchLast((m) => ({ ...m, content: m.content + e.text }));
           if (e.type === "action" && e.action) patchLast((m) => ({ ...m, action: e.action }));
-          if (e.type === "error") patchLast((m) => ({ ...m, content: e.message ?? "Something went wrong.", error: true }));
+          if (e.type === "error") patchLast((m) => ({ ...m, content: e.message ?? "Something went wrong.", error: true, action: { type: "human" } }));
         }
       }
     } catch (err) {
@@ -197,6 +198,7 @@ export function ChatWidget() {
         aria-haspopup="dialog"
         aria-expanded={open}
         aria-controls="zl-chat"
+        tabIndex={open || !shown ? -1 : 0}
         className={cn(
           "group fixed right-4 bottom-4 z-[80] flex h-14 items-center gap-2.5 rounded-full border border-signature/40 bg-bg-2/90 pr-5 pl-2 shadow-[0_20px_60px_-20px_rgba(200,255,46,0.45)] backdrop-blur-xl transition-[opacity,transform] duration-300 hover:border-signature md:right-6 md:bottom-6",
           (open || !shown) && "pointer-events-none translate-y-4 opacity-0",
@@ -247,7 +249,7 @@ export function ChatWidget() {
                 suggest an approach.
               </>
             )}
-            {enabled === false && <HumanCard />}
+            {enabled === false && chat.messages.length === 0 && <HumanCard />}
           </div>
 
           {chat.messages.length === 0 && enabled !== false && (

@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 import { site } from "@/config/site";
-import { getProjects, isClientWork, isConcept, isLabsDemo, toCard } from "@/lib/work";
+import { getProjects, isShipped, isConcept, isLabsDemo, toCard } from "@/lib/work";
 import { EditorialHead } from "@/components/ui/EditorialHead";
 import { ScreeningCaller } from "@/components/work/ScreeningCaller";
 import { ProjectCard } from "@/components/work/ProjectCard";
@@ -19,7 +19,7 @@ export const metadata: Metadata = pageMeta({
 
 export default function WorkPage() {
   const all = getProjects();
-  const shipped = all.filter((p) => isClientWork(p)).map(toCard);
+  const shipped = all.filter((p) => isShipped(p)).map(toCard);
   const labs = all.filter((p) => isLabsDemo(p)).map(toCard);
   const studio = all.filter((p) => isConcept(p)).map(toCard);
   return (
@@ -56,7 +56,7 @@ export default function WorkPage() {
       {shipped.length > 0 && (
         <section aria-labelledby="shipped-heading" className="relative z-10 border-t border-line py-24 md:py-28">
           <div className="container-x">
-            <EditorialHead id="shipped-heading" label="Shipped" title="Live" tail="and in use." note="Platforms we've designed and engineered for clients. Each links to the live product." />
+            <EditorialHead id="shipped-heading" label="Shipped" title="Live" tail="and in use." note="Our founder's own products, designed and built by Zaiphr Labs. Each links to the live product." />
             <ul className="mt-14 grid grid-cols-1 gap-x-6 gap-y-14 md:grid-cols-2">
               {shipped.map((p) => (
                 <li key={p.slug}>

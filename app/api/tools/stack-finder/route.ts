@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { finderInputSchema, previewOf, TOOL_ID, type FinderResult, type Plan } from "@/lib/stack-finder/types";
 import { analyseWithClaude, hasAi, inputHash, matchWithoutAi } from "@/lib/server/stack-finder";
 import { db } from "@/lib/server/db";
+import { reportAiFailure } from "@/lib/server/ai-health";
 import { hasDb } from "@/lib/server/env";
 import { ipHash } from "@/lib/server/request";
 
@@ -52,6 +53,7 @@ export async function POST(req: Request) {
       engine = "ai";
     } catch (e) {
       console.error("[stack-finder] AI failed, using matcher", e);
+      await reportAiFailure(e);
       plan = matchWithoutAi(input);
     }
   } else {

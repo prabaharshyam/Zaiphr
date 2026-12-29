@@ -5,7 +5,7 @@ import { gsap } from "@/lib/gsap";
 import { prefersReducedMotion } from "@/lib/hooks";
 import { onReady } from "@/lib/ready";
 import { CLOSING_ID, sceneTrack, STORY_ID } from "./track";
-import type { Scene } from "./scene/scene";
+import type { PhoneLayout, Scene } from "./scene/scene";
 
 /**
  * The fixed 3D layer behind the home page. It loads once the browser is idle, draws only while
@@ -95,6 +95,25 @@ function run(el: HTMLElement, scene: Scene, maxDpr: number) {
   let height = 0;
   let dpr = Math.min(window.devicePixelRatio || 1, maxDpr);
   const floor = Math.min(0.75, dpr);
+  // Stands as tall as the screen is with the browser's bars showing.
+  const visible = document.createElement("div");
+  visible.style.cssText = "position:absolute;top:0;width:0;height:100svh";
+  el.appendChild(visible);
+  const words = document.querySelector<HTMLElement>("[data-scene-words]");
+  const nav = document.querySelector("header nav");
+  const stage = document.querySelector<HTMLElement>(".story-stage");
+  const storyWords = document.getElementById("story-heading");
+  /** The free space between the menu bar and the first line of the opening view. */
+  const phoneLayout = (): PhoneLayout => {
+    const view = visible.offsetHeight || window.innerHeight;
+    const top = ((nav as HTMLElement | null)?.offsetHeight ?? 72) + 6;
+    // offsetTop, because the line's entrance animation moves its painted position.
+    let first = words ? 0 : view * 0.4;
+    for (let n = words; n; n = n.offsetParent as HTMLElement | null) first += n.offsetTop;
+    let storyTop = 0;
+    for (let n = storyWords; n && n !== stage; n = n.offsetParent as HTMLElement | null) storyTop += n.offsetTop;
+    return { view, top, bottom: Math.max(first - 24, top + 60), story: storyWords && stage ? Math.max(storyTop, view * 0.3) : view * 0.55 };
+  };
   const resize = (force = false) => {
     const w = el.clientWidth;
     const h = el.clientHeight;
@@ -102,11 +121,14 @@ function run(el: HTMLElement, scene: Scene, maxDpr: number) {
     if (!force && w === width && Math.abs(h - height) < 130) return;
     width = w;
     height = h;
-    scene.resize(w, h, dpr);
+    scene.resize(w, h, dpr, phoneLayout());
   };
   resize(true);
   const onResize = () => resize();
   window.addEventListener("resize", onResize);
+  // The first line can still move a little when the fonts arrive.
+  let live = true;
+  void document.fonts?.ready.then(() => live && resize(true));
 
   // ── Only draw when the scene can be seen ─────────────────────────
   const seen = new Set<Element>();
@@ -155,7 +177,7 @@ function run(el: HTMLElement, scene: Scene, maxDpr: number) {
     // A jump (menu link, back button, the closing section) lands directly instead of replaying the story.
     track = Math.abs(target - track) > 1.6 ? target : track + (target - track) * (1 - Math.exp(-9 * dt));
 
-    scene.frame({ dt, time: age, track, pointer, fade: Math.min(age / 0.7, 1) });
+    scene.frame({ dt, time: age, track, pointer, fade: Math.min(age / 0.7, 1), lift: Math.max(window.scrollY, 0) });
 
     // Adaptive resolution: step down when frames run long.
     if (raw < 250 && age > 1) {
@@ -181,6 +203,7 @@ function run(el: HTMLElement, scene: Scene, maxDpr: number) {
   document.documentElement.classList.add("scene-on");
 
   return () => {
+    live = false;
     gsap.ticker.remove(tick);
     io.disconnect();
     window.removeEventListener("resize", onResize);

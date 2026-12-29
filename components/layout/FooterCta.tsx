@@ -1,13 +1,19 @@
 "use client";
 
-import { usePathname } from "next/navigation";
+import { useSelectedLayoutSegments } from "next/navigation";
 import { site } from "@/config/site";
 import { Button } from "@/components/ui/Button";
 
-/** Footer CTA band - hidden on pages that end with their own closing CTA. */
+/**
+ * Footer CTA band - hidden on pages that end with their own closing CTA.
+ *
+ * Reads the route's segments, not usePathname(): when the host re-renders the cached home page, the
+ * server can see its path as "/index" instead of "/". The band was then in the HTML but not in the
+ * browser, so React threw the page away and rebuilt it, which dropped the classes the 3D story needs.
+ */
 export function FooterCta() {
-  const pathname = usePathname();
-  if (["/", "/services", "/about", "/contact"].includes(pathname)) return null;
+  const path = useSelectedLayoutSegments().join("/");
+  if (["", "index", "services", "about", "contact"].includes(path)) return null;
   return (
       <div className="container-x relative grid gap-10 py-20 md:grid-cols-12 md:py-28">
         <div className="md:col-span-8">

@@ -7,6 +7,7 @@ export interface ProjectCardData {
   client: string;
   title: string;
   label: string;
+  owned?: boolean;
   industry: string;
   cover: string;
   accent: string;
@@ -24,9 +25,9 @@ export function ProjectCard({ p, className, sizes = "(min-width: 1024px) 45vw, 9
           sizes={sizes}
           className="object-cover transition-transform duration-[1.2s] ease-[var(--ease-out)] group-hover:scale-[1.04]"
         />
-        {/Concept|Showcase|Labs/.test(p.label) && (
+        {(p.owned || /Concept|Showcase|Labs/.test(p.label)) && (
           <span className="label-mono absolute top-3 left-3 rounded-full bg-black/60 px-2.5 py-1 text-[0.56rem] text-white backdrop-blur">
-            {p.label === "Showcase Build" ? "Showcase build" : p.label === "Labs Demo" ? "Labs demo · public data" : "Concept"}
+            {p.owned ? "Our own product" : p.label === "Showcase Build" ? "Showcase build" : p.label === "Labs Demo" ? "Labs demo · public data" : "Concept"}
           </span>
         )}
         <span

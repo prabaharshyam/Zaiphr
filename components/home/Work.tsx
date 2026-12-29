@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { getProjects, isClientWork, isLabsDemo, toCard } from "@/lib/work";
+import { getProjects, isShipped, isLabsDemo, toCard } from "@/lib/work";
 import { Button } from "@/components/ui/Button";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 import { cn } from "@/lib/utils";
@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 /** Live, shipped work and the measured Labs demo. Concept work stays on /work, where it is labelled. */
 export function Work() {
   const projects = getProjects()
-    .filter((p) => isClientWork(p) || isLabsDemo(p))
+    .filter((p) => isShipped(p) || isLabsDemo(p))
     .slice(0, 5)
     .map((p) => ({ ...toCard(p), summary: p.summary }));
   if (!projects.length) return null;
@@ -37,8 +37,8 @@ export function Work() {
                     <div data-fx-image className="absolute inset-0 scale-110">
                       <Image src={p.cover} alt={`${p.client}: ${p.title}`} fill sizes="(min-width: 768px) 66vw, 92vw" className="object-cover" />
                     </div>
-                    {p.label === "Labs Demo" && (
-                      <span className="label-mono absolute top-4 left-4 rounded-full bg-black/70 px-3 py-1.5 text-[0.58rem] text-white">Labs demo · public data</span>
+                    {(p.owned || p.label === "Labs Demo") && (
+                      <span className="label-mono absolute top-4 left-4 rounded-full bg-black/70 px-3 py-1.5 text-[0.58rem] text-white">{p.owned ? "Our own product" : "Labs demo · public data"}</span>
                     )}
                   </div>
                 </div>

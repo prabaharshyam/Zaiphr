@@ -32,7 +32,7 @@ const STEPS = [
 
 export function Story() {
   return (
-    <section id={STORY_ID} data-scene-window data-nav-theme="dark" data-dock="How it works" aria-labelledby="story-heading" className="story theme-dark relative z-10">
+    <section id={STORY_ID} data-quiet data-scene-window data-nav-theme="dark" data-dock="How it works" aria-labelledby="story-heading" className="story theme-dark relative z-10">
       <div className="story-stage">
         <div aria-hidden className="story-scrim pointer-events-none absolute inset-x-0 bottom-0 h-[64%] bg-gradient-to-t from-bg via-bg/85 to-transparent md:hidden" />
         <div className="story-inner relative mx-auto w-full max-w-[1600px] px-[var(--gutter)]">

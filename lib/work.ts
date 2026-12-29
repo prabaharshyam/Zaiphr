@@ -14,7 +14,7 @@ export interface Project {
   title: string;
   client: string;
   /**
-   * Live Project / Client Project = real, shipped client work.
+   * Live Project / Client Project = real, shipped work. `owned` says whose it is.
    * Labs Demo = real work by Zaiphr Labs on public data, with measured results (no client).
    * Concept Project / Showcase Build = fictional brands.
    */
@@ -32,6 +32,8 @@ export interface Project {
   /** What we delivered, shown as a list on the case study. */
   deliverables?: string[];
   timeline?: string;
+  /** The founder's own product rather than work for an outside client. Always say so on the page. */
+  owned?: boolean;
   /** Public URL for live work. */
   live?: string;
   cover: string;
@@ -63,14 +65,15 @@ export const getProject = (slug: string) => getProjects().find((p) => p.slug ===
 export const isConcept = (p: Pick<Project, "label">) => p.label === "Concept Project" || p.label === "Showcase Build";
 /** Real, measured work by Zaiphr Labs on public data (not client work). */
 export const isLabsDemo = (p: Pick<Project, "label">) => p.label === "Labs Demo";
-/** Shipped client work only. */
-export const isClientWork = (p: Pick<Project, "label">) => !isConcept(p) && !isLabsDemo(p);
+/** Shipped, live work: our own products and client projects alike. */
+export const isShipped = (p: Pick<Project, "label">) => !isConcept(p) && !isLabsDemo(p);
 
 export const toCard = (p: Project): ProjectCardData => ({
   slug: p.slug,
   client: p.client,
   title: p.title,
   label: p.label,
+  owned: p.owned,
   industry: p.industry,
   cover: p.cover,
   accent: p.accent,

@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import Anthropic from "@anthropic-ai/sdk";
 import { db } from "@/lib/server/db";
+import { aiAvailable, aiOutage } from "@/lib/server/ai-health";
 import { hasAi, hasDb } from "@/lib/server/env";
 import { ipHash } from "@/lib/server/request";
 import { chatStream, type ChatEvent, type ChatMessage } from "@/lib/server/chat/engine";
@@ -23,9 +24,9 @@ const schema = z.object({
     .max(MAX_USER_TURNS * 2),
 });
 
-/** Whether the assistant is switched on (the widget falls back to contact options if not). */
-export function GET() {
-  return NextResponse.json({ enabled: hasAi() });
+/** Whether the assistant can answer right now. The widget stays hidden if not. */
+export async function GET() {
+  return NextResponse.json({ enabled: await aiAvailable() }, { headers: { "Cache-Control": "public, max-age=0, s-maxage=60" } });
 }
 
 // Per-instance fallback limiter when there's no database.
@@ -94,6 +95,10 @@ export async function POST(req: Request) {
         }
       } catch (err) {
         console.error("[chat] failed", err);
+        if (aiOutage(err)) {
+          controller.enqueue(encoder.encode(line({ type: "offline" })));
+          return;
+        }
         const busy = err instanceof Anthropic.RateLimitError || (err instanceof Anthropic.APIError && (err.status ?? 0) >= 500);
         controller.enqueue(
           encoder.encode(line({ type: "error", message: busy ? "I'm a bit overloaded right now. Please try again in a minute." : "Something went wrong on my side. Please try again, or contact the team directly." })),

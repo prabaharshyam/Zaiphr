@@ -1,7 +1,7 @@
 "use client";
 
 import Lenis from "lenis";
-import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
+import { createContext, useContext, useEffect, useLayoutEffect, useState, type ReactNode } from "react";
 import { gsap, ScrollTrigger } from "@/lib/gsap";
 import { prefersReducedMotion } from "@/lib/hooks";
 
@@ -10,6 +10,12 @@ export const useLenis = () => useContext(LenisContext);
 
 export function SmoothScroll({ children }: { children: ReactNode }) {
   const [lenis, setLenis] = useState<Lenis | null>(null);
+
+  // The inline script in the layout adds this class before first paint. If React ever has to rebuild
+  // the page it resets <html>, so put the class back before any effect measures the page.
+  useLayoutEffect(() => {
+    if (!prefersReducedMotion()) document.documentElement.classList.add("js-motion");
+  }, []);
 
   useEffect(() => {
     if (prefersReducedMotion()) return;
